@@ -15,7 +15,14 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(request.nextUrl);
   }
 
-  return NextResponse.next();
+  // Forward the active locale so the root layout (which owns <html>) can set
+  // <html lang> correctly per page — otherwise /fr and /de wrongly inherit "en".
+  const locale =
+    locales.find((l) => pathname.startsWith(`/${l}/`) || pathname === `/${l}`) ??
+    defaultLocale;
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set('x-locale', locale);
+  return NextResponse.next({ request: { headers: requestHeaders } });
 }
 
 export const config = {

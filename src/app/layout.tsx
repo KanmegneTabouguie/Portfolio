@@ -1,7 +1,9 @@
 
 import type { Metadata, Viewport } from 'next';
 import { Figtree, Roboto } from 'next/font/google';
+import { headers } from 'next/headers';
 import { Toaster } from "@/components/ui/toaster";
+import { defaultLocale } from '@/i18n-config';
 import "./globals.css";
 
 // Google-style type pairing: Figtree (display the closest free stand-in for
@@ -36,14 +38,18 @@ export const viewport: Viewport = {
 };
 
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  // The locale is forwarded by proxy.ts (middleware) as the `x-locale` header,
+  // so <html lang> matches the actual page language (en/fr/de) instead of a
+  // hardcoded "en". Falls back to the default locale for the root redirect.
+  const lang = (await headers()).get('x-locale') ?? defaultLocale;
   return (
     <html
-      lang="en"
+      lang={lang}
       className={`${figtree.variable} ${roboto.variable}`}
       suppressHydrationWarning
     >

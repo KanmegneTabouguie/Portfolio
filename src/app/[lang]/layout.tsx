@@ -7,6 +7,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const dictionary = await getDictionary(lang);
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.devandre.sbs';
 
+  // OpenGraph wants BCP-47 language_TERRITORY (en_US), not a bare language code.
+  const ogLocaleMap: Record<string, string> = { en: 'en_US', fr: 'fr_FR', de: 'de_DE' };
+  const ogLocale = ogLocaleMap[lang] ?? 'en_US';
+
   return {
     metadataBase: new URL(baseUrl),
     title: dictionary.Metadata.title,
@@ -42,7 +46,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     },
     openGraph: {
       type: 'website',
-      locale: lang,
+      locale: ogLocale,
+      alternateLocale: Object.values(ogLocaleMap).filter((l) => l !== ogLocale),
       url: `${baseUrl}/${lang}`,
       siteName: dictionary.Metadata.title,
       title: dictionary.Metadata.title,
@@ -68,6 +73,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
         'en': `${baseUrl}/en`,
         'fr': `${baseUrl}/fr`,
         'de': `${baseUrl}/de`,
+        'x-default': `${baseUrl}/en`,
       },
     },
   }
@@ -81,38 +87,21 @@ export default async function LangLayout({
   params: Promise<{ lang: string }>;
 }) {
   // RootLayout (src/app/layout.tsx) owns <html>/<body>/fonts/Toaster.
-  // Here we inject Schema.org JSON-LD (Person + WebSite) so search engines
-  // attribute the content, skills and social profiles to André on devandre.sbs.
+  // Here we inject only the WebSite Schema.org node; the single canonical Person
+  // node lives in <ServerStructuredData> (keyed by @id #person) to avoid emitting
+  // two conflicting Person entities. The WebSite references the Person by @id.
   const { lang } = await params;
   const dict = await getDictionary(lang);
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.devandre.sbs';
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Person',
-        name: dict.data.fullName,
-        url: baseUrl,
-        jobTitle: dict.data.title,
-        sameAs: [dict.data?.contact?.github, dict.data?.contact?.linkedin].filter(Boolean),
-        knowsAbout: [
-          'Software Engineering',
-          'AI Engineering',
-          'LLMOps',
-          'Retrieval-Augmented Generation',
-          'Kubernetes',
-          'GitOps',
-          'Platform Engineering',
-          'Cloud',
-        ],
-      },
-      {
-        '@type': 'WebSite',
-        name: dict.Metadata?.title ?? dict.data.fullName,
-        url: baseUrl,
-      },
-    ],
+    '@type': 'WebSite',
+    '@id': `${baseUrl}/#website`,
+    name: dict.Metadata?.title ?? dict.data.fullName,
+    url: baseUrl,
+    inLanguage: lang,
+    publisher: { '@id': `${baseUrl}/#person` },
   };
 
   return (

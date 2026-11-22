@@ -2,6 +2,7 @@
 interface PersonSchema {
   "@context": string;
   "@type": string;
+  "@id": string;
   name: string;
   jobTitle: string;
   description: string;
@@ -26,7 +27,7 @@ interface ProjectSchema {
     "@type": string;
     name: string;
   };
-  dateCreated: string;
+  dateCreated?: string;
   programmingLanguage?: string[];
   runtimePlatform?: string[];
   applicationCategory: string;
@@ -81,11 +82,12 @@ export function ServerStructuredData({ data, locale, baseUrl }: ServerStructured
   const personSchema: PersonSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": `${baseUrl}/#person`,
     name: data.fullName,
     jobTitle: "Software Engineer",
     description: data.summary.replace(/\*\*/g, '').replace(/\*/g, '').replace(/•/g, '-').replace(/🚀|🤖|☁️|💡|⚡/g, ''),
     url: `${baseUrl}/${locale}`,
-    image: `${baseUrl}/images/profile-photo.jpg`,
+    image: `${baseUrl}/images/andre-kanmegne.jpg`,
     sameAs: [
       data.contact.github,
       data.contact.linkedin,
@@ -125,8 +127,7 @@ export function ServerStructuredData({ data, locale, baseUrl }: ServerStructured
       "@type": "Person",
       name: data.fullName,
     },
-    dateCreated: "2024",
-    programmingLanguage: project.stack.filter((tech: string) => 
+    programmingLanguage: project.stack.filter((tech: string) =>
       ['TypeScript', 'JavaScript', 'Python', 'Java', 'C#', 'Go', 'SQL'].includes(tech)
     ),
     runtimePlatform: project.stack.filter((tech: string) => 
