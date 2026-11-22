@@ -1,12 +1,19 @@
-# Modern targets avoids transpiling/polyfilling ES2020+ features
+# Modern targets avoid transpiling/polyfilling ES2020+ features
 # (Array.prototype.at/flat/flatMap, Object.fromEntries, String.trimStart, etc.)
 # that all supported browsers already implement natively.
-# Lighthouse: "Reduce legacy JavaScript" (~14 KiB saved).
-> 0.5%
-last 2 versions
-not dead
-not op_mini all
-Chrome >= 91
-Firefox >= 90
-Safari >= 15
-Edge >= 91
+# Lighthouse: "Reduce legacy JavaScript".
+#
+# SINGLE SOURCE OF TRUTH — do NOT also add a "browserslist" key to
+# package.json. Two config sources make the webpack build fail with
+# "contains both .browserslistrc and package.json with browsers".
+
+[production]
+chrome >= 100
+safari >= 15
+firefox >= 100
+edge >= 100
+
+[development]
+last 1 chrome version
+last 1 firefox version
+last 1 safari version
