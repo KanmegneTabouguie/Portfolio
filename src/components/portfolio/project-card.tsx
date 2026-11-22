@@ -66,8 +66,8 @@ export function ProjectCard({
   };
 
   const tagline = (details as any).oneLinePitch || purpose;
-  // `role` is a full paragraph in the data — derive a short label for the eyebrow.
-  const roleLabel = role.split(/[.—]/)[0].trim();
+  // `role` is a full paragraph in the data derive a short label for the eyebrow.
+  const roleLabel = role.split(/[.]/)[0].trim();
   const MAX_STACK = 7;
   const visibleStack = stack.slice(0, MAX_STACK);
   const extraStack = stack.length - visibleStack.length;
@@ -76,7 +76,7 @@ export function ProjectCard({
     <>
       <Card className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-e1 transition-shadow duration-200 hover:shadow-e2">
         <CardHeader className="pb-3">
-          {/* Role — Material chip, sentence case, single blue accent */}
+          {/* Role Material chip, sentence case, single blue accent */}
           <span
             className="mb-3 inline-flex max-w-full items-center self-start truncate rounded-pill bg-accent px-3 py-1 text-xs font-medium text-accent-foreground"
             title={roleLabel}
@@ -101,7 +101,7 @@ export function ProjectCard({
         </CardHeader>
 
         <CardContent className="flex-grow space-y-5 pt-1">
-          {/* Impact — the single most important line, elevated with a blue tint */}
+          {/* Impact the single most important line, elevated with a blue tint */}
           <div className="rounded-xl border border-primary/15 bg-accent p-3">
             <h4 className="mb-1 text-xs font-semibold text-primary">{t.impact}</h4>
             <p className="text-sm font-medium leading-relaxed text-foreground">{impact}</p>

@@ -19,7 +19,7 @@ interface ProjectDetailsModalProps {
 export function ProjectDetailsModal({ project, isOpen, onClose }: ProjectDetailsModalProps) {
     if (!project) return null;
 
-    // Only show a tab when it actually has content — otherwise a card with a
+    // Only show a tab when it actually has content otherwise a card with a
     // trimmed field set (e.g. no scope/testPlan) renders an empty "Process" tab.
     const hasTechnical = !!(project.architecture?.length || project.repoBlueprint || project.atsKeywords?.length);
     const hasProcess = !!(project.scope?.length || project.testPlan?.length);
@@ -216,7 +216,7 @@ export function ProjectDetailsModal({ project, isOpen, onClose }: ProjectDetails
                             )}
                         </TabsContent>
 
-                        {/* Live Proof tab — screenshots + live links */}
+                        {/* Live Proof tab screenshots + live links */}
                         {project.screenshots?.length > 0 && (
                             <TabsContent value="proof" className="space-y-8">
                                 <section>
@@ -224,7 +224,7 @@ export function ProjectDetailsModal({ project, isOpen, onClose }: ProjectDetails
                                         <ShieldCheck className="w-5 h-5" /> Live System Evidence
                                     </h3>
                                     <p className="text-sm text-muted-foreground mb-6">
-                                        Screenshots and live endpoints from the running production system — not mocked, not demo data.
+                                        Screenshots and live endpoints from the running production system not mocked, not demo data.
                                     </p>
                                                     <div className="space-y-8">
                                         {project.screenshots.map((s: { title: string; caption: string; src: string; link?: string }, i: number) => (

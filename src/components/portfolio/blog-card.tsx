@@ -121,7 +121,7 @@ export function BlogCard({
           {description}
         </p>
 
-        {/* Remaining tags (skip first — shown in image overlay) */}
+        {/* Remaining tags (skip first shown in image overlay) */}
         {tags.length > 1 && (
           <div className="flex flex-wrap gap-1.5 mt-3">
             {tags.slice(1, 4).map((tag) => (

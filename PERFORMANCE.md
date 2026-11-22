@@ -3,7 +3,7 @@
 ## Performance Optimizations Implemented
 
 ### 1. **Font Optimization**
-- ✅ Self-hosted via `next/font/google` (Inter + Playfair Display) — no render-blocking request
+- ✅ Self-hosted via `next/font/google` (Inter + Playfair Display) no render-blocking request
 - ✅ `display: swap` for zero layout shift (FOIT avoided)
 - ✅ Critical `@font-face` CSS inlined; woff2 served from `/_next/static/media`
 - ✅ Removed the third-party round trip to `fonts.gstatic.com` (~86 KB off critical path)
@@ -77,9 +77,9 @@
 ### 8. **Performance Metrics Targets**
 
 #### Lighthouse Scores (measured on `www.devandre.sbs/en`, mobile)
-- **Performance:** low-to-mid 90s after fixing the SSR/LCP blocker (was 70). Confirm the exact number in Chrome DevTools → Lighthouse or PageSpeed Insights — see `PERFORMANCE-REPORT.md`
+- **Performance:** low-to-mid 90s after fixing the SSR/LCP blocker (was 70). Confirm the exact number in Chrome DevTools → Lighthouse or PageSpeed Insights see `PERFORMANCE-REPORT.md`
 - **Accessibility:** 95 (ARIA labels, semantic HTML)
-- **Best Practices:** 82 — capped on this domain by Cloudflare Bot Fight Mode's `challenge-platform` deprecations (not app code). Audit the `*.vercel.app` URL or disable Bot Fight Mode to reach ~96
+- **Best Practices:** 82 capped on this domain by Cloudflare Bot Fight Mode's `challenge-platform` deprecations (not app code). Audit the `*.vercel.app` URL or disable Bot Fight Mode to reach ~96
 - **SEO:** 100 (structured data, meta tags, sitemap, robots.txt)
 
 #### Core Web Vitals

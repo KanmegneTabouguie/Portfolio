@@ -78,6 +78,10 @@ next-env.d.ts
 
 .genkit/*
 .env*
+!.env.example
+
+# Supabase CLI generated link/cache metadata
+/supabase/.temp/
 
 # firebase
 firebase-debug.log

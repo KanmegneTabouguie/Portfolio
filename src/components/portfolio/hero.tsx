@@ -5,7 +5,7 @@ import Image from "next/image";
 import { MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-// The section stays painted (opacity 1) on first render — it only orchestrates
+// The section stays painted (opacity 1) on first render it only orchestrates
 // the stagger for its children. Fading the whole section would hide the LCP
 // element (the hero heading) until hydration and tank Largest Contentful Paint.
 const containerVariants = {
@@ -16,7 +16,7 @@ const containerVariants = {
   },
 };
 
-// Material "emphasized" entrance — short travel, standard-decelerate easing.
+// Material "emphasized" entrance short travel, standard-decelerate easing.
 const itemVariants = {
   hidden: { y: 12, opacity: 0 },
   visible: {
@@ -47,20 +47,20 @@ export function Hero({ heroData, lang = "en" }: { heroData: any; lang?: string }
 
       <div className="relative z-10 container mx-auto px-4">
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          {/* LEFT — text (60%) */}
+          {/* LEFT text (60%) */}
           <div className="order-2 text-center lg:order-1 lg:text-left">
-            {/* Name — LCP element. Plain <h1> (no motion) so it paints at FCP. */}
+            {/* Name LCP element. Plain <h1> (no motion) so it paints at FCP. */}
             <h1 className="mb-4 font-headline text-5xl font-semibold tracking-tight text-foreground md:text-6xl lg:text-7xl">
               {heroData.name}
             </h1>
 
-            {/* Role — the one blue accent on the highlighted phrase. */}
+            {/* Role the one blue accent on the highlighted phrase. */}
             <h2 className="mb-6 text-2xl font-normal leading-snug text-muted-foreground md:text-3xl">
               {heroData.title}{" "}
               <span className="font-medium text-primary">{heroData.titleHighlight}</span>
             </h2>
 
-            {/* Location — Material chip */}
+            {/* Location Material chip */}
             <m.div variants={itemVariants} className="mb-6 flex justify-center lg:justify-start">
               <span className="inline-flex items-center gap-2 rounded-pill border border-border bg-card px-4 py-1.5 text-sm font-medium text-muted-foreground shadow-e1">
                 <MapPin className="h-4 w-4 text-primary" />
@@ -68,12 +68,12 @@ export function Hero({ heroData, lang = "en" }: { heroData: any; lang?: string }
               </span>
             </m.div>
 
-            {/* Description — static (LCP-adjacent, paints at FCP). */}
+            {/* Description static (LCP-adjacent, paints at FCP). */}
             <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-foreground md:text-xl lg:mx-0">
               {heroData.description1}
             </p>
 
-            {/* Metrics — Material cards (elevated, blue figures) */}
+            {/* Metrics Material cards (elevated, blue figures) */}
             <m.div
               variants={itemVariants}
               className="mx-auto mb-10 grid max-w-md grid-cols-3 gap-3 lg:mx-0 sm:gap-4"
@@ -97,7 +97,7 @@ export function Hero({ heroData, lang = "en" }: { heroData: any; lang?: string }
               ))}
             </m.div>
 
-            {/* CTAs — Material pill buttons */}
+            {/* CTAs Material pill buttons */}
             <m.div
               variants={itemVariants}
               className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4 lg:justify-start"
@@ -125,10 +125,10 @@ export function Hero({ heroData, lang = "en" }: { heroData: any; lang?: string }
             </m.div>
           </div>
 
-          {/* RIGHT — the FULL portrait (40%), framed in the one Google 4-colour
+          {/* RIGHT the FULL portrait (40%), framed in the one Google 4-colour
               signature (now a slowly-flowing living gradient). Container aspect
               matches the image (640×959 ≈ 2:3) so object-cover fills it with zero
-              cropping — the whole photo shows. */}
+              cropping the whole photo shows. */}
           <m.div
             className="order-1 flex justify-center lg:order-2 lg:justify-end"
             initial={{ scale: 0.98 }}

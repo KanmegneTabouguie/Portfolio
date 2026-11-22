@@ -19,19 +19,19 @@ Before submitting a change, run at least `npm run typecheck` and `npm run build`
 
 Use TypeScript and functional React components with two-space indentation. Follow the existing style in nearby files for quote choice and JSX formatting. Name component files in kebab-case (`project-card.tsx`), React components in PascalCase, hooks with a `use-` prefix, and utilities with descriptive camelCase names. Prefer the `@/` alias for imports from `src/`. Keep route-specific logic in `src/app/`, reusable behavior in components or hooks, and content out of JSX when it belongs in locale JSON.
 
-## Content model — projects & capabilities
+## Content model projects & capabilities
 
 The homepage ("Selected Engineering Work") is data-driven and **not capped**:
 `ProjectList` renders **every** entry in `data.projects`, server-side (crawlable).
-Adding/editing a project is a content change only — no component edits.
+Adding/editing a project is a content change only no component edits.
 
-**To add a new project** (each system built becomes a card — a ktayl-solution IS
+**To add a new project** (each system built becomes a card a ktayl-solution IS
 system, a Retrieva feature, or a standalone product): append one object to
 `data.projects` in **all three** locales (`src/locales/en.json`, `fr.json`,
 `de.json`), keeping the same array order across locales. Required card fields:
 `title`, `oneLinePitch` (card tagline), `purpose`, `role` (its first clause is
-shown as the eyebrow pill — keep it a short title), `impact` (the highlighted
-band — lead with a metric), `features` (top 3 shown on the card), `stack`
+shown as the eyebrow pill keep it a short title), `impact` (the highlighted
+band lead with a metric), `features` (top 3 shown on the card), `stack`
 (first 7 shown, then `+N`). Optional deep fields power the "View Case Study"
 modal and are all guarded: `whyItMatters`, `differentiators`, `architecture`,
 `scope`, `testPlan`, `interviewTalkingPoints`, `atsKeywords`, `liveEndpoints`,

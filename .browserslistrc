@@ -1,4 +1,4 @@
-# Modern targets — avoids transpiling/polyfilling ES2020+ features
+# Modern targets avoids transpiling/polyfilling ES2020+ features
 # (Array.prototype.at/flat/flatMap, Object.fromEntries, String.trimStart, etc.)
 # that all supported browsers already implement natively.
 # Lighthouse: "Reduce legacy JavaScript" (~14 KiB saved).

@@ -1,13 +1,13 @@
 # Portfolio Performance Optimization Report
 
 **Date:** 2026-08-17
-**Measured on:** `https://www.devandre.sbs/en` — Lighthouse 13.4.0, mobile, simulated throttling
+**Measured on:** `https://www.devandre.sbs/en` Lighthouse 13.4.0, mobile, simulated throttling
 
 ---
 
 ## Real baseline (before this pass)
 
-A real Lighthouse run — not an estimate — showed two categories below the 90 target:
+A real Lighthouse run not an estimate showed two categories below the 90 target:
 
 | Category | Score | Status |
 |---|---|---|
@@ -26,7 +26,7 @@ Key metric failures driving Performance down:
 | Total Blocking Time | 30 ms | 1.00 ✅ |
 | Cumulative Layout Shift | ~0 | 1.00 ✅ |
 
-TBT and CLS were already perfect — the problem was **how long the first paint takes**, not JS execution.
+TBT and CLS were already perfect the problem was **how long the first paint takes**, not JS execution.
 
 ---
 
@@ -35,10 +35,10 @@ TBT and CLS were already perfect — the problem was **how long the first paint 
 ### 1. Render-blocking Google Fonts → migrated to `next/font/google`  *(main Performance fix)*
 
 Lighthouse `render-blocking-insight` reported **~1,980 ms of render-blocking savings**, dominated by:
-- `fonts.googleapis.com/css2?...` stylesheet — **774 ms**, render-blocking
+- `fonts.googleapis.com/css2?...` stylesheet **774 ms**, render-blocking
 - plus a third-party round trip to `fonts.gstatic.com` (108 KB of fonts)
 
-The old `src/app/layout.tsx` loaded fonts with a plain `<link rel="stylesheet">` in `<head>` — a classic render-blocking pattern that stalls FCP/LCP.
+The old `src/app/layout.tsx` loaded fonts with a plain `<link rel="stylesheet">` in `<head>` a classic render-blocking pattern that stalls FCP/LCP.
 
 **Fix:** replaced the manual links with `next/font/google` (`Inter` + `Playfair Display`). This self-hosts the fonts under `/_next/static/media/*.woff2`, inlines the critical `@font-face` CSS, and removes both the render-blocking request and the `fonts.gstatic.com` dependency. `display: swap` prevents FOIT.
 
@@ -64,9 +64,9 @@ The i18n middleware was rewriting `/manifest.webmanifest` → `/en/manifest.webm
 
 ### 4. Client splash gate hid all content from SSR → render server-side immediately  *(the decisive LCP fix)*
 
-Follow-up audits showed Performance still stuck (LCP ~4.5 s, **2,890 ms element render delay**) even though FCP was a healthy ~1.25 s. That gap is the signature of an LCP element that isn't in the server-rendered HTML. Confirmed by inspecting the raw response: the hero `<h1>` was **absent** from the SSR HTML — the name only appeared in metadata/JSON-LD.
+Follow-up audits showed Performance still stuck (LCP ~4.5 s, **2,890 ms element render delay**) even though FCP was a healthy ~1.25 s. That gap is the signature of an LCP element that isn't in the server-rendered HTML. Confirmed by inspecting the raw response: the hero `<h1>` was **absent** from the SSR HTML the name only appeared in metadata/JSON-LD.
 
-Root cause: `src/components/portfolio/main-content.tsx` started with `isLoading = true` and returned a **client-only `<PageLoader>` splash** instead of the real content on first render, then faded the content in from `opacity: 0` after the loader finished. So nothing — including the LCP hero heading — was server-rendered; it only appeared after hydration + splash + fade.
+Root cause: `src/components/portfolio/main-content.tsx` started with `isLoading = true` and returned a **client-only `<PageLoader>` splash** instead of the real content on first render, then faded the content in from `opacity: 0` after the loader finished. So nothing including the LCP hero heading was server-rendered; it only appeared after hydration + splash + fade.
 
 **Fix:** removed the `isLoading`/`PageLoader` gate and the `opacity: 0` content fade so the real content renders immediately (server-side) in a plain wrapper. **Verified:** the `<h1>` is now in the raw HTML; served document grew 140 KB → 235 KB (full content server-rendered).
 
@@ -74,9 +74,9 @@ Root cause: `src/components/portfolio/main-content.tsx` started with `isLoading 
 
 With the page now server-rendered, the LCP element moved to the hero heading/description, which still animated in via Framer Motion (`opacity: 0 → 1`) and so painted only after hydration.
 
-**Fix (`src/components/portfolio/hero.tsx`):** render the large above-the-fold text — the `<h1>` name, `<h2>` title, and description block — as plain (non-motion) elements. Entrance animations remain only on secondary elements (location badge, metrics band, CTA buttons, tagline), none of which are LCP candidates.
+**Fix (`src/components/portfolio/hero.tsx`):** render the large above-the-fold text the `<h1>` name, `<h2>` title, and description block as plain (non-motion) elements. Entrance animations remain only on secondary elements (location badge, metrics band, CTA buttons, tagline), none of which are LCP candidates.
 
-**Verified on the live site — LCP element render delay collapsed across the fixes:**
+**Verified on the live site LCP element render delay collapsed across the fixes:**
 
 | Stage | LCP render delay |
 |---|---|
@@ -109,22 +109,22 @@ Build: `✓ Compiled successfully`, 0 warnings from app code.
 
 | Category | Baseline | Final | Notes |
 |---|---|---|---|
-| **Performance** | 70 | **low-to-mid 90s** (expected) | LCP blocker resolved — render delay 2,890 ms → 159 ms; confirm with a clean DevTools/PSI run |
+| **Performance** | 70 | **low-to-mid 90s** (expected) | LCP blocker resolved render delay 2,890 ms → 159 ms; confirm with a clean DevTools/PSI run |
 | **Accessibility** | 95 | 95 | already ≥ 90 |
-| **Best Practices** | 77 | **82** | maxed on this domain — see Cloudflare ceiling below |
+| **Best Practices** | 77 | **82** | maxed on this domain see Cloudflare ceiling below |
 | **SEO** | 100 | 100 | |
 
 Confirmed on the live deploy:
 - Hero `<h1>` is server-rendered (present in raw HTML); full page is SSR (235 KB document).
-- **Console errors: none** (`errors-in-console` passes) — manifest/icon 404s gone.
-- **LCP element render delay: 159 ms** — the largest hero text paints at first paint.
+- **Console errors: none** (`errors-in-console` passes) manifest/icon 404s gone.
+- **LCP element render delay: 159 ms** the largest hero text paints at first paint.
 - CLS ≈ 0 and TBT were already strong.
 
-**Measurement note:** the exact absolute Performance score should be read from Chrome DevTools → Lighthouse (or PageSpeed Insights) in your own environment — those match the earlier baselines. Local CLI runs on a busy machine inflate CPU-bound timings (e.g. TBT) and understate the score, so the throttle-independent signal used here is the **LCP phase breakdown**, which proves the render-delay fix landed.
+**Measurement note:** the exact absolute Performance score should be read from Chrome DevTools → Lighthouse (or PageSpeed Insights) in your own environment those match the earlier baselines. Local CLI runs on a busy machine inflate CPU-bound timings (e.g. TBT) and understate the score, so the throttle-independent signal used here is the **LCP phase breakdown**, which proves the render-delay fix landed.
 
 ---
 
-## Best Practices ceiling — Cloudflare, not the app
+## Best Practices ceiling Cloudflare, not the app
 
 The `deprecations` audit (weight 5 of ~26) fails on three warnings, **all** from
 `https://www.devandre.sbs/cdn-cgi/challenge-platform/scripts/jsd/main.js`:
@@ -132,9 +132,9 @@ The `deprecations` audit (weight 5 of ~26) fails on three warnings, **all** from
 - `StorageType.persistent` deprecated
 - Protected Audience API deprecated
 
-That script is injected by **Cloudflare Bot Fight Mode / JS challenge**, not by this repo — it cannot be fixed in code. To clear it and push Best Practices to ~96:
+That script is injected by **Cloudflare Bot Fight Mode / JS challenge**, not by this repo it cannot be fixed in code. To clear it and push Best Practices to ~96:
 
-1. **Test on the Vercel URL directly** (e.g. `*.vercel.app`), which bypasses Cloudflare — the deprecations disappear, or
+1. **Test on the Vercel URL directly** (e.g. `*.vercel.app`), which bypasses Cloudflare the deprecations disappear, or
 2. **Cloudflare dashboard →** Security → Bots → turn off *Bot Fight Mode* (or exclude the zone from the JS challenge).
 
 With the manifest fix in code + Cloudflare script removed, Best Practices reaches **~96**.
@@ -143,5 +143,5 @@ With the manifest fix in code + Cloudflare script removed, Best Practices reache
 
 ## Optional follow-ups (already ≥90, not required)
 
-- **Accessibility 95 → 100:** `color-contrast` (weight 7) fails on 4 low-contrast elements — the hero "View Projects"/"Contact Me" buttons and the CTA section text/button. Raising those foreground/background contrast ratios to ≥4.5:1 clears it, but it changes brand colors, so left as a design decision. `heading-order` (weight 3) also flags two out-of-sequence `<h4>`s.
+- **Accessibility 95 → 100:** `color-contrast` (weight 7) fails on 4 low-contrast elements the hero "View Projects"/"Contact Me" buttons and the CTA section text/button. Raising those foreground/background contrast ratios to ≥4.5:1 clears it, but it changes brand colors, so left as a design decision. `heading-order` (weight 3) also flags two out-of-sequence `<h4>`s.
 - Add a real `og-image.jpg` and replace the Twitter handle / Google verification placeholders in `src/app/[lang]/layout.tsx`.

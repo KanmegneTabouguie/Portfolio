@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "André Kanmegne - Software Engineer Portfolio",
     short_name: "André Portfolio",
-    description: "Portfolio of André Kanmegne, Software Engineer specializing in AI & Platform Engineering — Kubernetes, GitOps, LLM/RAG, and automation.",
+    description: "Portfolio of André Kanmegne, Software Engineer specializing in AI & Platform Engineering Kubernetes, GitOps, LLM/RAG, and automation.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

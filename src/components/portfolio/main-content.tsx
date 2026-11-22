@@ -1,7 +1,6 @@
 // src/components/portfolio/main-content.tsx
 'use client';
 
-import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { LazyMotion, domAnimation } from 'framer-motion';
 import {
@@ -41,35 +40,18 @@ import { Footer } from '@/components/portfolio/footer';
 import { Badge } from '@/components/ui/badge';
 import { ScrollToTop } from '@/components/portfolio/scroll-to-top';
 import { ScrollProgress } from '@/components/portfolio/scroll-progress';
+import { RevealSection } from '@/components/portfolio/reveal-section';
+import { ProjectList } from '@/components/portfolio/project-list';
+import { RecommendationCard } from '@/components/portfolio/recommendation-card';
+import type { PublishedTestimonial } from '@/lib/supabase';
 import { ICON_VARIANTS } from '@/lib/icon-constants';
-
-const ProjectList = dynamic(() => import('@/components/portfolio/project-list').then((m) => ({ default: m.ProjectList })), {
-  ssr: true,
-  loading: () => (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-      {[1, 2].map((i) => (
-        <div key={i} className="bg-card rounded-xl border border-border p-6 animate-pulse">
-          <div className="h-7 bg-muted rounded-md w-3/4 mb-4" />
-          <div className="space-y-2 mb-4">
-            <div className="h-4 bg-muted rounded w-full" />
-            <div className="h-4 bg-muted rounded w-4/5" />
-          </div>
-          <div className="flex gap-2">
-            {[1, 2, 3].map((j) => (
-              <div key={j} className="h-6 bg-muted rounded-full w-16" />
-            ))}
-          </div>
-        </div>
-      ))}
-    </div>
-  ),
-});
 
 interface MainContentProps {
   messages: any;
   lang?: string;
   blogPosts?: any[];
   blogPostTags?: { [postId: string]: any[] };
+  publishedTestimonials?: PublishedTestimonial[];
 }
 
 const iconMap: { [key: string]: LucideIcon } = {
@@ -89,7 +71,7 @@ const iconMap: { [key: string]: LucideIcon } = {
   FlaskConical,
 };
 
-export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTags = {} }: MainContentProps) {
+export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTags = {}, publishedTestimonials = [] }: MainContentProps) {
   const { data, Page, Header: headerData, Hero: heroData, ProjectList: projectListData, ProjectCard: projectCardData, Footer: footerData, Testimonials: testimonialsData, LookingFor: lookingForData, AvailableCTA: availableCTAData, WorkTogether: workTogetherData, Capabilities: capabilitiesData } = messages;
 
   const audienceIcons = [Building2, Rocket, UserRound];
@@ -99,11 +81,11 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
   const projects = data.projects;
   const languages = data.languages;
   const interests = data.interests;
+  const testimonials = [
+    ...(testimonialsData?.items ?? []),
+    ...publishedTestimonials.map((item) => ({ quote: item.quote, author: item.display_name, role: item.role_organization ?? '', avatarUrl: item.avatar_url })),
+  ];
 
-  // Body sections are static (no scroll-reveal) — the whileInView animations were
-  // removed so the body no longer hydrates dozens of framer-motion controllers +
-  // IntersectionObservers (lowers Total Blocking Time). framer-motion is kept only
-  // for the hero entrance + the scroll widgets, under the LazyMotion below.
   return (
     <LazyMotion features={domAnimation}>
     <div className="flex flex-col min-h-screen bg-background">
@@ -118,7 +100,7 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
         <Hero heroData={heroData} />
 
         {/* Projects */}
-        <section id="projects" className="py-10 md:py-16">
+        <RevealSection id="projects" className="py-10 md:py-16">
           <div className="container mx-auto px-4">
             <h2 className="text-center mb-3">{Page.projects.title}</h2>
             {Page.projects.subtitle && (
@@ -126,13 +108,13 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
             )}
             <ProjectList projects={projects} projectListData={projectListData} projectCardData={projectCardData} />
           </div>
-        </section>
+        </RevealSection>
 
-        {/* Engineering Capabilities — the discipline cards (curated summary).
+        {/* Engineering Capabilities the discipline cards (curated summary).
             The exhaustive technology catalogue lives on the dedicated /skills
             page, reached via the "View full tech stack" link below. */}
         {capabilitiesData?.blocks?.length > 0 && (
-          <section id="skills" className="py-10 md:py-16 bg-card">
+          <RevealSection id="skills" className="py-10 md:py-16 bg-card">
             <div className="container mx-auto px-4">
               <h2 className="text-center mb-3">{capabilitiesData.title}</h2>
               {capabilitiesData.subtitle && (
@@ -174,12 +156,12 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
                 </Link>
               </div>
             </div>
-          </section>
+          </RevealSection>
         )}
 
-        {/* Work together — audience-aware CTA (enterprise / startup / individual) */}
+        {/* Work together audience-aware CTA (enterprise / startup / individual) */}
         {workTogetherData && (
-          <section id="work-together" className="py-10 md:py-16">
+          <RevealSection id="work-together" className="py-10 md:py-16">
             <div className="container mx-auto px-4">
               <div className="mx-auto max-w-4xl rounded-3xl border border-border bg-muted px-6 py-12 text-center shadow-e1 md:px-12 md:py-14">
                 {Array.isArray(workTogetherData.audiences) && (
@@ -211,11 +193,11 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
                 </a>
               </div>
             </div>
-          </section>
+          </RevealSection>
         )}
 
         {/* Experience */}
-        <section id="experience" className="py-10 md:py-16 bg-card">
+        <RevealSection id="experience" className="py-10 md:py-16 bg-card">
           <div className="container mx-auto px-4">
             <h2 className="text-center mb-12">{Page.journey.title}</h2>
             <div className="relative max-w-2xl mx-auto">
@@ -238,10 +220,10 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
               </div>
             </div>
           </div>
-        </section>
+        </RevealSection>
 
         {/* Extras */}
-        <section id="extras" className="py-10 md:py-16">
+        <RevealSection id="extras" className="py-10 md:py-16">
           <div className="container mx-auto px-4 text-center">
             <div className="grid md:grid-cols-2 gap-8">
               <div>
@@ -268,33 +250,28 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
               </div>
             </div>
           </div>
-        </section>
+        </RevealSection>
 
         {/* Testimonials */}
-        {testimonialsData?.items?.length > 0 && (
-          <section id="testimonials" className="py-10 md:py-16 bg-card">
+        {testimonials.length > 0 && (
+          <RevealSection id="testimonials" className="py-10 md:py-16 bg-card">
             <div className="container mx-auto px-4">
               <h2 className="text-center mb-12 flex items-center justify-center gap-2">
                 <Quote className={ICON_VARIANTS.sectionHeader} aria-hidden />
                 {testimonialsData.title}
               </h2>
               <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                {testimonialsData.items.map((t: any, i: number) => (
-                  <blockquote key={i} className="rounded-xl border border-border bg-background p-6 text-left">
-                    <p className="text-muted-foreground italic mb-4">&ldquo;{t.quote}&rdquo;</p>
-                    <footer className="text-sm font-medium text-foreground">
-                      — {t.author}{t.role ? `, ${t.role}` : ''}
-                    </footer>
-                  </blockquote>
+                {testimonials.map((t: any, i: number) => (
+                  <RecommendationCard key={`${t.author}-${i}`} quote={t.quote} author={t.author} title={t.role} avatarUrl={t.avatarUrl} />
                 ))}
               </div>
             </div>
-          </section>
+          </RevealSection>
         )}
 
         {/* What I'm looking for */}
         {lookingForData?.items?.length > 0 && (
-          <section id="looking-for" className="py-10 md:py-16">
+          <RevealSection id="looking-for" className="py-10 md:py-16">
             <div className="container mx-auto px-4">
               <h2 className="text-center mb-6 flex items-center justify-center gap-2">
                 <Target className={ICON_VARIANTS.sectionHeader} aria-hidden />
@@ -312,11 +289,11 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
                 ))}
               </ul>
             </div>
-          </section>
+          </RevealSection>
         )}
 
         {/* Contact */}
-        <section id="contact" className="py-10 md:py-16 bg-subtle-gradient">
+        <RevealSection id="contact" className="py-10 md:py-16 bg-subtle-gradient">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="mb-2">{Page.contact.title}</h2>
@@ -324,12 +301,12 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
             </div>
             <BookCall contactEmail={data.contact?.email} />
           </div>
-        </section>
+        </RevealSection>
       </main>
 
       {/* Available for opportunities banner */}
       {availableCTAData && (
-        <section className="py-16 bg-primary text-primary-foreground">
+        <RevealSection className="py-16 bg-primary text-primary-foreground">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">{availableCTAData.title}</h2>
             <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto text-lg leading-relaxed">
@@ -343,7 +320,7 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
               {availableCTAData.cta}
             </a>
           </div>
-        </section>
+        </RevealSection>
       )}
 
       <Footer footerData={footerData} data={data} />

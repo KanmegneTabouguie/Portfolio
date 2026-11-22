@@ -105,7 +105,7 @@ export default {
         '2xl': 'calc(var(--radius) + 16px)',
         pill: '9999px',
       },
-      // Google Material elevation (tinted shadow — grey-800 rgba(60,64,67,…)),
+      // Google Material elevation (tinted shadow grey-800 rgba(60,64,67,…)),
       // NOT the flat rgba(0,0,0,.1) default. Used for cards, the app bar on scroll,
       // and raised buttons.
       boxShadow: {

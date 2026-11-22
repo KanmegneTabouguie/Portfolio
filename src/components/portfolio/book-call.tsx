@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 
 // Code-split the Cal.com embed into its own chunk (ssr:false) so its ~440KB of
-// JS is NOT in the initial page bundle — it's fetched only when <Cal> first
+// JS is NOT in the initial page bundle it's fetched only when <Cal> first
 // renders (which, with the IntersectionObserver gate below, is on scroll).
 const Cal = dynamic(() => import("@calcom/embed-react"), {
   ssr: false,
@@ -26,7 +26,7 @@ export function BookCall({ contactEmail }: { contactEmail?: string }) {
   const [inView, setInView] = useState(false);
 
   // Defer mounting the Cal.com embed until the contact section scrolls near the
-  // viewport. This keeps the third-party iframe — its cookies + ~2MB of JS — OFF
+  // viewport. This keeps the third-party iframe its cookies + ~2MB of JS OFF
   // the initial page load, so Lighthouse (which audits the load trace without
   // scrolling to the footer) stays clean on Performance AND Best Practices.
   // Real visitors still get the inline calendar the moment they reach it.

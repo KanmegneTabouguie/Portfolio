@@ -19,10 +19,11 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Exclude Next.js internals, static assets, and metadata routes
+  // Exclude API routes, Next.js internals, static assets, and metadata routes
   // (manifest.webmanifest, robots.txt, sitemap.xml) so they are not
-  // redirected into the /[lang] prefix and returned as 404.
+  // redirected into the /[lang] prefix and returned as 404. API routes live at
+  // /api/* (not under /[lang]), so they must never be locale-prefixed.
   matcher: [
-    '/((?!_next/static|_next/image|favicon.ico|manifest.webmanifest|robots.txt|sitemap.xml|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|txt|xml|webmanifest)$).*)',
+    '/((?!api|_next/static|_next/image|favicon.ico|manifest.webmanifest|robots.txt|sitemap.xml|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|txt|xml|webmanifest)$).*)',
   ],
 };

@@ -1,4 +1,4 @@
-# Robots.txt — Andre Kanmegne Portfolio (devandre.sbs)
+# Robots.txt Andre Kanmegne Portfolio (devandre.sbs)
 # https://www.robotstxt.org/robotstxt.html
 
 User-agent: *

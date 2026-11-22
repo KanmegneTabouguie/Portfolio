@@ -7,7 +7,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     const dictionary = await getDictionary(lang);
     const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.devandre.sbs';
     const title = `${dictionary.data.fullName ?? dictionary.data.name} - Resume`;
-    const description = `Professional resume of ${dictionary.data.fullName ?? dictionary.data.name} — ${dictionary.data.title}. Experience, skills, projects, and education.`;
+    const description = `Professional resume of ${dictionary.data.fullName ?? dictionary.data.name} ${dictionary.data.title}. Experience, skills, projects, and education.`;
 
     return {
         title,

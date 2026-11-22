@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "André Kanmegne | Software Engineer — Full-Stack, Cloud & AI",
-    "description": "André Kanmegne — Software Engineer — Full-Stack, Cloud/DevOps und AI Engineering. Ich baue KI-gestützte Produkte von Anfang bis Ende und betreibe die cloud-native Plattform, auf der sie laufen: ein produktives DORA-Compliance-Produkt und eine produktive Kubernetes-Versicherungsplattform."
+    "title": "André Kanmegne | Software Engineer Full-Stack, Cloud & AI",
+    "description": "André Kanmegne Software Engineer Full-Stack, Cloud/DevOps und AI Engineering. Ich baue KI-gestützte Produkte von Anfang bis Ende und betreibe die cloud-native Plattform, auf der sie laufen: ein produktives DORA-Compliance-Produkt und eine produktive Kubernetes-Versicherungsplattform."
   },
   "Header": {
     "projects": "Projekte",
@@ -20,13 +20,13 @@
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "name": "André Kanmegne",
-    "title": "Software Engineer —",
+    "title": "Software Engineer",
     "titleHighlight": "Full-Stack · Cloud & DevOps · KI",
     "location": "Paris, Frankreich",
-    "description1": "Ich baue KI-gestützte Produkte von Anfang bis Ende — und betreibe die cloud-native Plattform, auf der sie laufen. Von der Fachanforderung zu sicherer, beobachtbarer Software in Produktion.",
-    "description2": "Mein Vorzeigeprodukt ist Retrieva — eine produktive DORA-Compliance-Plattform (Next.js · RAG · PostgreSQL) — betrieben auf einer produktiven Kubernetes-Plattform, die das komplette Informationssystem eines B2B-Versicherers abbildet. Sehen Sie sich die Fallstudien unten an.",
+    "description1": "Ich baue KI-gestützte Produkte von Anfang bis Ende und betreibe die cloud-native Plattform, auf der sie laufen. Von der Fachanforderung zu sicherer, beobachtbarer Software in Produktion.",
+    "description2": "Mein Vorzeigeprodukt ist Retrieva eine produktive DORA-Compliance-Plattform (Next.js · RAG · PostgreSQL) betrieben auf einer produktiven Kubernetes-Plattform, die das komplette Informationssystem eines B2B-Versicherers abbildet. Sehen Sie sich die Fallstudien unten an.",
     "whatIBuildTitle": "Expertise & Leistungen:",
-    "tagline": "Architekt in der Denkweise, Ingenieur im Handwerk — Ich vereine Sicherheit, Automatisierung und künstliche Intelligenz.",
+    "tagline": "Architekt in der Denkweise, Ingenieur im Handwerk Ich vereine Sicherheit, Automatisierung und künstliche Intelligenz.",
     "skills": {
       "fullstack": {
         "title": "Enterprise-Plattformen (Full-Stack)",
@@ -90,7 +90,7 @@
     },
     "contact": {
       "title": "Kontakt aufnehmen",
-      "subtitle": "Unternehmen, Startups oder Einzelpersonen — wenn Sie ein Projekt im Kopf haben, buchen Sie ein 20-minütiges Gespräch oder schreiben Sie mir."
+      "subtitle": "Unternehmen, Startups oder Einzelpersonen wenn Sie ein Projekt im Kopf haben, buchen Sie ein 20-minütiges Gespräch oder schreiben Sie mir."
     }
   },
   "ProjectList": {
@@ -115,7 +115,7 @@
     "title": "Was andere sagen",
     "items": [
       {
-        "quote": "Einer der engagiertesten Auszubildenden, mit denen ich je zusammengearbeitet habe — von Natur aus neugierig, übernimmt schnell Verantwortung und lässt sich von keiner Herausforderung einschüchtern.",
+        "quote": "Einer der engagiertesten Auszubildenden, mit denen ich je zusammengearbeitet habe von Natur aus neugierig, übernimmt schnell Verantwortung und lässt sich von keiner Herausforderung einschüchtern.",
         "author": "Véronique Deschampt",
         "role": "IT-Manager, HDI Global SE France"
       },
@@ -130,20 +130,20 @@
     "title": "Wonach ich suche",
     "subtitle": "Ich bin offen für Möglichkeiten, bei denen ich:",
     "items": [
-      "KI-gestützte Produkte von Anfang bis Ende bauen — von der Fachanforderung bis zur Produktion",
-      "Cloud-native Plattformen und KI-Infrastrukturen entwerfen und betreiben — RAG, Agents, LLMOps",
-      "Technologie an Geschäftsergebnissen ausrichten — Compliance (DORA / ACPR), Automatisierung, messbarer ROI",
-      "Als Software Engineer arbeiten — Full-Stack, Cloud/DevOps und AI Engineering"
+      "KI-gestützte Produkte von Anfang bis Ende bauen von der Fachanforderung bis zur Produktion",
+      "Cloud-native Plattformen und KI-Infrastrukturen entwerfen und betreiben RAG, Agents, LLMOps",
+      "Technologie an Geschäftsergebnissen ausrichten Compliance (DORA / ACPR), Automatisierung, messbarer ROI",
+      "Als Software Engineer arbeiten Full-Stack, Cloud/DevOps und AI Engineering"
     ]
   },
   "AvailableCTA": {
     "title": "Verfügbar ab Oktober 2027",
-    "subtitle": "Suche eine Festanstellung als Software Engineer, um zuverlässige Enterprise-KI und -Automatisierung zu bauen — vom Anwendungscode bis in die Produktion. Versicherungs-/Finanz-DSI, Cloud-Beratungen oder Scale-ups, die ihre interne Plattform aufbauen.",
+    "subtitle": "Suche eine Festanstellung als Software Engineer, um zuverlässige Enterprise-KI und -Automatisierung zu bauen vom Anwendungscode bis in die Produktion. Versicherungs-/Finanz-DSI, Cloud-Beratungen oder Scale-ups, die ihre interne Plattform aufbauen.",
     "cta": "Gespräch buchen"
   },
   "WorkTogether": {
     "title": "Lassen Sie uns zusammenarbeiten",
-    "subtitle": "Ob Unternehmen, das seine Plattform modernisiert, Startup, das sein erstes KI-Produkt startet, oder Einzelperson mit einer Idee — wenn Sie KI-, Cloud-native- oder Full-Stack-Engineering brauchen, lassen Sie uns sprechen.",
+    "subtitle": "Ob Unternehmen, das seine Plattform modernisiert, Startup, das sein erstes KI-Produkt startet, oder Einzelperson mit einer Idee wenn Sie KI-, Cloud-native- oder Full-Stack-Engineering brauchen, lassen Sie uns sprechen.",
     "audiences": [
       "Unternehmen",
       "Startups",
@@ -171,7 +171,7 @@
   "data": {
     "name": "André",
     "fullName": "André Kanmegne",
-    "title": "Software Engineer · AI & Platform Engineering — LLM · RAG · Kubernetes · GitOps · Automation",
+    "title": "Software Engineer · AI & Platform Engineering LLM · RAG · Kubernetes · GitOps · Automation",
     "location": "Paris, Frankreich",
     "contact": {
       "email": "kanmegneandre@gmail.com",
@@ -179,7 +179,7 @@
       "github": "https://github.com/AndreLiar",
       "linkedin": "https://www.linkedin.com/in/andre-kanmegne-dev"
     },
-    "summary": "Software Engineer — Full-Stack, Cloud/DevOps und AI Engineering — ich entwerfe und betreibe produktionsreife Systeme, die sicher, beobachtbar, KI-nativ und compliance-ready sind. Autor der Minicloud-Plattform: ein 90-Phasen-Enterprise-Kubernetes-Projekt, das das vollständige IS eines B2B-Versicherungsunternehmens simuliert — 54+ aktive Workloads, Zero-Trust OPA Gatekeeper, vollständige KI-Governance (LiteLLM + vLLM + Qdrant RAG + Langfuse + minicloud-crew-agent), ERPNext PCG 2025 + TSCA + Factur-X und eine minicloud agent factory architecture. Derzeit IT-Automation-Engineer-Auszubildender bei HDI Global SE France.",
+    "summary": "Software Engineer Full-Stack, Cloud/DevOps und AI Engineering ich entwerfe und betreibe produktionsreife Systeme, die sicher, beobachtbar, KI-nativ und compliance-ready sind. Autor der Minicloud-Plattform: ein 90-Phasen-Enterprise-Kubernetes-Projekt, das das vollständige IS eines B2B-Versicherungsunternehmens simuliert 54+ aktive Workloads, Zero-Trust OPA Gatekeeper, vollständige KI-Governance (LiteLLM + vLLM + Qdrant RAG + Langfuse + minicloud-crew-agent), ERPNext PCG 2025 + TSCA + Factur-X und eine minicloud agent factory architecture. Derzeit IT-Automation-Engineer-Auszubildender bei HDI Global SE France.",
     "resumeSkills": [
       {
         "title": "Cloud, DevOps & Plattform",
@@ -289,7 +289,8 @@
               "Django",
               "FastAPI",
               "Spring Boot",
-              "Spring Modulith"
+              "Spring Modulith",
+              "Spring Security"
             ]
           },
           {
@@ -297,16 +298,24 @@
             "items": [
               "Entity Framework Core",
               "Prisma",
-              "SQLAlchemy"
+              "SQLAlchemy",
+              "Hibernate / Spring Data JPA",
+              "TypeORM",
+              "Drizzle ORM",
+              "Flyway",
+              "Alembic"
             ]
           },
           {
             "name": "Datenbanken",
             "items": [
-              "Microsoft SQL Server",
               "PostgreSQL",
               "MongoDB",
-              "Redis"
+              "Redis",
+              "CloudNativePG",
+              "ClickHouse",
+              "MinIO (S3)",
+              "MariaDB"
             ]
           },
           {
@@ -314,8 +323,9 @@
             "items": [
               "Apache Kafka",
               "RabbitMQ",
-              "Azure Service Bus",
-              "Redis Pub/Sub"
+              "Redis Pub/Sub",
+              "NATS JetStream",
+              "Debezium (CDC)"
             ]
           },
           {
@@ -328,7 +338,12 @@
               "Serverless",
               "SOA (Service-Oriented)",
               "Modular Monolith",
-              "Domain-Driven Design"
+              "Domain-Driven Design",
+              "CQRS",
+              "Hexagonal (Ports & Adapters)",
+              "Strangler Fig / ACL",
+              "Change Data Capture (CDC)",
+              "BFF"
             ]
           },
           {
@@ -338,7 +353,8 @@
               "GraphQL",
               "WebSockets",
               "gRPC",
-              "SOAP"
+              "SOAP",
+              "OpenAPI / Swagger"
             ]
           },
           {
@@ -350,7 +366,10 @@
               "Vitest",
               "Selenium",
               "Playwright",
-              "SonarQube / CodeQL"
+              "SonarQube / CodeQL",
+              "Testcontainers",
+              "Schemathesis",
+              "ArchUnit"
             ]
           }
         ]
@@ -365,7 +384,9 @@
             "items": [
               "React",
               "Next.js",
-              "React Native"
+              "React Native",
+              "Angular",
+              "Astro"
             ]
           },
           {
@@ -430,7 +451,10 @@
               "GitOps",
               "Git",
               "Kargo",
-              "Backstage (IDP)"
+              "Backstage (IDP)",
+              "External Secrets Operator",
+              "cert-manager",
+              "Vault"
             ]
           },
           {
@@ -440,7 +464,10 @@
               "Grafana",
               "ELK Stack (Elasticsearch, Logstash, Kibana)",
               "Alertmanager",
-              "Tracing (OpenTelemetry)"
+              "Tracing (OpenTelemetry)",
+              "Loki",
+              "Tempo",
+              "Sentry"
             ]
           },
           {
@@ -455,49 +482,60 @@
       {
         "title": "KI & Intelligente Automatisierung",
         "Icon": "BrainCircuit",
-        "description": "Enterprise KI-Lebenszyklus: von der agentischen Orchestrierung bis zu Produktions-ML-Pipelines",
+        "description": "Enterprise KI-Lebenszyklus: von agentischer Orchestrierung und RAG bis zu governanten produktiven LLM-Systemen",
         "subcategories": [
           {
-            "name": "Agentische Orchestrierung",
+            "name": "Agentische Systeme & Automatisierung",
             "items": [
-              "LangChain",
-              "LangGraph",
-              "CrewAI",
+              "LangChain / LangGraph",
+              "CrewAI / AutoGen / Semantic Kernel",
               "MCP (Model Context Protocol)",
-              "RAG",
-              "Guardrails",
               "Agentic Harness",
-              "Semantic Kernel",
-              "AutoGen"
+              "KI-Automatisierung mit n8n"
             ]
           },
           {
-            "name": "KI-Integration & Automatisierung",
+            "name": "RAG & Wissenssysteme",
             "items": [
-              "n8n",
-              "Hugging Face",
+              "Retrieval-Augmented Generation (RAG)",
+              "Qdrant (Vektordatenbank)",
+              "Embeddings",
+              "Dokumentenverarbeitung mit Docling",
+              "Hybride Suche (BM25 + Vektor)",
+              "Cross-Encoder Reranking"
+            ]
+          },
+          {
+            "name": "LLM-Anbieter & Integration",
+            "items": [
               "OpenAI API",
               "Anthropic (Claude)",
               "Gemini API",
-              "LiteLLM",
-              "vLLM",
-              "Qdrant (Vector DB)",
-              "Langfuse (LLM Observability)",
               "Amazon Bedrock",
               "Mistral",
-              "Prompt Engineering",
-              "Embeddings",
-              "Cost / Latency Optimization"
+              "Hugging Face"
             ]
           },
           {
-            "name": "Modellierung & MLOps",
+            "name": "LLMOps & Produktions-KI",
             "items": [
-              "PyTorch",
-              "MLflow",
-              "Fine-tuning (PEFT/LoRA)",
-              "Ollama",
-              "RLHF"
+              "LiteLLM-Gateway & Multi-Provider-Routing",
+              "Model Serving (vLLM / Ollama)",
+              "LLM Observability (Langfuse)",
+              "LLM- & RAG-Evaluation (RAGAS, LLM-as-Judge)",
+              "Prompt Engineering & Versionierung",
+              "Kosten, Latenz & Zuverlässigkeit",
+              "Fine-tuning (PEFT/LoRA)"
+            ]
+          },
+          {
+            "name": "KI-Governance & Verantwortungsvolle KI",
+            "items": [
+              "Guardrails, PII/DLP & Content Safety",
+              "Modellzugriffsrichtlinien & RBAC",
+              "Nutzungsbudgets & Provider-Governance",
+              "Audit-Trails & Rückverfolgbarkeit",
+              "KI-Risiken & Regulatorische Compliance"
             ]
           }
         ]
@@ -505,45 +543,43 @@
       {
         "title": "Daten-Engineering & Analytik",
         "Icon": "Database",
-        "description": "Vollständiger Daten-Lebenszyklus: von der Ingestion über Warehousing bis zur Echtzeit-Analytik",
+        "description": "Vollständiger Daten-Lebenszyklus: von Ingestion und Lakehouse-Transformation bis zu governter BI und Machine Learning",
         "subcategories": [
           {
-            "name": "Data Lakes & Warehouses",
+            "name": "Data Lake & Analytics-Speicher",
             "items": [
-              "Azure Data Lake Storage",
-              "Amazon S3",
-              "Snowflake",
-              "Databricks (Lakehouse)",
-              "Azure Synapse Analytics"
+              "Amazon S3 Data Lake",
+              "Apache Parquet",
+              "PostgreSQL / CloudNativePG"
             ]
           },
           {
             "name": "Daten-Ingestion & Pipelines",
             "items": [
-              "Apache Airflow",
-              "Azure Data Factory",
-              "Talend",
-              "Fivetran",
-              "Airbyte"
+              "dlt (Data Load Tool)",
+              "DuckDB",
+              "Dagster (Asset-Orchestrierung)",
+              "Batch-ETL/ELT-Pipelines"
             ]
           },
           {
             "name": "Transformation & Semantic Layer",
             "items": [
               "dbt (Datenmodellierung)",
-              "Apache Spark",
-              "Cube.js (Semantic Layer)",
-              "ETL/ELT Architektur"
+              "DuckDB (OLAP)",
+              "Cube (Semantic Layer)",
+              "Medallion Architecture",
+              "Star Schema / Data Marts"
             ]
           },
           {
             "name": "BI & KI-Analytik",
             "items": [
               "Power BI",
-              "Tableau",
-              "Looker",
               "Streamlit (KI Data Apps)",
-              "Pandas / NumPy"
+              "Pandas / NumPy",
+              "Metabase",
+              "MLflow / scikit-learn"
             ]
           }
         ]
@@ -551,12 +587,13 @@
       {
         "title": "Enterprise Architektur, Sicherheit & Governance",
         "Icon": "Type",
-        "description": "Identitätsverwaltung, Enterprise-Plattformen und regulatorische Compliance",
+        "description": "Identität, Enterprise-Systeme, regulatorische Governance sowie Anwendungs- und Plattformsicherheit",
         "subcategories": [
           {
             "name": "Identity & Access Management (IAM)",
             "items": [
               "Keycloak",
+              "Authentik",
               "OAuth2 / OIDC",
               "SAML / Single Sign-On",
               "RBAC & Zero Trust Architektur",
@@ -576,11 +613,11 @@
           {
             "name": "Governance & Compliance",
             "items": [
-              "DSGVO & EU AI Act Compliance",
-              "Rückverfolgbarkeit & Auditierbarkeit",
-              "KI-Ethik & Sicherheit",
-              "DORA",
-              "EU AI Act"
+              "DSGVO & Privacy Engineering",
+              "DORA & ICT-Drittparteienrisiko",
+              "Rückverfolgbarkeit, Audit & Nachweise",
+              "AML- / Sanktionsprüfung (OpenSanctions)",
+              "Regulatorische Kontrollen & Risikomanagement"
             ]
           },
           {
@@ -594,13 +631,21 @@
           {
             "name": "Anwendungs- & API-Sicherheit",
             "items": [
-              "API Security",
-              "OWASP API Security Top 10",
-              "OWASP Top 10",
+              "API-Sicherheit & OWASP Top 10",
               "SAST / DAST",
               "Threat Modeling",
-              "Supply-Chain Security (Cosign / SBOM / Trivy)",
-              "Secrets Management (Vault)"
+              "Secrets Management (Vault)",
+              "Presidio (PII / DLP)"
+            ]
+          },
+          {
+            "name": "Plattform- & Supply-Chain-Sicherheit",
+            "items": [
+              "Policy as Code (OPA / Gatekeeper)",
+              "Runtime-Sicherheit (Falco)",
+              "Schwachstellen-Scanning (Trivy)",
+              "Image-Signierung & SBOM (Cosign / Syft)",
+              "Zero-Trust Network Policies"
             ]
           }
         ]
@@ -608,7 +653,7 @@
       {
         "title": "Projektmanagement & Delivery-Methoden",
         "Icon": "Workflow",
-        "description": "Wie ich Delivery plane und steuere — agil im Alltag, prädiktiv wenn ein fixer Scope es erfordert.",
+        "description": "Wie ich Delivery plane und steuere agil im Alltag, prädiktiv wenn ein fixer Scope es erfordert.",
         "subcategories": [
           {
             "name": "Agile & Lean",
@@ -642,16 +687,16 @@
     ],
     "projects": [
       {
-        "title": "Retrieva — DORA-Compliance-Plattform",
-        "oneLinePitch": "Die meisten Finanzunternehmen sind durch den DORA-Probelauf 2024 gefallen. Retrieva macht aus der Drittparteien-ICT-Risiko-Compliance statt Tabellen-Chaos echte Nachweise — aus Lieferantendokumenten werden eine LLM-bewertete Gap-Analyse und ein Ein-Klick-Export des EBA-Informationsregisters.",
-        "purpose": "Mein RNCP39583-Zertifizierungsprodukt (ein eigenständiges Produkt, das auf der Plattform läuft, getrennt vom Versicherungs-IS): Retrieva automatisiert die DORA-Compliance (EU 2022/2554) für Drittparteien-ICT-Risiko bei Finanzunternehmen — Gap-Analyse der Lieferantendokumentation, LLM-bewertete Fragebögen, ein Compliance-Copilot, 24-Stunden-Monitoring-Alerts und Export des EBA-Informationsregisters (Artikel 28(3)).",
-        "role": "Full-Stack-/AI-Engineer & Product Owner. Entwurf und Umsetzung des mandantenfähigen SaaS end-to-end — Express-Backend, Next.js-Frontend, die RAG-+-Assessment-Pipeline und die GitOps-/Kargo-Delivery auf der Plattform.",
+        "title": "Retrieva DORA-Compliance-Plattform",
+        "oneLinePitch": "Die meisten Finanzunternehmen sind durch den DORA-Probelauf 2024 gefallen. Retrieva macht aus der Drittparteien-ICT-Risiko-Compliance statt Tabellen-Chaos echte Nachweise aus Lieferantendokumenten werden eine LLM-bewertete Gap-Analyse und ein Ein-Klick-Export des EBA-Informationsregisters.",
+        "purpose": "Mein RNCP39583-Zertifizierungsprodukt (ein eigenständiges Produkt, das auf der Plattform läuft, getrennt vom Versicherungs-IS): Retrieva automatisiert die DORA-Compliance (EU 2022/2554) für Drittparteien-ICT-Risiko bei Finanzunternehmen Gap-Analyse der Lieferantendokumentation, LLM-bewertete Fragebögen, ein Compliance-Copilot, 24-Stunden-Monitoring-Alerts und Export des EBA-Informationsregisters (Artikel 28(3)).",
+        "role": "Full-Stack-/AI-Engineer & Product Owner. Entwurf und Umsetzung des mandantenfähigen SaaS end-to-end Express-Backend, Next.js-Frontend, die RAG-+-Assessment-Pipeline und die GitOps-/Kargo-Delivery auf der Plattform.",
         "impact": "4 Delivery-Phasen in Produktion · Ein-Klick-Export des EBA-Informationsregisters (RT.01.01→RT.04.01) · mandantenfähiges RBAC · DORA-Gap-Analyse pro Artikel (abgedeckt / teilweise / fehlend).",
         "features": [
           "DORA-Gap-Analyse: Upload von Lieferantendokumenten (PDF/DOCX/XLSX) → semantisches Chunking → Qdrant → ein LLM klassifiziert die Abdeckung pro DORA-Artikel (abgedeckt / teilweise / fehlend).",
           "Compliance-KI-Copilot: intent-klassifiziertes RAG über Ihre Dokumentation + DORA-Artikel, mit Reranking, Kontextkompression und Antwortvalidierung.",
           "Lieferanten-Fragebögen automatisch generiert und LLM-bewertet; 24-Stunden-BullMQ-Monitoring-Alerts (Zertifikatsablauf, Vertragsverlängerung, überfällige Jahresprüfungen).",
-          "Ein-Klick-Export des EBA-Informationsregisters — eine 4-Blatt-XLSX-Arbeitsmappe (DORA Artikel 28(3), RT.01.01 → RT.04.01).",
+          "Ein-Klick-Export des EBA-Informationsregisters eine 4-Blatt-XLSX-Arbeitsmappe (DORA Artikel 28(3), RT.01.01 → RT.04.01).",
           "Mandantenfähiges SaaS: Workspace-Isolation, JWT + Refresh-Tokens, RBAC (owner/admin/member/viewer) und LLM-Output-Guardrails."
         ],
         "stack": [
@@ -666,10 +711,10 @@
           "Kargo (2 Images)",
           "Docker / Kubernetes"
         ],
-        "whyItMatters": "DORA ist ein echter, ungelöster Marktschmerz: im ESA-Dry-Run 2024 bestanden nur ~6,5% der Finanzunternehmen alle 116 Prüfungen des Informationsregisters — Tabellen können den Graphen Unternehmen→Vertrag→Funktion→Unterauftragnehmer nicht abbilden. Retrieva modelliert diesen Graphen und automatisiert Bewertung + Export. Es ist mein RNCP39583-Zertifizierungsergebnis und ein echtes Produkt.",
+        "whyItMatters": "DORA ist ein echter, ungelöster Marktschmerz: im ESA-Dry-Run 2024 bestanden nur ~6,5% der Finanzunternehmen alle 116 Prüfungen des Informationsregisters Tabellen können den Graphen Unternehmen→Vertrag→Funktion→Unterauftragnehmer nicht abbilden. Retrieva modelliert diesen Graphen und automatisiert Bewertung + Export. Es ist mein RNCP39583-Zertifizierungsergebnis und ein echtes Produkt.",
         "differentiators": [
-          "Ein echtes regulatorisches Produkt (DORA / EU 2022/2554), gebaut nach der EBA-Informationsregister-Spezifikation — keine Demo.",
-          "Intent-klassifiziertes RAG mit Reranking, Kontextkompression und Antwortvalidierung — LLMOps, kein naiver Chatbot.",
+          "Ein echtes regulatorisches Produkt (DORA / EU 2022/2554), gebaut nach der EBA-Informationsregister-Spezifikation keine Demo.",
+          "Intent-klassifiziertes RAG mit Reranking, Kontextkompression und Antwortvalidierung LLMOps, kein naiver Chatbot.",
           "Läuft auf meiner eigenen Plattform: per GitOps ausgeliefert und von Kargo dev→prod promotet (Git-Warehouse, 2 Images), mit eigener Qdrant-Collection + PostgreSQL-Datastore."
         ],
         "link": "https://retrieva.online",
@@ -692,12 +737,12 @@
         ],
         "liveEndpoints": [
           {
-            "label": "Retrieva — Live-Anwendung",
+            "label": "Retrieva Live-Anwendung",
             "command": "https://retrieva.online",
             "url": "https://retrieva.online"
           },
           {
-            "label": "Retrieva — Produkt- & Architektur-Doku",
+            "label": "Retrieva Produkt- & Architektur-Doku",
             "command": "https://andrelair-platform.github.io/retrieva/",
             "url": "https://andrelair-platform.github.io/retrieva/"
           }
@@ -722,8 +767,8 @@
         ]
       },
       {
-        "title": "ktayl Policy Service — Versicherungs-PAS (Go)",
-        "oneLinePitch": "Der transaktionale Kern eines Versicherers, richtig gebaut — ein Policen-Verwaltungs-Service in Go, der den kompletten Vertragslebenszyklus end-to-end abwickelt, belegt durch eine echte Police, die live über einen service-übergreifenden Machine-to-Machine-Aufruf gebunden wurde.",
+        "title": "ktayl Policy Service Versicherungs-PAS (Go)",
+        "oneLinePitch": "Der transaktionale Kern eines Versicherers, richtig gebaut ein Policen-Verwaltungs-Service in Go, der den kompletten Vertragslebenszyklus end-to-end abwickelt, belegt durch eine echte Police, die live über einen service-übergreifenden Machine-to-Machine-Aufruf gebunden wurde.",
         "purpose": "Das führende System für Versicherungsverträge im ktayl-solution-IS. Es besitzt den Vertragslebenszyklus und stellt ihn als governte REST-API bereit, die andere Domänen (Underwriting, Billing) aufrufen, um echte Verträge auszustellen und zu aktivieren.",
         "role": "Backend- / Software Engineer. Ich habe das Domänenmodell, den Go-Service, das PostgreSQL-Schema und die Migrationen, den OpenAPI-Vertrag, die Machine-to-Machine-Auth und das GitOps-Deployment entworfen.",
         "impact": "In Produktion: ein echter Vertrag (UW-369188ABE405, 400 €) end-to-end über einen serviceübergreifenden Machine-to-Machine-Aufruf ausgestellt · vollständiger Zyklus Anlage→Einreichung→Aktivierung · idempotente Neuausstellung.",
@@ -741,7 +786,7 @@
           "Docker",
           "ArgoCD/Kargo (GitOps)"
         ],
-        "whyItMatters": "Das ist der Beweis „ein Software Engineer baut einen echten Fachservice und hält ihn in Produktion“: ein Domänen-Microservice mit versioniertem Vertrag, gesicherter Service-zu-Service-Auth, Events, Migrationen und vollständiger Testpyramide — keine CRUD-Demo.",
+        "whyItMatters": "Das ist der Beweis „ein Software Engineer baut einen echten Fachservice und hält ihn in Produktion“: ein Domänen-Microservice mit versioniertem Vertrag, gesicherter Service-zu-Service-Auth, Events, Migrationen und vollständiger Testpyramide keine CRUD-Demo.",
         "differentiators": [
           "Serviceübergreifende Ausstellung real in Prod bewiesen (Underwriting → policy-service via Client-Credentials-M2M), kein gemockter Aufruf.",
           "Contract-first: OpenAPI + Contract-Tests fingen Format-Bugs (RFC3339) vor dem Merge ab.",
@@ -783,11 +828,11 @@
         "role": "KI-Plattformingenieur. Entwurf der 8-Provider-Routing-Topologie und der 3-stufigen Fallback-Kette, Implementierung von Presidio PII/DLP als Pre-Call-LiteLLM-Guardrail mit finanzspezifischer Entity-Allow-List (DATE_TIME und LOCATION ausgeschlossen, um Jahre und Länderbezeichnungen nicht zu maskieren), Aufbau des 3-stufigen Abteilungsschlüssel-Governance-Modells mit Budget-Caps und Modell-Allowlists, Konfiguration des Circuit Breakers (cooldown_time=60s, allowed_fails=3), Deployment von Langfuse v3.201.1 mit ClickHouse+Valkey und Authentik OIDC-Integration sowie Erstellung des Grafana-Kostendashboards mit SQL-Abfragen auf LiteLLMs PostgreSQL-Nutzungstabellen.",
         "impact": "Anwendungen überstehen einen Provider-Ausfall ohne Codeänderung (3-stufige Fallback-Kette) · Cloud-first-Routing senkt die deepseek-r1-Inferenz von 40+s (lokale CPU) auf 5-8s · Abteilungs-Budget-Caps erzwingen FinOps-Grenzen auf API-Ebene · jede Anfrage wird PII-anonymisiert (Presidio) und in Langfuse mit Kosten, Latenz und Modell-Metadaten protokolliert.",
         "features": [
-          "8-Provider-Routing: Groq, OpenAI, Gemini, DeepSeek, Mistral, Anthropic Claude, HuggingFace featherless-ai, Ollama — einzelner LiteLLM-Endpoint",
-          "Intelligente Fallback-Kette: Ollama → Groq → DeepSeek — automatisches Failover bei Provider-Ausfall",
-          "Presidio PII/DLP Guardrail — Pre-Call-PII-Maskierung mit finanzspezifischer Entity-Allow-List (Jahre, Orte, URLs ausgeschlossen)",
+          "8-Provider-Routing: Groq, OpenAI, Gemini, DeepSeek, Mistral, Anthropic Claude, HuggingFace featherless-ai, Ollama einzelner LiteLLM-Endpoint",
+          "Intelligente Fallback-Kette: Ollama → Groq → DeepSeek automatisches Failover bei Provider-Ausfall",
+          "Presidio PII/DLP Guardrail Pre-Call-PII-Maskierung mit finanzspezifischer Entity-Allow-List (Jahre, Orte, URLs ausgeschlossen)",
           "3-stufige Abteilungsschlüssel-Governance: Budget-Caps, Modell-Allowlists und Nutzungsquoten pro Abteilung",
-          "Circuit Breaker (Cooldown=60s, allowed_fails=3) + Valkey Prompt Cache (Exact-Match, 600s TTL) — Resilienz und Kostenoptimierung",
+          "Circuit Breaker (Cooldown=60s, allowed_fails=3) + Valkey Prompt Cache (Exact-Match, 600s TTL) Resilienz und Kostenoptimierung",
           "Langfuse LLMOps (v3.201.1 + ClickHouse + Valkey + Authentik OIDC) + Grafana-Kostendashboard via PostgreSQL SQL"
         ],
         "stack": [
@@ -805,11 +850,11 @@
           "GitHub Actions"
         ],
         "architecture": [
-          "Modell-Aliasing-Schicht: Freundliche Namen (z.B. 'gpt-4o', 'claude-sonnet') werden auf providerspezifische Modell-IDs in der LiteLLM-Konfiguration gemappt — Aufrufer verwenden stabile Aliase unabhängig davon, welcher Provider die Anfrage tatsächlich bedient",
+          "Modell-Aliasing-Schicht: Freundliche Namen (z.B. 'gpt-4o', 'claude-sonnet') werden auf providerspezifische Modell-IDs in der LiteLLM-Konfiguration gemappt Aufrufer verwenden stabile Aliase unabhängig davon, welcher Provider die Anfrage tatsächlich bedient",
           "Budget-Enforcement auf API-Schlüsselebene, nicht der Anwendungsschicht: LiteLLM VirtualKey speichert max_budget + allowed_models pro Abteilung; der Gateway lehnt überschrittene oder nicht im Allowlist enthaltene Anfragen ab, bevor sie einen Provider erreichen",
-          "Presidio pre_call_hook: DATE_TIME- und LOCATION-Entitäten werden explizit vom Presidio-Analyzer ausgeschlossen — eine Notwendigkeit für Finanzabfragen, wo '2024' und 'France' bedeutungsvolle Daten sind, keine zu maskierende PII",
+          "Presidio pre_call_hook: DATE_TIME- und LOCATION-Entitäten werden explizit vom Presidio-Analyzer ausgeschlossen eine Notwendigkeit für Finanzabfragen, wo '2024' und 'France' bedeutungsvolle Daten sind, keine zu maskierende PII",
           "ClickHouse als Langfuse-Analytics-Backend statt PostgreSQL: Hochkardinale Trace-Schreibvorgänge (Kosten, Latenz, Tokens pro Anfrage) sättigen den PostgreSQL-Schreibdurchsatz bei Eval-Pipeline-Skalierung; ClickHouse OLAP bewältigt dieselbe Last ohne Schema-Konflikte",
-          "Grafana-Dashboard deklarativ bereitgestellt: Das Kostendashboard-JSON wird in Git als ConfigMap mit Label grafana_dashboard: '1' gespeichert — der Grafana-Sidecar überwacht das Label und injiziert es ohne UI-Interaktion; PostgreSQL-Datasource-Passwort via envValueFrom aus einem ESO-verwalteten Secret injiziert"
+          "Grafana-Dashboard deklarativ bereitgestellt: Das Kostendashboard-JSON wird in Git als ConfigMap mit Label grafana_dashboard: '1' gespeichert der Grafana-Sidecar überwacht das Label und injiziert es ohne UI-Interaktion; PostgreSQL-Datasource-Passwort via envValueFrom aus einem ESO-verwalteten Secret injiziert"
         ],
         "atsKeywords": [
           "LLM-Gateway",
@@ -826,39 +871,39 @@
           "NVIDIA NIM"
         ],
         "scope": [
-          "Phase 1 — Core-Gateway: LiteLLM mit lokalem Ollama; virtuelle Abteilungsschlüssel mit Modell-Allowlists und Budget-Caps",
-          "Phase 2 — Cloud-Erweiterung: Groq, OpenAI, Gemini, DeepSeek, Mistral, Anthropic Claude, HuggingFace hinzugefügt; 3-stufige Fallback-Chain Ollama→Groq→DeepSeek konfiguriert",
-          "Phase 3 — PII/DLP: Presidio als LiteLLM pre_call_hook integriert; Finanz-Allow-List verhindert Maskierung von Jahreszahlen und Ländernamen",
-          "Phase 4 — Resilienz: Circuit Breaker (cooldown=60s, allowed_fails=3) + Valkey Prompt-Cache (600s TTL); deepseek-r1:7b auf Cloud-First-Routing umgestellt (5–8s statt 40+s)",
-          "Phase 5 — LLMOps: Langfuse v3.201.1 mit ClickHouse-Backend + Valkey-Cache; Authentik OIDC SSO; jede Anfrage mit Kosten, Latenz, Modell und Abteilungs-Tag getracet",
-          "Phase 6 — Kostentransparenz: Grafana-Dashboard mit 6 SQL-Panels gegen LiteLLM_SpendLogs; PostgreSQL-Datasource via ESO + Grafana-Sidecar bereitgestellt",
-          "Phase 7 — NVIDIA NIM-Tier: nemotron-70b, llama-8b, deepseek-r1 als Premium-Modell-Tier hinzugefügt; API-Key via ESO ExternalSecret aus Vault synchronisiert"
+          "Phase 1 Core-Gateway: LiteLLM mit lokalem Ollama; virtuelle Abteilungsschlüssel mit Modell-Allowlists und Budget-Caps",
+          "Phase 2 Cloud-Erweiterung: Groq, OpenAI, Gemini, DeepSeek, Mistral, Anthropic Claude, HuggingFace hinzugefügt; 3-stufige Fallback-Chain Ollama→Groq→DeepSeek konfiguriert",
+          "Phase 3 PII/DLP: Presidio als LiteLLM pre_call_hook integriert; Finanz-Allow-List verhindert Maskierung von Jahreszahlen und Ländernamen",
+          "Phase 4 Resilienz: Circuit Breaker (cooldown=60s, allowed_fails=3) + Valkey Prompt-Cache (600s TTL); deepseek-r1:7b auf Cloud-First-Routing umgestellt (5–8s statt 40+s)",
+          "Phase 5 LLMOps: Langfuse v3.201.1 mit ClickHouse-Backend + Valkey-Cache; Authentik OIDC SSO; jede Anfrage mit Kosten, Latenz, Modell und Abteilungs-Tag getracet",
+          "Phase 6 Kostentransparenz: Grafana-Dashboard mit 6 SQL-Panels gegen LiteLLM_SpendLogs; PostgreSQL-Datasource via ESO + Grafana-Sidecar bereitgestellt",
+          "Phase 7 NVIDIA NIM-Tier: nemotron-70b, llama-8b, deepseek-r1 als Premium-Modell-Tier hinzugefügt; API-Key via ESO ExternalSecret aus Vault synchronisiert"
         ],
         "testPlan": [
-          "Abteilungsschlüssel-Enforcement: 16 virtuelle Schlüssel (dept-it, dept-cyber, dept-data…) — jeder verifiziert, Modelle außerhalb der Allowlist abzulehnen und Aufrufe nach Budget-Erschöpfung zu sperren",
+          "Abteilungsschlüssel-Enforcement: 16 virtuelle Schlüssel (dept-it, dept-cyber, dept-data…) jeder verifiziert, Modelle außerhalb der Allowlist abzulehnen und Aufrufe nach Budget-Erschöpfung zu sperren",
           "Fallback-Chain-Smoke-Test: Ollama-Pod während einer Anfrage beendet → automatisches Failover zu Groq im Circuit-Breaker-Cooldown-Fenster bestätigt",
-          "PII-Guardrail-Verifikation: Testprompts mit IBAN, SSN, E-Mail-Adressen — Maskierung bestätigt; Jahreszahlen (2024, 2025) und Ländernamen (France, Belgique) durch die Finanz-Allow-List unverändert",
-          "Grafana-Dashboard-Abfragetest: SQL aus Grafana Explore gegen LiteLLM_SpendLogs — Zeilenanzahl entspricht dem erwarteten Anfragevolumen; rawQuery:true als Pflichtfeld im PostgreSQL-Plugin bestätigt",
-          "Langfuse-Trace-Audit: 10 LiteLLM-Anfragen stichprobenartig geprüft — jede als Langfuse-Trace mit korrekter Kostenzuordnung, Modellname und Abteilungs-Tag verifiziert",
-          "Regressionsintegration: LiteLLM /health, Langfuse-Tracing aktiv, Grafana-Datasource erreichbar und Abteilungsschlüssel-Routing in der automatisierten 62-Check-Regressionsuite enthalten (Regressionsprüfungen #17–#26 — 62 PASS / 0 FAIL)"
+          "PII-Guardrail-Verifikation: Testprompts mit IBAN, SSN, E-Mail-Adressen Maskierung bestätigt; Jahreszahlen (2024, 2025) und Ländernamen (France, Belgique) durch die Finanz-Allow-List unverändert",
+          "Grafana-Dashboard-Abfragetest: SQL aus Grafana Explore gegen LiteLLM_SpendLogs Zeilenanzahl entspricht dem erwarteten Anfragevolumen; rawQuery:true als Pflichtfeld im PostgreSQL-Plugin bestätigt",
+          "Langfuse-Trace-Audit: 10 LiteLLM-Anfragen stichprobenartig geprüft jede als Langfuse-Trace mit korrekter Kostenzuordnung, Modellname und Abteilungs-Tag verifiziert",
+          "Regressionsintegration: LiteLLM /health, Langfuse-Tracing aktiv, Grafana-Datasource erreichbar und Abteilungsschlüssel-Routing in der automatisierten 62-Check-Regressionsuite enthalten (Regressionsprüfungen #17–#26 62 PASS / 0 FAIL)"
         ],
         "link": "https://litellm.devandre.sbs/v1/models",
         "repoUrl": "https://github.com/andrelair-platform/minicloud-litellm-custom",
         "screenshots": [
           {
-            "title": "Grafana Kostendashboard — Live-Ausgabedaten",
-            "caption": "LiteLLM PostgreSQL-Datenquelle via ESO + Grafana-Sidecar bereitgestellt. SQL-Abfragen gegen LiteLLM_SpendLogs: 1,67 $ Ausgabe, 2,52M Tokens, 1,38K Anfragen — echter Produktionsverkehr.",
+            "title": "Grafana Kostendashboard Live-Ausgabedaten",
+            "caption": "LiteLLM PostgreSQL-Datenquelle via ESO + Grafana-Sidecar bereitgestellt. SQL-Abfragen gegen LiteLLM_SpendLogs: 1,67 $ Ausgabe, 2,52M Tokens, 1,38K Anfragen echter Produktionsverkehr.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-litellm-custom/main/docs/screenshots/grafana-litellm-cost.png",
             "link": "https://grafana.devandre.sbs"
           },
           {
-            "title": "Langfuse — phi3-financial Eval-Trace (correctness: 1.00)",
+            "title": "Langfuse phi3-financial Eval-Trace (correctness: 1.00)",
             "caption": "Trace eval-T11 vom RAG-Eval-CI-Gate. Eingabe: 'Erklären Sie den Unterschied zwischen einer Call- und einer Put-Option.' Tagged prompt-eval, Git-Release gepinnt. Ragas faithfulness=0,80, hit_rate=0,80.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-litellm-custom/main/docs/screenshots/langfuse-phi3-trace.png",
             "link": "https://langfuse.devandre.sbs"
           },
           {
-            "title": "Langfuse — 25-Trace-Eval-Pipeline (ai-gateway Projekt)",
+            "title": "Langfuse 25-Trace-Eval-Pipeline (ai-gateway Projekt)",
             "caption": "Alle 25 Eval-Traces (T1–T25) vom ArgoCD-PostSync-CI-Gate. Finanzdomänen-Fragen mit trace-spezifischen Korrektheitsbewertungen. Spalten: answer_relevancy, faithfulness, hit_rate, mrr, rouge_l.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-litellm-custom/main/docs/screenshots/langfuse-eval-traces.png",
             "link": "https://langfuse.devandre.sbs"
@@ -866,36 +911,36 @@
         ],
         "liveEndpoints": [
           {
-            "label": "LiteLLM API — Live curl (Groq via Enterprise Gateway)",
+            "label": "LiteLLM API Live curl (Groq via Enterprise Gateway)",
             "command": "curl -s -X POST https://litellm.devandre.sbs/v1/modelsv1/chat/completions -H \"Authorization: Bearer sk-portfolio-demo\" -H \"Content-Type: application/json\" -d '{\"model\": \"groq-fallback\", \"messages\": [{\"role\": \"user\", \"content\": \"What is an LLM gateway?\"}], \"max_tokens\": 60}'",
             "url": "https://litellm.devandre.sbs/v1/models"
           },
           {
-            "label": "Grafana — LiteLLM Kostendashboard",
+            "label": "Grafana LiteLLM Kostendashboard",
             "command": "https://grafana.devandre.sbs/d/litellm-cost-dept",
             "url": "https://grafana.devandre.sbs/d/litellm-cost-dept"
           },
           {
-            "label": "Langfuse — LLMOps Tracing (ai-gateway Projekt)",
+            "label": "Langfuse LLMOps Tracing (ai-gateway Projekt)",
             "command": "https://langfuse.devandre.sbs",
             "url": "https://langfuse.devandre.sbs"
           }
         ],
-        "oneLinePitch": "Ein einziger OpenAI-kompatibler Endpoint vor 8 LLM-Providern — damit Anwendungen Provider-Ausfälle ohne Codeänderung überstehen, PII das Haus nie verlässt und jeder ausgegebene Euro gedeckelt und nachverfolgt wird."
+        "oneLinePitch": "Ein einziger OpenAI-kompatibler Endpoint vor 8 LLM-Providern damit Anwendungen Provider-Ausfälle ohne Codeänderung überstehen, PII das Haus nie verlässt und jeder ausgegebene Euro gedeckelt und nachverfolgt wird."
       },
       {
         "title": "Enterprise RAG Pipeline",
-        "purpose": "Aufbau einer vollständigen mehrsprachigen RAG-Pipeline für die Suche in französischen Versicherungsdokumenten über drei benutzerdefinierte Repos. minicloud-markitdown-proxy (FastAPI): leitet Dokumente nach Typ weiter — PDF/Bilder zu Docling OCR, Office/HTML zu MarkItDown im Pod — mit Docling-kompatibler API-Oberfläche. minicloud-rag-ingest (FastAPI): vollständige Ingestion-Pipeline in einem HTTP-Endpoint — Konvertierung → strukturiertes Heading-Chunking (französisches Versicherungs-Regex) → bge-m3 1024-dim Embedding → pgvector HNSW INSERT. minicloud-postgresql-noavx512: benutzerdefiniertes PostgreSQL-Image mit pgvector's vector.so neu gebaut ohne -mavx512f/bw/vl/dq — behebt SIGILL-Absturz auf i7-8565U/i7-10510U CPUs durch AVX-512 EVEX-Instruktionen in pgvector 0.8.4. Hybrid-Such-Schicht: BM25 mit französischem Snowball-Stemmer + NLTK-Stoppwörter via Init-Container in rank_bm25/utils.py gepatcht. Cross-Encoder-Re-Ranking (ms-marco-MiniLM-L-6-v2) filtert auf Top-3.",
+        "purpose": "Aufbau einer vollständigen mehrsprachigen RAG-Pipeline für die Suche in französischen Versicherungsdokumenten über drei benutzerdefinierte Repos. minicloud-markitdown-proxy (FastAPI): leitet Dokumente nach Typ weiter PDF/Bilder zu Docling OCR, Office/HTML zu MarkItDown im Pod mit Docling-kompatibler API-Oberfläche. minicloud-rag-ingest (FastAPI): vollständige Ingestion-Pipeline in einem HTTP-Endpoint Konvertierung → strukturiertes Heading-Chunking (französisches Versicherungs-Regex) → bge-m3 1024-dim Embedding → pgvector HNSW INSERT. minicloud-postgresql-noavx512: benutzerdefiniertes PostgreSQL-Image mit pgvector's vector.so neu gebaut ohne -mavx512f/bw/vl/dq behebt SIGILL-Absturz auf i7-8565U/i7-10510U CPUs durch AVX-512 EVEX-Instruktionen in pgvector 0.8.4. Hybrid-Such-Schicht: BM25 mit französischem Snowball-Stemmer + NLTK-Stoppwörter via Init-Container in rank_bm25/utils.py gepatcht. Cross-Encoder-Re-Ranking (ms-marco-MiniLM-L-6-v2) filtert auf Top-3.",
         "role": "Systems Engineer & ML Engineer. Diagnose der SIGILL-Grundursache (pgvector 0.8.4 HNSW-Code emittiert AVX-512 EVEX-Instruktionen, nicht unterstützt von i7-8565U/i7-10510U), Neukompilierung von vector.so ohne AVX-512 und Paketierung als benutzerdefiniertes Harbor-Image. Entwurf der Zwei-Microservice-Ingestion-Architektur, Entwicklung des französischen BM25-Preprocessors (NLTK-Snowball-Stemmer + Versicherungs-Stoppwörter via Init-Container subPath-Mount in rank_bm25/utils.py gepatcht) und Integration von Docling als PDF/OCR-Backend. Beide Microservices mit Dockerfile, GitHub Actions CI und cosign Keyless-Signierung ausgeliefert.",
-        "impact": "Vollständig im Cluster, null externe API-Aufrufe — PDF → Docling OCR → strukturierte Chunks → 1024-dim Vektoren → pgvector HNSW + BM25 Hybrid → Cross-Encoder Top-3 · entsperrt durch Neubau von pgvector ohne AVX-512 (seither null SIGILL-Abstürze) · HNSW-Vektorscan im Sub-Millisekunden-Bereich; französisches Stemming verifiziert (sinistres → sinistr).",
+        "impact": "Vollständig im Cluster, null externe API-Aufrufe PDF → Docling OCR → strukturierte Chunks → 1024-dim Vektoren → pgvector HNSW + BM25 Hybrid → Cross-Encoder Top-3 · entsperrt durch Neubau von pgvector ohne AVX-512 (seither null SIGILL-Abstürze) · HNSW-Vektorscan im Sub-Millisekunden-Bereich; französisches Stemming verifiziert (sinistres → sinistr).",
         "features": [
           "minicloud-markitdown-proxy: PDF/Bilder → Docling OCR, Office/HTML → MarkItDown im Pod (Docling-kompatible API)",
-          "minicloud-rag-ingest: einzelner HTTP-Endpoint — konvertieren → chunken → bge-m3 embedding → pgvector HNSW INSERT",
-          "minicloud-postgresql-noavx512: vector.so ohne AVX-512 neu gebaut — behebt SIGILL auf i7-8565U/i7-10510U (pgvector 0.8.4 SIMD-Bug)",
+          "minicloud-rag-ingest: einzelner HTTP-Endpoint konvertieren → chunken → bge-m3 embedding → pgvector HNSW INSERT",
+          "minicloud-postgresql-noavx512: vector.so ohne AVX-512 neu gebaut behebt SIGILL auf i7-8565U/i7-10510U (pgvector 0.8.4 SIMD-Bug)",
           "Französischer BM25: NLTK-Snowball-Stemmer + Versicherungs-Stoppwörter via Kubernetes Init-Container in rank_bm25 gepatcht",
           "Hybrid-Retrieval: bge-m3 1024-dim Vektor + BM25 + Cross-Encoder-Re-Ranking (ms-marco-MiniLM-L-6-v2, Top-3)",
           "Supply Chain: Dockerfile + GitHub Actions CI + cosign Keyless-Signierung auf beiden Microservices",
-          "Generierungsschritt über Enterprise KI-Gateway (LiteLLM) geroutet — RAG-Retrieval + Cloud/Lokal-Modellauswahl in einer Pipeline"
+          "Generierungsschritt über Enterprise KI-Gateway (LiteLLM) geroutet RAG-Retrieval + Cloud/Lokal-Modellauswahl in einer Pipeline"
         ],
         "stack": [
           "Python",
@@ -913,43 +958,43 @@
         ],
         "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
         "repoUrl": "https://github.com/andrelair-platform/minicloud-rag-ingest",
-        "oneLinePitch": "Vollständig souveränes Verständnis französischer Versicherungsdokumente — vom PDF zu durchsuchbaren Vektoren in einem einzigen Aufruf, ohne dass je Daten den Cluster verlassen. Trotz eines SIGILL-Absturzes auf CPU-Ebene ausgeliefert, indem PostgreSQLs Vektor-Engine aus dem Quellcode neu gebaut wurde.",
-        "whyItMatters": "Off-the-shelf RAG tooling splits documents by character count and has no awareness of legal structure. French insurance contracts are organised around articles, clauses, and annexes — a chunk that straddles two articles loses the legal context of both. This pipeline splits at heading boundaries, tags every chunk with doc_type/section/article metadata, and stores it in a vector+BM25 hybrid index so retrieval is both semantically accurate and keyword-precise. The whole pipeline runs in-cluster with no external API calls during ingestion — a hard requirement for handling confidential insurance documents.",
+        "oneLinePitch": "Vollständig souveränes Verständnis französischer Versicherungsdokumente vom PDF zu durchsuchbaren Vektoren in einem einzigen Aufruf, ohne dass je Daten den Cluster verlassen. Trotz eines SIGILL-Absturzes auf CPU-Ebene ausgeliefert, indem PostgreSQLs Vektor-Engine aus dem Quellcode neu gebaut wurde.",
+        "whyItMatters": "Off-the-shelf RAG tooling splits documents by character count and has no awareness of legal structure. French insurance contracts are organised around articles, clauses, and annexes a chunk that straddles two articles loses the legal context of both. This pipeline splits at heading boundaries, tags every chunk with doc_type/section/article metadata, and stores it in a vector+BM25 hybrid index so retrieval is both semantically accurate and keyword-precise. The whole pipeline runs in-cluster with no external API calls during ingestion a hard requirement for handling confidential insurance documents.",
         "differentiators": [
-          "Structure-aware chunking — splits on French insurance heading patterns (Article, Chapitre, Titre, Annexe, Garantie) before falling back to paragraph boundaries; character-count splitters would cut across article boundaries",
-          "Custom PostgreSQL image (minicloud-postgresql-noavx512) — diagnosed a SIGILL crash caused by pgvector 0.8.4 emitting AVX-512 EVEX instructions; rebuilt vector.so from source with -mno-avx512f/bw/vl/dq; unblocked HNSW on all 4 cluster CPUs (i7-8565U / i7-10510U)",
-          "French BM25 via init container patching — rank_bm25 uses whitespace tokenisation by default; NLTK Snowball French stemmer + insurance stop-word set injected by patching rank_bm25/utils.py at pod start via a ConfigMap subPath mount — zero image rebuilds required",
-          "Docling-compatible proxy (minicloud-markitdown-proxy) — routes scanned images to the heavy Docling OCR pod and handles text-based PDFs/Office files with MarkItDown in-pod; both consumers (Open WebUI + rag-ingest) call the same endpoint without knowing which backend ran"
+          "Structure-aware chunking splits on French insurance heading patterns (Article, Chapitre, Titre, Annexe, Garantie) before falling back to paragraph boundaries; character-count splitters would cut across article boundaries",
+          "Custom PostgreSQL image (minicloud-postgresql-noavx512) diagnosed a SIGILL crash caused by pgvector 0.8.4 emitting AVX-512 EVEX instructions; rebuilt vector.so from source with -mno-avx512f/bw/vl/dq; unblocked HNSW on all 4 cluster CPUs (i7-8565U / i7-10510U)",
+          "French BM25 via init container patching rank_bm25 uses whitespace tokenisation by default; NLTK Snowball French stemmer + insurance stop-word set injected by patching rank_bm25/utils.py at pod start via a ConfigMap subPath mount zero image rebuilds required",
+          "Docling-compatible proxy (minicloud-markitdown-proxy) routes scanned images to the heavy Docling OCR pod and handles text-based PDFs/Office files with MarkItDown in-pod; both consumers (Open WebUI + rag-ingest) call the same endpoint without knowing which backend ran"
         ],
         "architecture": [
-          "minicloud-markitdown-proxy (github.com/andrelair-platform/minicloud-markitdown-proxy) — FastAPI proxy; scanned images go to Docling OCR pod (ghcr.io/docling-project/docling-serve-cpu:v1.26.0, 4.4 GB, Helm-deployed); PDFs + Office files go to MarkItDown (PyMuPDF, in-pod); response format mimics Docling /v1/convert/file so Open WebUI DOCLING_SERVER_URL points here unchanged",
-          "minicloud-rag-ingest (github.com/andrelair-platform/minicloud-rag-ingest) — FastAPI ingestion service; POST /ingest: forward to markitdown-proxy → structure-aware heading chunker (French insurance regex) → batch embed via LiteLLM text-embedding-3-small (1536-dim, batch 64) → pgvector INSERT with vmetadata JSONB; fully in-cluster, no local tools required",
-          "minicloud-postgresql-noavx512 (github.com/andrelair-platform/minicloud-postgresql-noavx512) — custom Bitnami PostgreSQL 18.4.0 image; vector.so rebuilt from source with -mno-avx512f/bw/vl/dq to fix SIGILL on i7-8565U/i7-10510U; HNSW index on vector(1536) + GIN index with french dictionary",
-          "Hybrid retrieval — HNSW vector scan (0.31ms) + BM25 GIN FTS (2.71ms); BM25 uses rank_bm25 patched with NLTK Snowball French stemmer via init container; cross-encoder ms-marco-MiniLM-L-6-v2 re-ranks and filters to top-3",
-          "GitOps delivery — all three services deployed via ArgoCD; each has GitHub Actions CI: docker build → Harbor push via Tailscale → cosign keyless sign → GPG-signed gitops bump into minicloud-gitops"
+          "minicloud-markitdown-proxy (github.com/andrelair-platform/minicloud-markitdown-proxy) FastAPI proxy; scanned images go to Docling OCR pod (ghcr.io/docling-project/docling-serve-cpu:v1.26.0, 4.4 GB, Helm-deployed); PDFs + Office files go to MarkItDown (PyMuPDF, in-pod); response format mimics Docling /v1/convert/file so Open WebUI DOCLING_SERVER_URL points here unchanged",
+          "minicloud-rag-ingest (github.com/andrelair-platform/minicloud-rag-ingest) FastAPI ingestion service; POST /ingest: forward to markitdown-proxy → structure-aware heading chunker (French insurance regex) → batch embed via LiteLLM text-embedding-3-small (1536-dim, batch 64) → pgvector INSERT with vmetadata JSONB; fully in-cluster, no local tools required",
+          "minicloud-postgresql-noavx512 (github.com/andrelair-platform/minicloud-postgresql-noavx512) custom Bitnami PostgreSQL 18.4.0 image; vector.so rebuilt from source with -mno-avx512f/bw/vl/dq to fix SIGILL on i7-8565U/i7-10510U; HNSW index on vector(1536) + GIN index with french dictionary",
+          "Hybrid retrieval HNSW vector scan (0.31ms) + BM25 GIN FTS (2.71ms); BM25 uses rank_bm25 patched with NLTK Snowball French stemmer via init container; cross-encoder ms-marco-MiniLM-L-6-v2 re-ranks and filters to top-3",
+          "GitOps delivery all three services deployed via ArgoCD; each has GitHub Actions CI: docker build → Harbor push via Tailscale → cosign keyless sign → GPG-signed gitops bump into minicloud-gitops"
         ],
-        "repoBlueprint": "minicloud-markitdown-proxy/   github.com/andrelair-platform/minicloud-markitdown-proxy\n  main.py                      FastAPI proxy — routing by file extension\n  Dockerfile                   python:3.12-slim, UID 1000, port 8000\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-rag-ingest/        github.com/andrelair-platform/minicloud-rag-ingest\n  main.py                      FastAPI service — convert -> chunk -> embed -> INSERT\n  Dockerfile                   python:3.12-slim, UID 1000, port 8001\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-postgresql-noavx512/  github.com/andrelair-platform/minicloud-postgresql-noavx512\n  Dockerfile                   Bitnami 18.4.0 base + vector.so rebuilt -mno-avx512f\n  .github/workflows/ci.yml     build -> Harbor -> cosign",
+        "repoBlueprint": "minicloud-markitdown-proxy/   github.com/andrelair-platform/minicloud-markitdown-proxy\n  main.py                      FastAPI proxy routing by file extension\n  Dockerfile                   python:3.12-slim, UID 1000, port 8000\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-rag-ingest/        github.com/andrelair-platform/minicloud-rag-ingest\n  main.py                      FastAPI service convert -> chunk -> embed -> INSERT\n  Dockerfile                   python:3.12-slim, UID 1000, port 8001\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-postgresql-noavx512/  github.com/andrelair-platform/minicloud-postgresql-noavx512\n  Dockerfile                   Bitnami 18.4.0 base + vector.so rebuilt -mno-avx512f\n  .github/workflows/ci.yml     build -> Harbor -> cosign",
         "scope": [
-          "Phase 1 — Conversion layer (minicloud-markitdown-proxy): needed a single endpoint that both Open WebUI and rag-ingest could call without knowing which backend ran; built a Docling-compatible proxy routing by file extension",
-          "Phase 2 — SIGILL diagnosis and fix (minicloud-postgresql-noavx512): every HNSW INSERT crashed with SIGILL on all 4 cluster CPUs; traced to pgvector 0.8.4 emitting AVX-512 EVEX instructions; rebuilt vector.so without AVX-512 and packaged as a custom Harbor image",
-          "Phase 3 — Ingestion service (minicloud-rag-ingest): replaced the Mac-side Python script with an in-cluster FastAPI service; structure-aware chunker replaces character-count splitting; batch embedding via LiteLLM",
-          "Phase 4 — French BM25: rank_bm25 default tokeniser is whitespace-only — sinistres != sinistre; injected NLTK Snowball stemmer + insurance stop-words by patching rank_bm25/utils.py at pod start via init container + ConfigMap subPath",
-          "Phase 5 — Cross-encoder re-ranking: ms-marco-MiniLM-L-6-v2 runs in-process in the Open WebUI pod; re-ranks BM25+HNSW candidates and filters to top-3 before passing to the LLM",
-          "Phase 6 — Supply chain hardening: all three repos have GitHub Actions CI with Trivy scan, cosign keyless signing, and GPG-signed gitops bump; images stored in Harbor with cosign signatures"
+          "Phase 1 Conversion layer (minicloud-markitdown-proxy): needed a single endpoint that both Open WebUI and rag-ingest could call without knowing which backend ran; built a Docling-compatible proxy routing by file extension",
+          "Phase 2 SIGILL diagnosis and fix (minicloud-postgresql-noavx512): every HNSW INSERT crashed with SIGILL on all 4 cluster CPUs; traced to pgvector 0.8.4 emitting AVX-512 EVEX instructions; rebuilt vector.so without AVX-512 and packaged as a custom Harbor image",
+          "Phase 3 Ingestion service (minicloud-rag-ingest): replaced the Mac-side Python script with an in-cluster FastAPI service; structure-aware chunker replaces character-count splitting; batch embedding via LiteLLM",
+          "Phase 4 French BM25: rank_bm25 default tokeniser is whitespace-only sinistres != sinistre; injected NLTK Snowball stemmer + insurance stop-words by patching rank_bm25/utils.py at pod start via init container + ConfigMap subPath",
+          "Phase 5 Cross-encoder re-ranking: ms-marco-MiniLM-L-6-v2 runs in-process in the Open WebUI pod; re-ranks BM25+HNSW candidates and filters to top-3 before passing to the LLM",
+          "Phase 6 Supply chain hardening: all three repos have GitHub Actions CI with Trivy scan, cosign keyless signing, and GPG-signed gitops bump; images stored in Harbor with cosign signatures"
         ],
         "testPlan": [
-          "SIGILL regression: kubectl exec into postgresql-ai pod, CREATE INDEX USING hnsw, INSERT a vector row — confirmed no SIGILL across all 4 cluster nodes (i7-8565U x2, i7-10510U x2)",
-          "French BM25 stemming: exec into open-webui pod, call _french_bm25_preprocess('sinistres') — expected output 'sinistr'; also verified: sinistre->sinistr, reassurance->reassur",
-          "End-to-end ingestion: port-forward rag-ingest, POST a French insurance PDF — response shows chunks_stored > 0 and metadata_sample.article populated; verified row count in ragdb",
-          "Hybrid retrieval quality: Open WebUI query for BNP Paribas CET1 ratio — verified retrieved chunks contained numeric CET1 values (HNSW semantic match) and BNP Paribas keyword (BM25 match) in top results",
-          "markitdown-proxy routing: POST a scanned TIFF — logs show route to Docling; POST a .docx — logs show MarkItDown path; both return the Docling-compatible response format",
-          "Pipeline latency baseline: HNSW scan 0.31ms, GIN FTS 2.71ms, INSERT + HNSW update 6.8ms/row — all within SLA targets"
+          "SIGILL regression: kubectl exec into postgresql-ai pod, CREATE INDEX USING hnsw, INSERT a vector row confirmed no SIGILL across all 4 cluster nodes (i7-8565U x2, i7-10510U x2)",
+          "French BM25 stemming: exec into open-webui pod, call _french_bm25_preprocess('sinistres') expected output 'sinistr'; also verified: sinistre->sinistr, reassurance->reassur",
+          "End-to-end ingestion: port-forward rag-ingest, POST a French insurance PDF response shows chunks_stored > 0 and metadata_sample.article populated; verified row count in ragdb",
+          "Hybrid retrieval quality: Open WebUI query for BNP Paribas CET1 ratio verified retrieved chunks contained numeric CET1 values (HNSW semantic match) and BNP Paribas keyword (BM25 match) in top results",
+          "markitdown-proxy routing: POST a scanned TIFF logs show route to Docling; POST a .docx logs show MarkItDown path; both return the Docling-compatible response format",
+          "Pipeline latency baseline: HNSW scan 0.31ms, GIN FTS 2.71ms, INSERT + HNSW update 6.8ms/row all within SLA targets"
         ],
         "interviewTalkingPoints": [
-          "Goal: run HNSW vector indexing on a self-hosted Kubernetes cluster with consumer-grade Intel CPUs. Every HNSW INSERT was crashing the PostgreSQL pod with SIGILL — a hardware-level illegal instruction fault. Problem: pgvector 0.8.4 introduced SIMD-accelerated HNSW code that emits AVX-512 EVEX-encoded instructions. All 4 cluster CPUs (Intel i7-8565U and i7-10510U, Whiskey Lake) support AVX2 but not AVX-512. The fault appeared only on HNSW operations, not IVFFlat, which initially obscured the root cause. Solution: rebuilt vector.so from source with -mno-avx512f/bw/vl/dq, packaged as a custom Harbor image, validated with direct INSERT tests on all 4 nodes. Zero SIGILL crashes since deployment.",
-          "Goal: make BM25 keyword retrieval work for French legal text. Open WebUI hybrid search runs rank_bm25 alongside HNSW. rank_bm25 tokenises by whitespace only — sinistres, sinistre, and sinistres are three different tokens with zero overlap. For French insurance documents where queries and clauses use different inflections of the same term, this makes BM25 almost useless. Problem: we could not modify rank_bm25 (it runs inside the Open WebUI pod, not our image). Solution: init container that patches rank_bm25/utils.py at pod start — injects an NLTK Snowball French stemmer and a hardcoded insurance stop-word set — via a ConfigMap subPath volume that shadows the original file. The patch applies every restart with no image rebuild.",
-          "Goal: eliminate the Mac-side ingestion dependency. The original pipeline required a local Python script, local DB port-forward, and local credentials to ingest documents — creating a hard dependency on one developer's machine. Solution: minicloud-rag-ingest is a cluster-native FastAPI service accepting a single multipart POST. The full pipeline runs in-cluster: convert via markitdown-proxy, structure-aware chunk, embed via LiteLLM, INSERT into ragdb. Any pod in the ai namespace — or any developer with a port-forward — can ingest a document with one curl call.",
-          "Goal: build a conversion layer for both scanned documents (needing OCR) and machine-generated PDFs and Office files. Running everything through Docling would work but its CPU image is 4.4 GB and its layout analysis uses hundreds of MB per page — impractical for a CPU-only cluster handling mostly text-based files. Solution: minicloud-markitdown-proxy routes by file extension: scanned images go to Docling, everything else is handled in-pod with MarkItDown (PyMuPDF for PDFs). The API contract matches Docling /v1/convert/file, so both Open WebUI and rag-ingest call the same endpoint without knowing which backend ran."
+          "Goal: run HNSW vector indexing on a self-hosted Kubernetes cluster with consumer-grade Intel CPUs. Every HNSW INSERT was crashing the PostgreSQL pod with SIGILL a hardware-level illegal instruction fault. Problem: pgvector 0.8.4 introduced SIMD-accelerated HNSW code that emits AVX-512 EVEX-encoded instructions. All 4 cluster CPUs (Intel i7-8565U and i7-10510U, Whiskey Lake) support AVX2 but not AVX-512. The fault appeared only on HNSW operations, not IVFFlat, which initially obscured the root cause. Solution: rebuilt vector.so from source with -mno-avx512f/bw/vl/dq, packaged as a custom Harbor image, validated with direct INSERT tests on all 4 nodes. Zero SIGILL crashes since deployment.",
+          "Goal: make BM25 keyword retrieval work for French legal text. Open WebUI hybrid search runs rank_bm25 alongside HNSW. rank_bm25 tokenises by whitespace only sinistres, sinistre, and sinistres are three different tokens with zero overlap. For French insurance documents where queries and clauses use different inflections of the same term, this makes BM25 almost useless. Problem: we could not modify rank_bm25 (it runs inside the Open WebUI pod, not our image). Solution: init container that patches rank_bm25/utils.py at pod start injects an NLTK Snowball French stemmer and a hardcoded insurance stop-word set via a ConfigMap subPath volume that shadows the original file. The patch applies every restart with no image rebuild.",
+          "Goal: eliminate the Mac-side ingestion dependency. The original pipeline required a local Python script, local DB port-forward, and local credentials to ingest documents creating a hard dependency on one developer's machine. Solution: minicloud-rag-ingest is a cluster-native FastAPI service accepting a single multipart POST. The full pipeline runs in-cluster: convert via markitdown-proxy, structure-aware chunk, embed via LiteLLM, INSERT into ragdb. Any pod in the ai namespace or any developer with a port-forward can ingest a document with one curl call.",
+          "Goal: build a conversion layer for both scanned documents (needing OCR) and machine-generated PDFs and Office files. Running everything through Docling would work but its CPU image is 4.4 GB and its layout analysis uses hundreds of MB per page impractical for a CPU-only cluster handling mostly text-based files. Solution: minicloud-markitdown-proxy routes by file extension: scanned images go to Docling, everything else is handled in-pod with MarkItDown (PyMuPDF for PDFs). The API contract matches Docling /v1/convert/file, so both Open WebUI and rag-ingest call the same endpoint without knowing which backend ran."
         ],
         "screenshots": [
           {
@@ -959,12 +1004,12 @@
           },
           {
             "title": "Französische Versicherungs-Wissensdatenbank in Open WebUI",
-            "caption": "Open WebUI Workspace > Knowledge zeigt die Sammlung 'Finance D'entreprise, Réglementation Bancaire' — 911 Chunks über rag-ingest ingested, umfassend Basel III Regulierungskapital, BNP Paribas Fortis Jahresbericht 2024 und LVMH 2023, alle mit bge-m3 (1024-dim) vektorisiert.",
+            "caption": "Open WebUI Workspace > Knowledge zeigt die Sammlung 'Finance D'entreprise, Réglementation Bancaire' 911 Chunks über rag-ingest ingested, umfassend Basel III Regulierungskapital, BNP Paribas Fortis Jahresbericht 2024 und LVMH 2023, alle mit bge-m3 (1024-dim) vektorisiert.",
             "src": "/screenshots/rag-knowledge-bases.png"
           },
           {
             "title": "rag-ingest Komponente im Backstage IDP",
-            "caption": "Backstage-Katalogeintrag für den rag-ingest Service — Eigentümer (andrelair-platform), Lebenszyklus (production), System (minicloud-platform) und Beschreibung als cluster-nativer RAG-Ingestionspipeline. Links zu Source Repository und ArgoCD Application sichtbar.",
+            "caption": "Backstage-Katalogeintrag für den rag-ingest Service Eigentümer (andrelair-platform), Lebenszyklus (production), System (minicloud-platform) und Beschreibung als cluster-nativer RAG-Ingestionspipeline. Links zu Source Repository und ArgoCD Application sichtbar.",
             "src": "/screenshots/rag-ingest-component.png"
           },
           {
@@ -975,9 +1020,9 @@
         ]
       },
       {
-        "title": "Data Platform — dbt + Metabase (Medallion)",
-        "oneLinePitch": "Von Rohdaten zu einer belastbaren Kennzahl in einer governten Pipeline — eine dbt-Medallion, die zwei Live-Quellsysteme in eine autoritative Gross-Written-Premium-Zahl verwandelt, ausgeliefert in selbst-provisioniertem BI.",
-        "purpose": "Die operativen Systeme des ktayl-solution-IS in entscheidungsreife Analytics verwandeln: Live-Quelldatenbanken ingestieren, mit dbt modellieren und ein kuratiertes Datenprodukt in Metabase bereitstellen — eine echte vertikale Scheibe, kein generisches Konnektor-Framework.",
+        "title": "Data Platform dbt + Metabase (Medallion)",
+        "oneLinePitch": "Von Rohdaten zu einer belastbaren Kennzahl in einer governten Pipeline eine dbt-Medallion, die zwei Live-Quellsysteme in eine autoritative Gross-Written-Premium-Zahl verwandelt, ausgeliefert in selbst-provisioniertem BI.",
+        "purpose": "Die operativen Systeme des ktayl-solution-IS in entscheidungsreife Analytics verwandeln: Live-Quelldatenbanken ingestieren, mit dbt modellieren und ein kuratiertes Datenprodukt in Metabase bereitstellen eine echte vertikale Scheibe, kein generisches Konnektor-Framework.",
         "role": "Data / Analytics Engineer. Ich habe die Ingestion, die dbt-Medallion-Modelle, das Datenprodukt `policy_portfolio` und den idempotenten Metabase-Provisioner gebaut; Deployment via GitOps verdrahtet.",
         "impact": "Zwei Live-Quellen (Verträge + Underwriting) in eine Medallion ingestiert · ein Datenprodukt `policy_portfolio`, das Verträge mit der maßgeblichen tarifierten Prämie verknüpft · GWP von einem 12k€-Proxy auf 400 € maßgeblich bei einem real gebundenen Vertrag angehoben.",
         "features": [
@@ -994,7 +1039,7 @@
           "CloudNativePG",
           "ArgoCD (CronJobs/ESO/netpols)"
         ],
-        "whyItMatters": "Es zeigt, dass ich rohe operative Daten bis zu einem governten BI-Produkt bringen kann — Modellierung, Tests, Lineage und Deployment — mit einer Thin-Slice-Disziplin (eine echte Quelle → gerade genug Medallion → ein Produkt) statt Over-Engineering.",
+        "whyItMatters": "Es zeigt, dass ich rohe operative Daten bis zu einem governten BI-Produkt bringen kann Modellierung, Tests, Lineage und Deployment mit einer Thin-Slice-Disziplin (eine echte Quelle → gerade genug Medallion → ein Produkt) statt Over-Engineering.",
         "differentiators": [
           "Bewusst schlanke vertikale Scheibe (eine Live-Quelle → Medallion → ein Produkt → BI), kein spekulativer OLAP-Cluster.",
           "Domänenübergreifendes Datenprodukt: hebt GWP auf die maßgebliche Underwriting-Prämie, wenn vorhanden.",
@@ -1026,16 +1071,16 @@
         ]
       },
       {
-        "title": "GitOps-Plattform — ArgoCD + Kargo",
-        "oneLinePitch": "Jede Änderung an ~95 Services wird gleich ausgeliefert — ein reviewter Git-Commit, nie ein Mensch am Cluster. ArgoCD gleicht ab, Kargo promotet dev→prod hinter einem CODEOWNERS-Gate, und die Supply-Chain ist end-to-end signiert.",
-        "purpose": "Die Delivery-Schicht: jede Cluster-Ressource wird in Git deklariert und von ArgoCD (app-of-apps) rekonziliert. Kargo promotet ein unveränderliches Artefakt dev→prod hinter einem CODEOWNERS-Gate, und ArgoCD deployt es — kein manuelles kubectl in Produktion.",
+        "title": "GitOps-Plattform ArgoCD + Kargo",
+        "oneLinePitch": "Jede Änderung an ~95 Services wird gleich ausgeliefert ein reviewter Git-Commit, nie ein Mensch am Cluster. ArgoCD gleicht ab, Kargo promotet dev→prod hinter einem CODEOWNERS-Gate, und die Supply-Chain ist end-to-end signiert.",
+        "purpose": "Die Delivery-Schicht: jede Cluster-Ressource wird in Git deklariert und von ArgoCD (app-of-apps) rekonziliert. Kargo promotet ein unveränderliches Artefakt dev→prod hinter einem CODEOWNERS-Gate, und ArgoCD deployt es kein manuelles kubectl in Produktion.",
         "role": "Platform-/Release-Engineer. Entwurf der GitOps-Repo-Architektur (app-of-apps, Helm-Wrapper-Charts, 2-Umgebungs-Overlays), der CODEOWNERS-gegateten Prod-Pipeline und der Kargo-Promotion + Supply-Chain-Kontrollen.",
         "impact": "~95 ArgoCD-Applications aus Git rekonziliert · kein manuelles kubectl in Prod · 6 Custom-Services dev→prod über Kargo hinter einem CODEOWNERS-Gate promotet.",
         "features": [
           "ArgoCD app-of-apps: minicloud-gitops ist die Single Source of Truth (apps/ Applications, helm-values/ Overrides, services/ Manifeste); AppProject mit gesperrten sourceRepos.",
           "Zwei-Umgebungs-Standard (dev + prod) mit Git-gegatetem Auto-Sync; Prod bewegt sich nur über eine CODEOWNERS-geprüfte, GPG-signierte PR.",
-          "Mehrstufige Kargo-Promotion: die CI baut & beweist ein unveränderliches Image, Kargo öffnet die dev→prod-Promotion-PR, ArgoCD deployt es — die CI berührt den Cluster nie.",
-          "Helm Golden Path: jeder Service ist ein dünner Wrapper-Chart, der von einem geteilten Library-Chart abhängt — ein Helm-Render, eine ArgoCD-Source.",
+          "Mehrstufige Kargo-Promotion: die CI baut & beweist ein unveränderliches Image, Kargo öffnet die dev→prod-Promotion-PR, ArgoCD deployt es die CI berührt den Cluster nie.",
+          "Helm Golden Path: jeder Service ist ein dünner Wrapper-Chart, der von einem geteilten Library-Chart abhängt ein Helm-Render, eine ArgoCD-Source.",
           "Supply Chain auf jedem Custom-Image: Trivy CRITICAL exit-1, Cosign-Keyless-Signierung (GitHub OIDC → Sigstore Fulcio), syft-CycloneDX-SBOM als OCI-Referrers, GPG-signierte Bump-Commits."
         ],
         "stack": [
@@ -1052,7 +1097,7 @@
         ],
         "whyItMatters": "GitOps ist einfach zu demonstrieren und schwer zu betreiben. Diese Plattform lebt die echte Disziplin: ein gesperrtes Source-Repo, ein menschlich gegateter Prod-Pfad, unveränderliche von Kargo promotete Artefakte und eine Supply Chain, die den Build bei einer CRITICAL-CVE oder fehlenden Signatur scheitern lässt.",
         "differentiators": [
-          "Kargo promotet ein unveränderliches Artefakt über die Stufen — die CI beweist, Kargo promotet, ArgoCD deployt (kein Sync-over-async, bei dem die CI Deployments treibt).",
+          "Kargo promotet ein unveränderliches Artefakt über die Stufen die CI beweist, Kargo promotet, ArgoCD deployt (kein Sync-over-async, bei dem die CI Deployments treibt).",
           "Prod ist Git-gegatet (CODEOWNERS + GPG-Signaturen), kein Mensch, der auf Sync klickt; selfHeal + prune halten den Cluster deckungsgleich mit Git.",
           "End-to-End-Supply-Chain: Trivy + Cosign-Keyless + syft-SBOM als OCI-Referrers auf jedem Custom-Image."
         ],
@@ -1076,14 +1121,14 @@
         ],
         "screenshots": [
           {
-            "title": "ArgoCD — Alle Plattform-Anwendungen",
-            "caption": "ArgoCD App-Kacheln zeigen die vollständige Plattform: Authentik, Backstage, Vault, Grafana, Harbor, Longhorn, Plane CE und alle KI/ML-Workloads — alle Synced und Healthy. Das Health-Status-Panel (links) zeigt alle gesunden Apps im Cluster.",
+            "title": "ArgoCD Alle Plattform-Anwendungen",
+            "caption": "ArgoCD App-Kacheln zeigen die vollständige Plattform: Authentik, Backstage, Vault, Grafana, Harbor, Longhorn, Plane CE und alle KI/ML-Workloads alle Synced und Healthy. Das Health-Status-Panel (links) zeigt alle gesunden Apps im Cluster.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/screenshot-argocd.png",
             "link": "https://argocd.devandre.sbs"
           }
         ],
         "scope": [
-          "Repo-Architektur: app-of-apps — apps/ Applications, helm-values/ Overrides, services/ Manifeste; AppProject mit gesperrten sourceRepos.",
+          "Repo-Architektur: app-of-apps apps/ Applications, helm-values/ Overrides, services/ Manifeste; AppProject mit gesperrten sourceRepos.",
           "Zwei Umgebungen (dev + prod) mit Git-gegatetem Auto-Sync; Prod über CODEOWNERS + GPG-signierte PRs gegatet.",
           "Kargo promotet ein unveränderliches Image dev→prod: die CI beweist das Artefakt, Kargo öffnet die PR, ArgoCD deployt.",
           "Helm Golden Path: Services sind dünne Wrapper-Charts auf einem geteilten Library-Chart (ein Helm-Render, eine ArgoCD-Source)."
@@ -1102,17 +1147,17 @@
         ]
       },
       {
-        "title": "Selbst gehostete Private Cloud — Bare-Metal-Kubernetes",
-        "oneLinePitch": "Sechs wiederverwendete Laptops verwandelt in eine resiliente, vollständig automatisierte Private Cloud — die Infrastrukturschicht, die die meisten Ingenieure nur mieten. Vom Blech bis Kubernetes als Infrastructure-as-Code gebaut und mit Produktionsdisziplin betrieben.",
+        "title": "Selbst gehostete Private Cloud Bare-Metal-Kubernetes",
+        "oneLinePitch": "Sechs wiederverwendete Laptops verwandelt in eine resiliente, vollständig automatisierte Private Cloud die Infrastrukturschicht, die die meisten Ingenieure nur mieten. Vom Blech bis Kubernetes als Infrastructure-as-Code gebaut und mit Produktionsdisziplin betrieben.",
         "purpose": "Die Compute-Grundlage der Plattform: ein selbst gehosteter 6-Knoten-k3s-Cluster auf wiederverwendeten ThinkPad-Laptops plus einem MacBook Pro, als Infrastructure-as-Code provisioniert und nach CIS-Benchmarks gehärtet. Das ist die Infrastrukturschicht, auf der alles andere läuft.",
         "role": "Platform-/Infrastructure-Engineer. Bare-Metal-Provisionierung mit MAAS + OpenTofu, k3s-Bootstrap mit Ansible (CIS-Kubelet-Härtung); verantwortlich für Netzwerk, Storage und Cluster-Lebenszyklus.",
-        "impact": "Kubernetes-Upgrade über 3 Minor-Versionen (v1.33→v1.36) ohne jede Ausfallzeit, vollständig automatisiert — kein manuelles SSH, kein Workload-Ausfall · CIS-gehärtet: kube-bench k3s-CIS-1.7 16/16 PASS auf jedem Worker · Fundament für 60+ Workloads; nach echten Multi-Node-Storage-Ausfällen ohne jeden Datenverlust wiederhergestellt.",
+        "impact": "Kubernetes-Upgrade über 3 Minor-Versionen (v1.33→v1.36) ohne jede Ausfallzeit, vollständig automatisiert kein manuelles SSH, kein Workload-Ausfall · CIS-gehärtet: kube-bench k3s-CIS-1.7 16/16 PASS auf jedem Worker · Fundament für 60+ Workloads; nach echten Multi-Node-Storage-Ausfällen ohne jeden Datenverlust wiederhergestellt.",
         "features": [
-          "Lebenszyklus vollständig als Code: MAAS kommissioniert die ThinkPad-Hardware → OpenTofu verwaltet den Maschinenzustand → Ansible bootstrappt k3s — ein Knoten ist vom Blech reproduzierbar, kein von Hand konfiguriertes Lieblingsstück.",
-          "Cilium eBPF bewusst statt flannel gewählt — für identitätsbasierte Default-Deny-Network-Policies + Hubble-Flow-Observability über die gesamte Flotte; MetalLB liefert LoadBalancer-IPs auf Bare-Metal.",
-          "Replizierter Longhorn-Block-Storage + Velero/CNPG-Backups in ein clusterexternes MinIO — Failover auf Datenbankebene + Point-in-Time-Recovery auf Consumer-Datenträgern, wo der Storage genau das ist, was tatsächlich ausfällt.",
+          "Lebenszyklus vollständig als Code: MAAS kommissioniert die ThinkPad-Hardware → OpenTofu verwaltet den Maschinenzustand → Ansible bootstrappt k3s ein Knoten ist vom Blech reproduzierbar, kein von Hand konfiguriertes Lieblingsstück.",
+          "Cilium eBPF bewusst statt flannel gewählt für identitätsbasierte Default-Deny-Network-Policies + Hubble-Flow-Observability über die gesamte Flotte; MetalLB liefert LoadBalancer-IPs auf Bare-Metal.",
+          "Replizierter Longhorn-Block-Storage + Velero/CNPG-Backups in ein clusterexternes MinIO Failover auf Datenbankebene + Point-in-Time-Recovery auf Consumer-Datenträgern, wo der Storage genau das ist, was tatsächlich ausfällt.",
           "CIS-gehärtetes Kubelet, Secrets-Verschlüsselung at rest (AES-CBC-256), k3s-Audit-Logging, UFW default-deny + SSH-Härtung auf jedem Knoten.",
-          "Unterbrechungsfreier Lebenszyklus: system-upgrade-controller rollt k3s-Upgrades über alle Knoten via Plans aus — nur Cordon (Longhorn-sicher), kein manuelles SSH."
+          "Unterbrechungsfreier Lebenszyklus: system-upgrade-controller rollt k3s-Upgrades über alle Knoten via Plans aus nur Cordon (Longhorn-sicher), kein manuelles SSH."
         ],
         "stack": [
           "k3s (Kubernetes)",
@@ -1127,7 +1172,7 @@
           "Tailscale",
           "kube-bench (CIS)"
         ],
-        "whyItMatters": "Die meisten Kubernetes-Demos laufen auf Managed Cloud mit Kreditkarte. Dieser Cluster ist von Bare-Metal aufgebaut — Provisionierung, Netzwerk, Storage, Härtung und Versions-Upgrades, alles von einem Engineer entworfen und betrieben, so wie ein Platform-Team On-Prem-Infrastruktur betreibt.",
+        "whyItMatters": "Die meisten Kubernetes-Demos laufen auf Managed Cloud mit Kreditkarte. Dieser Cluster ist von Bare-Metal aufgebaut Provisionierung, Netzwerk, Storage, Härtung und Versions-Upgrades, alles von einem Engineer entworfen und betrieben, so wie ein Platform-Team On-Prem-Infrastruktur betreibt.",
         "differentiators": [
           "Infrastructure-as-Code ab Bare-Metal: MAAS + OpenTofu + Ansible, keine Click-Ops-Cloud-Konsole.",
           "Unterbrechungsfreie k3s-Upgrades via system-upgrade-controller-Plans (nur Cordon, Longhorn-Finalizer-sicher).",
@@ -1153,31 +1198,31 @@
         ],
         "screenshots": [
           {
-            "title": "MAAS — Bare-Metal-Node-Provisioning",
-            "caption": "MAAS-UI zeigt ThinkPad-Cluster-Knoten, die via PXE-Boot mit Ubuntu 24.04 LTS eingeschrieben, beauftragt und deployed wurden. Jede Maschine wird als Infrastructure-as-Code via OpenTofu verwaltet. Screenshot zeigt das initiale 3-Knoten-Setup — Cluster später auf 5 Knoten erweitert (star-kitten + swift-mac).",
+            "title": "MAAS Bare-Metal-Node-Provisioning",
+            "caption": "MAAS-UI zeigt ThinkPad-Cluster-Knoten, die via PXE-Boot mit Ubuntu 24.04 LTS eingeschrieben, beauftragt und deployed wurden. Jede Maschine wird als Infrastructure-as-Code via OpenTofu verwaltet. Screenshot zeigt das initiale 3-Knoten-Setup Cluster später auf 5 Knoten erweitert (star-kitten + swift-mac).",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/maas-machines-overview.png",
             "link": "http://100.88.123.8:5240/MAAS"
           },
           {
-            "title": "Grafana — Kubernetes Cluster Dashboards",
-            "caption": "Grafana Dashboard-Liste auf grafana.devandre.sbs — Kubernetes All-in-one Cluster Monitoring, Compute Resources pro Namespace/Pod/Workload, CoreDNS, Alertmanager und cert-manager. Alle über den kube-prometheus-stack Helm-Chart vorab bereitgestellt.",
+            "title": "Grafana Kubernetes Cluster Dashboards",
+            "caption": "Grafana Dashboard-Liste auf grafana.devandre.sbs Kubernetes All-in-one Cluster Monitoring, Compute Resources pro Namespace/Pod/Workload, CoreDNS, Alertmanager und cert-manager. Alle über den kube-prometheus-stack Helm-Chart vorab bereitgestellt.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/screenshot-grafana.png",
             "link": "https://grafana.devandre.sbs/dashboards"
           },
           {
-            "title": "set-hog — k3s Control Plane (ThinkPad T71)",
-            "caption": "MAAS-Maschinendetail für set-hog (10.0.0.2): Lenovo ThinkPad T71 Gen 1, 4 Kerne @ 1,8 GHz, 15,9 GB RAM, 512 GB NVMe. Betreibt die k3s Control Plane — API-Server, Scheduler, Controller-Manager und etcd.",
+            "title": "set-hog k3s Control Plane (ThinkPad T71)",
+            "caption": "MAAS-Maschinendetail für set-hog (10.0.0.2): Lenovo ThinkPad T71 Gen 1, 4 Kerne @ 1,8 GHz, 15,9 GB RAM, 512 GB NVMe. Betreibt die k3s Control Plane API-Server, Scheduler, Controller-Manager und etcd.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/set-hog-detail.png",
             "link": "http://100.88.123.8:5240/MAAS"
           },
           {
-            "title": "fast-skunk — k3s Worker (ThinkPad T590)",
+            "title": "fast-skunk k3s Worker (ThinkPad T590)",
             "caption": "MAAS-Maschinendetail für fast-skunk (10.0.0.4): Lenovo ThinkPad T590, 8 Kerne, 15,9 GB RAM, 512 GB NVMe. Betreibt KI/ML-Workloads (LiteLLM, RAG-Services) und Plattform-Services.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/fast-skunk-detail.png",
             "link": "http://100.88.123.8:5240/MAAS"
           },
           {
-            "title": "fast-heron — k3s Worker (ThinkPad T590)",
+            "title": "fast-heron k3s Worker (ThinkPad T590)",
             "caption": "MAAS-Maschinendetail für fast-heron (10.0.0.7): Lenovo ThinkPad T590, 8 Kerne, 15,9 GB RAM, 512 GB NVMe. k3s Worker-Knoten mit Observability-Stack (Prometheus, Grafana, Loki) und Collaboration-Services.",
             "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/fast-heron-detail.png",
             "link": "http://100.88.123.8:5240/MAAS"
@@ -1205,14 +1250,14 @@
         ]
       },
       {
-        "title": "Digital Workplace — selbst gehostete M365-Alternative",
-        "oneLinePitch": "Eine selbst gehostete Alternative zu Microsoft 365 für einen simulierten B2B-Versicherer — Mail, Chat, Video, Dateien, Office-Bearbeitung im Browser und E-Signatur, jede App hinter einem einzigen SSO und browser-first auf jedem Gerät erreichbar.",
+        "title": "Digital Workplace selbst gehostete M365-Alternative",
+        "oneLinePitch": "Eine selbst gehostete Alternative zu Microsoft 365 für einen simulierten B2B-Versicherer Mail, Chat, Video, Dateien, Office-Bearbeitung im Browser und E-Signatur, jede App hinter einem einzigen SSO und browser-first auf jedem Gerät erreichbar.",
         "purpose": "Die Kollaborationsschicht des ktayl-solution-IS: ein vollständiger selbst gehosteter Digital Workplace (Mail, Chat, Video, Dateien, E-Signatur) als Ersatz für Microsoft 365 / Google Workspace, aus Open-Source-Apps auf der Kubernetes- + GitOps-Plattform zusammengestellt und hinter Authentik SSO + MFA vereint.",
         "role": "Solutions Architect & Plattform-Integrator. Die Workplace-Suite aus erstklassigen Open-Source-Apps zusammengestellt, jede hinter Authentik SSO verdrahtet und die Mail-Zustellung über Amazon SES gehärtet.",
-        "impact": "Ein vollständiger M365-äquivalenter Workplace in Betrieb — Mail, Chat, Video, Dateien + Office, E-Signatur — jede App hinter Authentik SSO + TOTP · ausgehende Mail SPF/DKIM/DMARC-aligned über Amazon SES, eingehend über eine SES→S3→SQS-Bridge · browser-first BYOD-Zugriff, keine verwalteten Endgeräte.",
+        "impact": "Ein vollständiger M365-äquivalenter Workplace in Betrieb Mail, Chat, Video, Dateien + Office, E-Signatur jede App hinter Authentik SSO + TOTP · ausgehende Mail SPF/DKIM/DMARC-aligned über Amazon SES, eingehend über eine SES→S3→SQS-Bridge · browser-first BYOD-Zugriff, keine verwalteten Endgeräte.",
         "features": [
           "Mail: Stalwart (JMAP/IMAP/SMTP) leitet ausgehend über Amazon SES mit abgestimmtem SPF/DKIM/DMARC weiter; eingehend über eine SES→S3→SQS→Bridge-Pipeline.",
-          "Kollaborations-Suite: Matrix/Element-Chat, Jitsi-Video, Nextcloud + OnlyOffice für Dateien und Office im Browser, Docuseal-E-Signatur — jede GitOps-ausgeliefert, TLS-terminiert und gesichert.",
+          "Kollaborations-Suite: Matrix/Element-Chat, Jitsi-Video, Nextcloud + OnlyOffice für Dateien und Office im Browser, Docuseal-E-Signatur jede GitOps-ausgeliefert, TLS-terminiert und gesichert.",
           "Identität als Perimeter: Authentik OIDC SSO + TOTP vor jeder App; browser-first BYOD-/Zero-Trust-Zugriff über Tailscale + Cloudflare Tunnel, keine verwalteten Endgeräte.",
           "App-übergreifende Automatisierung: n8n und Temporal orchestrieren die Workplace-Prozesse."
         ],
@@ -1228,10 +1273,10 @@
           "cert-manager / TLS",
           "Kubernetes / GitOps"
         ],
-        "whyItMatters": "Die meisten 'selbst gehosteten' Demos hören bei einer App auf. Dies ist ein kohärenter, per SSO vereinter Workplace, den ein Unternehmen tatsächlich betreiben könnte — die Open-Source-Antwort auf 'Kann man Microsoft 365 ersetzen, ohne die Pro-Platz-Rechnung und ohne dass die Daten das Haus verlassen?'",
+        "whyItMatters": "Die meisten 'selbst gehosteten' Demos hören bei einer App auf. Dies ist ein kohärenter, per SSO vereinter Workplace, den ein Unternehmen tatsächlich betreiben könnte die Open-Source-Antwort auf 'Kann man Microsoft 365 ersetzen, ohne die Pro-Platz-Rechnung und ohne dass die Daten das Haus verlassen?'",
         "differentiators": [
           "Ein kohärenter, per SSO vereinter Workplace, kein Haufen einzelner Apps.",
-          "Identität ist der Perimeter — SSO + MFA + Browser-BYOD zu jedem Dienst, ohne Endgeräteverwaltung.",
+          "Identität ist der Perimeter SSO + MFA + Browser-BYOD zu jedem Dienst, ohne Endgeräteverwaltung.",
           "Produktionsreife Mail: über SES relayed mit abgestimmtem SPF/DKIM/DMARC, kein Spielzeug-SMTP."
         ],
         "atsKeywords": [
@@ -1254,36 +1299,36 @@
         "repoUrl": "https://github.com/andrelair-platform/minicloud-gitops",
         "liveEndpoints": [
           {
-            "label": "Homer — Plattform-Dashboard mit allen Service-Links",
+            "label": "Homer Plattform-Dashboard mit allen Service-Links",
             "command": "https://homer.devandre.sbs",
             "url": "https://homer.devandre.sbs"
           },
           {
-            "label": "ArgoCD — GitOps-Reconciliation-Status aller Anwendungen",
+            "label": "ArgoCD GitOps-Reconciliation-Status aller Anwendungen",
             "command": "https://argocd.devandre.sbs",
             "url": "https://argocd.devandre.sbs"
           },
           {
-            "label": "Grafana — Plattform-Observability-Dashboards",
+            "label": "Grafana Plattform-Observability-Dashboards",
             "command": "https://grafana.devandre.sbs",
             "url": "https://grafana.devandre.sbs"
           },
           {
-            "label": "Plattform-Docs — Docusaurus Phasen-Runbooks",
+            "label": "Plattform-Docs Docusaurus Phasen-Runbooks",
             "command": "https://andrelair-platform.github.io/minicloud-platform-docs/",
             "url": "https://andrelair-platform.github.io/minicloud-platform-docs/"
           }
         ]
       },
       {
-        "title": "ERPNext — HR & Finance für einen französischen Versicherer",
-        "oneLinePitch": "ERPNext als HR- und Finanz-Rückgrat eines simulierten französischen Versicherers konfiguriert — der 845-Konten-PCG-2025-Kontenplan, die Versicherungssteuer (TSCA), ein Factur-X-E-Invoicing-PoC und eine getestete, maßgeschneiderte DSN/SEPA-Lohnabrechnungs-Erweiterung.",
+        "title": "ERPNext HR & Finance für einen französischen Versicherer",
+        "oneLinePitch": "ERPNext als HR- und Finanz-Rückgrat eines simulierten französischen Versicherers konfiguriert der 845-Konten-PCG-2025-Kontenplan, die Versicherungssteuer (TSCA), ein Factur-X-E-Invoicing-PoC und eine getestete, maßgeschneiderte DSN/SEPA-Lohnabrechnungs-Erweiterung.",
         "purpose": "Das ERP + HR-System of Record des ktayl-solution-IS: ERPNext/Frappe auf MariaDB, für die französische Versicherungsbuchhaltung konfiguriert und dort mit eigenem Code erweitert, wo das Standardprodukt aufhört.",
         "role": "Solutions Architect & Backend-Engineer. ERPNext für den französischen Versicherungs-Kontenplan und die Steuer konfiguriert und die maßgeschneiderte Lohnabrechnungs-Erweiterung (DSN + SEPA) samt Testsuite entwickelt.",
         "impact": "845-Konten-PCG-2025-Kontenplan + TSCA-Versicherungssteuer-Vorlagen (9/13/33%) konfiguriert · Factur-X-Minimum-E-Invoicing-PoC (5 Assertions bestehen) · maßgeschneiderte DSN- + SEPA-Lohnabrechnungs-Erweiterung unit-getestet (108 Tests, ~76% Abdeckung) · HR als IS-Source-of-Truth, hinter Authentik SSO.",
         "features": [
           "Französische Versicherungsbuchhaltung: der 845-Konten-PCG-2025-Kontenplan + TSCA-Steuervorlagen (9/13/33%) in ERPNext/Frappe auf MariaDB konfiguriert.",
-          "Factur-X-E-Invoicing-PoC (Minimum-Profil) — CII-XML-Erzeugung durch 5 Assertions validiert.",
+          "Factur-X-E-Invoicing-PoC (Minimum-Profil) CII-XML-Erzeugung durch 5 Assertions validiert.",
           "Maßgeschneiderte Lohnabrechnungs-Erweiterung: französische DSN-Meldung + SEPA-Überweisungserzeugung, unit-getestet (108 Tests, ~76% Abdeckung).",
           "HR ist die IS-Source-of-Truth; GitOps-ausgeliefert, SSO-geschützt (Authentik), Secrets über ESO/Vault, gesichert."
         ],
@@ -1296,9 +1341,9 @@
           "ESO / Vault",
           "Kubernetes / GitOps"
         ],
-        "whyItMatters": "Es zeigt, dass ich ein großes Standard-ERP nehmen und es wirklich an einen regulierten französischen Versicherer anpassen kann — Kontenplan, Versicherungssteuer, E-Invoicing und Lohnabrechnung — statt es nur zu installieren und für fertig zu erklären.",
+        "whyItMatters": "Es zeigt, dass ich ein großes Standard-ERP nehmen und es wirklich an einen regulierten französischen Versicherer anpassen kann Kontenplan, Versicherungssteuer, E-Invoicing und Lohnabrechnung statt es nur zu installieren und für fertig zu erklären.",
         "differentiators": [
-          "Echte französische Versicherungs-Konfiguration: PCG 2025, TSCA, Factur-X — keine generische Demo-Firma.",
+          "Echte französische Versicherungs-Konfiguration: PCG 2025, TSCA, Factur-X keine generische Demo-Firma.",
           "Mit getestetem Eigencode erweitert (DSN- + SEPA-Lohnabrechnung), nicht nur Konfiguration.",
           "Auf Plattform-Art ausgeliefert: GitOps, SSO, Vault-verwaltete Secrets, Backups."
         ],
@@ -1374,7 +1419,7 @@
   },
   "BlogPage": {
     "title": "Blog",
-    "subtitle": "Technische Deep-Dives aus dem Aufbau der minicloud-Plattform — GitOps, Kubernetes, KI und Bare-Metal-Engineering.",
+    "subtitle": "Technische Deep-Dives aus dem Aufbau der minicloud-Plattform GitOps, Kubernetes, KI und Bare-Metal-Engineering.",
     "readPost": "Artikel lesen",
     "minRead": "Min Lesezeit",
     "backToPortfolio": "Zurück zum Portfolio",
@@ -1388,7 +1433,7 @@
     {
       "slug": "engineering-harness-for-ai-agents",
       "title": "Das Engineering-Harness: einen KI-Agenten zum verlässlichen Kollegen an einem echten Informationssystem machen",
-      "description": "Alle reden über intelligentere Modelle. Fast niemand redet über das Harness — die Regeln, das Gedächtnis, die Leitplanken und die Verifikationsschleifen rund um das Modell, die entscheiden, ob es verlässliche Arbeit oder plausiblen Unsinn liefert. Das fünfteilige Harness, das ich gebaut habe, damit ein KI-Agent an einem produktiven Informationssystem arbeiten kann, ohne die Prod zu zerstören.",
+      "description": "Alle reden über intelligentere Modelle. Fast niemand redet über das Harness die Regeln, das Gedächtnis, die Leitplanken und die Verifikationsschleifen rund um das Modell, die entscheiden, ob es verlässliche Arbeit oder plausiblen Unsinn liefert. Das fünfteilige Harness, das ich gebaut habe, damit ein KI-Agent an einem produktiven Informationssystem arbeiten kann, ohne die Prod zu zerstören.",
       "date": "2026-09-29",
       "tags": [
         "ai-agents",
@@ -1439,7 +1484,7 @@
     {
       "slug": "llm-slm-quantization-inference-serving",
       "title": "LLMs auf Bare Metal: Quantisierung, SLMs und Ersatz von phi4-mini durch Qwen 2.5 7B",
-      "description": "Wie wir über Modellgröße, Quantisierungsformate (GGUF Q4_K_M) und Inferenz-Tuning für einen CPU-only k3s-Cluster nachdenken — und warum wir phi4-mini durch Qwen 2.5 7B ersetzt haben.",
+      "description": "Wie wir über Modellgröße, Quantisierungsformate (GGUF Q4_K_M) und Inferenz-Tuning für einen CPU-only k3s-Cluster nachdenken und warum wir phi4-mini durch Qwen 2.5 7B ersetzt haben.",
       "date": "2026-07-16",
       "tags": [
         "ai",
@@ -1457,7 +1502,7 @@
     {
       "slug": "k3s-why-lightweight-kubernetes-bare-metal",
       "title": "Why k3s? Installing Kubernetes on 5 Laptops with a Single curl Command",
-      "description": "How k3s was installed on a 5-node bare-metal cluster — one curl command per machine — and why k3s beat kubeadm, microk8s, RKE2, and k0s for this specific hardware.",
+      "description": "How k3s was installed on a 5-node bare-metal cluster one curl command per machine and why k3s beat kubeadm, microk8s, RKE2, and k0s for this specific hardware.",
       "date": "2026-07-16",
       "tags": [
         "kubernetes",
@@ -1472,7 +1517,7 @@
     {
       "slug": "kubernetes-configmap-auto-reload-stakater-reloader",
       "title": "Automating ConfigMap Reloads: Why We Added Stakater Reloader",
-      "description": "Kubernetes does not automatically restart pods when a ConfigMap mounted with subPath changes. We added Stakater Reloader to eliminate manual kubectl rollout restart calls across Homer, LiteLLM, SearXNG, and Backstage — plus a bonus ArgoCD OOMKill investigation we uncovered along the way.",
+      "description": "Kubernetes does not automatically restart pods when a ConfigMap mounted with subPath changes. We added Stakater Reloader to eliminate manual kubectl rollout restart calls across Homer, LiteLLM, SearXNG, and Backstage plus a bonus ArgoCD OOMKill investigation we uncovered along the way.",
       "date": "2026-07-16",
       "tags": [
         "kubernetes",
@@ -1486,7 +1531,7 @@
     {
       "slug": "platform-engineering-bare-metal-kubernetes",
       "title": "Platform Engineering on a Budget: Running Production Kubernetes on 5 ThinkPads",
-      "description": "How I built a production-grade Kubernetes platform on five bare-metal ThinkPad laptops — with MAAS provisioning, GitOps, SSO, observability, and AI services — and what I learned about real platform engineering along the way.",
+      "description": "How I built a production-grade Kubernetes platform on five bare-metal ThinkPad laptops with MAAS provisioning, GitOps, SSO, observability, and AI services and what I learned about real platform engineering along the way.",
       "date": "2026-07-13",
       "tags": [
         "kubernetes",
@@ -1501,12 +1546,12 @@
   ],
   "Capabilities": {
     "title": "Engineering-Kompetenzen",
-    "subtitle": "Software Engineering ≠ Programmieren. Ich arbeite durchgängig über das gesamte Fach — von Backend und Architektur bis Plattform, Zuverlässigkeit, Sicherheit, Testing und KI. Der Beweis sind die Projekte oben, nicht diese Liste.",
+    "subtitle": "Software Engineering ≠ Programmieren. Ich arbeite durchgängig über das gesamte Fach von Backend und Architektur bis Plattform, Zuverlässigkeit, Sicherheit, Testing und KI. Der Beweis sind die Projekte oben, nicht diese Liste.",
     "blocks": [
       {
         "icon": "Server",
         "title": "Backend Engineering",
-        "description": "Geschäftslogik, APIs, Datenmodelle, Integrationen und verteilte Systeme — der serverseitige Kern, der ein Produkt wirklich funktionieren lässt.",
+        "description": "Geschäftslogik, APIs, Datenmodelle, Integrationen und verteilte Systeme der serverseitige Kern, der ein Produkt wirklich funktionieren lässt.",
         "tech": [
           "Java",
           "Python",
@@ -1529,13 +1574,17 @@
           "REST API",
           "GraphQL",
           "gRPC",
-          "SOAP"
+          "SOAP",
+          "Spring Data JPA / Hibernate",
+          "Flyway",
+          "Alembic",
+          "Stripe"
         ]
       },
       {
         "icon": "Layout",
         "title": "Frontend Engineering",
-        "description": "Benutzeroberflächen und -erfahrung — typisierte, barrierefreie React/Next.js-Apps, die schnell bleiben und sauber mit dem Backend kommunizieren.",
+        "description": "Benutzeroberflächen und -erfahrung typisierte, barrierefreie React/Next.js-Apps, die schnell bleiben und sauber mit dem Backend kommunizieren.",
         "tech": [
           "React",
           "Next.js",
@@ -1544,13 +1593,17 @@
           "Radix UI",
           "Server Components / SSR",
           "Web Performance",
-          "RGAA · a11y"
+          "RGAA · a11y",
+          "Angular",
+          "Astro",
+          "TanStack Query",
+          "Zustand"
         ]
       },
       {
         "icon": "Cloud",
         "title": "DevOps / Platform & Cloud Engineering",
-        "description": "Hybride Plattformen bauen und betreiben — von Bare-Metal-Kubernetes bis AWS und Microsoft Azure — mit Git-getriebener Auslieferung (GitOps), Infrastructure-as-Code, Networking und Storage.",
+        "description": "Hybride Plattformen bauen und betreiben von Bare-Metal-Kubernetes bis AWS und Microsoft Azure mit Git-getriebener Auslieferung (GitOps), Infrastructure-as-Code, Networking und Storage.",
         "tech": [
           "Kubernetes",
           "k3s",
@@ -1572,13 +1625,21 @@
           "MetalLB",
           "Backstage",
           "Git",
-          "CI/CD"
+          "CI/CD",
+          "CloudNativePG",
+          "Crossplane",
+          "KEDA",
+          "Velero",
+          "External Secrets Operator",
+          "cert-manager",
+          "MinIO",
+          "Temporal"
         ]
       },
       {
         "icon": "Network",
         "title": "Software Architecture",
-        "description": "Systemstruktur, Technologieentscheidungen, Interaktionen, Skalierbarkeit und die Trade-offs dahinter — das Warum, dokumentiert.",
+        "description": "Systemstruktur, Technologieentscheidungen, Interaktionen, Skalierbarkeit und die Trade-offs dahinter das Warum, dokumentiert.",
         "tech": [
           "Microservices",
           "Modular Monolith",
@@ -1589,13 +1650,18 @@
           "ADRs",
           "API-First",
           "HA / DR",
-          "12-Factor"
+          "12-Factor",
+          "CQRS",
+          "Hexagonal (Ports & Adapters)",
+          "Strangler Fig / ACL",
+          "Change Data Capture (CDC)",
+          "BFF"
         ]
       },
       {
         "icon": "Activity",
         "title": "Observability & SRE",
-        "description": "Wissen, was die Produktion tut, und sie zuverlässig halten — Metriken, Logs, Traces, Alerts, SLIs/SLOs und Chaos Engineering.",
+        "description": "Wissen, was die Produktion tut, und sie zuverlässig halten Metriken, Logs, Traces, Alerts, SLIs/SLOs und Chaos Engineering.",
         "tech": [
           "Prometheus",
           "Grafana",
@@ -1605,13 +1671,14 @@
           "Alertmanager",
           "SLIs",
           "SLOs",
-          "Chaos Mesh"
+          "Chaos Mesh",
+          "Sentry"
         ]
       },
       {
         "icon": "ShieldCheck",
         "title": "Security, IAM & Compliance",
-        "description": "Sicherheit by default — Zero-Trust, IAM, Secrets, Supply-Chain-Integrität, API-Sicherheit und Compliance in regulierten Umgebungen.",
+        "description": "Sicherheit by default Zero-Trust, IAM, Secrets, Supply-Chain-Integrität, API-Sicherheit und Compliance in regulierten Umgebungen.",
         "tech": [
           "Vault",
           "OPA / Gatekeeper",
@@ -1625,13 +1692,15 @@
           "OWASP Top 10",
           "NetworkPolicy",
           "Zero-Trust",
-          "DORA · GDPR"
+          "DORA · GDPR",
+          "Presidio (PII / DLP)",
+          "AML / Sanctions Screening"
         ]
       },
       {
         "icon": "FlaskConical",
         "title": "QA / Test Engineering",
-        "description": "Systeme mit einer echten Testpyramide validieren — Unit, Integration, Contract, E2E und Performance — nicht nur ein grüner Build.",
+        "description": "Systeme mit einer echten Testpyramide validieren Unit, Integration, Contract, E2E und Performance nicht nur ein grüner Build.",
         "tech": [
           "Pytest",
           "xUnit",
@@ -1642,13 +1711,14 @@
           "k6",
           "Postman",
           "Contract Testing",
-          "Coverage Gates"
+          "Coverage Gates",
+          "ArchUnit"
         ]
       },
       {
         "icon": "BrainCircuit",
         "title": "AI Engineering & LLMOps",
-        "description": "LLMs über Prototypen hinaus zu beobachtbaren, governten Anwendungen bringen — RAG, Agenten, Orchestrierung, Evaluation und das Harness (Kontext, Memory, Guardrails, Verifikation), das sie zuverlässig macht.",
+        "description": "LLMs über Prototypen hinaus zu beobachtbaren, governten Anwendungen bringen RAG, Agenten, Orchestrierung, Evaluation und das Harness (Kontext, Memory, Guardrails, Verifikation), das sie zuverlässig macht.",
         "tech": [
           "RAG",
           "Agents",
@@ -1666,7 +1736,13 @@
           "Evals",
           "Cost / Latency",
           "AI Governance",
-          "EU AI Act"
+          "EU AI Act",
+          "CrewAI",
+          "Ollama",
+          "Docling",
+          "Reranking",
+          "Hybrid Search (BM25)",
+          "LLM-as-Judge"
         ]
       }
     ],

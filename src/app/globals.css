@@ -110,7 +110,7 @@ html.dark .admin-layout {
 @layer base {
   /* Ensure full width layout */
   /* overflow-x only on <html> (via clip, which does NOT create a scroll
-     container) — putting it on <body> made the body the scroller and broke
+     container) putting it on <body> made the body the scroller and broke
      window.scrollTo (the scroll-to-top button) + hid the footer. */
   html {
     width: 100%;
@@ -162,7 +162,7 @@ html.dark .admin-layout {
   }
 
   :root {
-    /* Google-style type stacks — self-hosted via next/font (Figtree + Roboto). */
+    /* Google-style type stacks self-hosted via next/font (Figtree + Roboto). */
     --font-inter: var(--font-roboto, "Roboto");
     --font-playfair: var(--font-figtree, "Figtree");
     /* Material 3 / Google light surfaces */
@@ -185,7 +185,7 @@ html.dark .admin-layout {
     --border: 220 7% 87%;               /* #DADCE0 grey-300 */
     --input: 220 7% 87%;
     --ring: 214 82% 51%;
-    --radius: 1rem;                     /* 16px — Material card radius */
+    --radius: 1rem;                     /* 16px Material card radius */
   }
 
   .dark {
@@ -360,7 +360,7 @@ html.dark .admin-layout {
       touch-action: manipulation;
     }
     
-    /* Better link touch targets — for inline text links only. Button-styled
+    /* Better link touch targets for inline text links only. Button-styled
        links (shadcn Buttons render <a class="inline-flex …">) already have large
        tap targets; the negative-margin trick here otherwise pulls stacked CTA
        buttons together and makes them overlap, so exclude them. */
@@ -540,7 +540,7 @@ html.dark .admin-layout {
 }
 
 /* Google 4-colour gradient frame around the hero portrait. Static: the animated
-   (background-position) variant was dropped — it was a non-composited animation
+   (background-position) variant was dropped it was a non-composited animation
    that forced a continuous main-thread repaint (Lighthouse perf). */
 .animated-gradient-frame {
   background: linear-gradient(140deg, #4285f4, #9b72f2, #ea4335, #fbbc04, #34a853);

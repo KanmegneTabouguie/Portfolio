@@ -4,8 +4,8 @@ import { Figtree, Roboto } from 'next/font/google';
 import { Toaster } from "@/components/ui/toaster";
 import "./globals.css";
 
-// Google-style type pairing: Figtree (display — the closest free stand-in for
-// Product Sans/Google Sans) + Roboto (body/UI — Google's own typeface).
+// Google-style type pairing: Figtree (display the closest free stand-in for
+// Product Sans/Google Sans) + Roboto (body/UI Google's own typeface).
 const figtree = Figtree({
   subsets: ['latin'],
   variable: '--font-figtree',
@@ -21,7 +21,7 @@ const roboto = Roboto({
 // Static metadata for the root. Dynamic metadata will be added by child layouts.
 export const metadata: Metadata = {
   title: "André Kanmegne Portfolio",
-  description: "Portfolio of André Kanmegne, Software Engineer — AI & Platform Engineering.",
+  description: "Portfolio of André Kanmegne, Software Engineer AI & Platform Engineering.",
 };
 
 export const viewport: Viewport = {
