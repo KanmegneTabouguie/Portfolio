@@ -2,7 +2,7 @@
 
 import { m } from "framer-motion";
 import Image from "next/image";
-import { MapPin } from "lucide-react";
+import { MapPin, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 // The section stays painted (opacity 1) on first render it only orchestrates
@@ -49,15 +49,20 @@ export function Hero({ heroData, lang = "en" }: { heroData: any; lang?: string }
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
           {/* LEFT text (60%) */}
           <div className="order-2 text-center lg:order-1 lg:text-left">
-            {/* Name LCP element. Plain <h1> (no motion) so it paints at FCP. */}
-            <h1 className="mb-4 font-headline text-5xl font-semibold tracking-tight text-foreground md:text-6xl lg:text-7xl">
-              {heroData.name}
+            {/* Eyebrow the disciplines, as a quiet positioning label. */}
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-primary md:text-sm">
+              {heroData.eyebrow}
+            </p>
+
+            {/* Value headline LCP element. Plain <h1> (no motion) so it paints at FCP. */}
+            <h1 className="mb-4 font-headline text-4xl font-semibold tracking-tight text-foreground md:text-5xl lg:text-6xl">
+              {heroData.headline}
             </h1>
 
-            {/* Role the one blue accent on the highlighted phrase. */}
-            <h2 className="mb-6 text-2xl font-normal leading-snug text-muted-foreground md:text-3xl">
-              {heroData.title}{" "}
-              <span className="font-medium text-primary">{heroData.titleHighlight}</span>
+            {/* Identity who's behind the work (name + concise role). */}
+            <h2 className="mb-6 text-xl font-normal leading-snug text-muted-foreground md:text-2xl">
+              {heroData.name}{" "}
+              <span className="font-medium text-primary">· {heroData.roleLine}</span>
             </h2>
 
             {/* Location Material chip */}
@@ -94,6 +99,23 @@ export function Hero({ heroData, lang = "en" }: { heroData: any; lang?: string }
                     {metric.label}
                   </p>
                 </div>
+              ))}
+            </m.div>
+
+            {/* Process pillars how a business problem becomes a shipped solution. */}
+            <m.div
+              variants={itemVariants}
+              className="mx-auto mb-10 flex max-w-md flex-wrap items-center justify-center gap-x-2 gap-y-2 lg:mx-0 lg:justify-start"
+            >
+              {(heroData.pillars ?? []).map((pillar: string, index: number) => (
+                <span key={pillar} className="flex items-center gap-2">
+                  <span className="rounded-pill bg-accent px-3 py-1 text-xs font-medium text-accent-foreground">
+                    {pillar}
+                  </span>
+                  {index < (heroData.pillars?.length ?? 0) - 1 && (
+                    <ArrowRight className="h-3.5 w-3.5 text-muted-foreground" aria-hidden />
+                  )}
+                </span>
               ))}
             </m.div>
 

@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "André Kanmegne | Software Engineer Full-Stack, Cloud & AI",
-    "description": "André Kanmegne Software Engineer Full-Stack, Cloud/DevOps und AI Engineering. Ich baue KI-gestützte Produkte von Anfang bis Ende und betreibe die cloud-native Plattform, auf der sie laufen: ein produktives DORA-Compliance-Produkt und eine produktive Kubernetes-Versicherungsplattform."
+    "title": "André Kanmegne | Lösungsarchitektur, Automatisierung & KI-Engineering",
+    "description": "André Kanmegne, Software- & KI-Engineer. Ich analysiere Geschäftsprozesse und Informationssysteme, erkenne Workflow-Ineffizienzen und entwerfe Software-, Automatisierungs- und KI-Lösungen mit messbarem geschäftlichem Mehrwert von Lösungsarchitektur und Geschäftsprozessautomatisierung bis Cloud-Engineering."
   },
   "Header": {
     "projects": "Projekte",
@@ -16,17 +16,21 @@
     }
   },
   "Hero": {
-    "contactMe": "Gespräch buchen",
+    "contactMe": "Sprechen wir über Ihre Herausforderung",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "name": "André Kanmegne",
+    "roleLine": "Software- & KI-Engineer",
+    "eyebrow": "Lösungsarchitektur · Automatisierung · KI-Engineering",
+    "headline": "Informationssysteme, die Geschäftsprobleme lösen.",
     "title": "Software Engineer",
     "titleHighlight": "Full-Stack · Cloud & DevOps · KI",
     "location": "Paris, Frankreich",
-    "description1": "Ich baue KI-gestützte Produkte von Anfang bis Ende und betreibe die cloud-native Plattform, auf der sie laufen. Von der Fachanforderung zu sicherer, beobachtbarer Software in Produktion.",
+    "description1": "Ich analysiere, wie Organisationen arbeiten, finde die Prozess-Ineffizienzen, die Zeit und Geld kosten, und entwerfe die Software-, Automatisierungs- und KI-Lösungen, die sie beheben, durchgängig, vom Geschäftsproblem bis zur sicheren, beobachtbaren Software in Produktion.",
     "description2": "Mein Vorzeigeprodukt ist Retrieva eine produktive DORA-Compliance-Plattform (Next.js · RAG · PostgreSQL) betrieben auf einer produktiven Kubernetes-Plattform, die das komplette Informationssystem eines B2B-Versicherers abbildet. Sehen Sie sich die Fallstudien unten an.",
     "whatIBuildTitle": "Expertise & Leistungen:",
-    "tagline": "Architekt in der Denkweise, Ingenieur im Handwerk Ich vereine Sicherheit, Automatisierung und künstliche Intelligenz.",
+    "pillars": ["Business-Analyse", "Lösungsdesign", "Engineering", "Business-Impact"],
+    "tagline": "KI, wo sie Mehrwert bringt. Automatisierung, wo sie sinnvoll ist. Engineering, das skaliert.",
     "skills": {
       "fullstack": {
         "title": "Enterprise-Plattformen (Full-Stack)",
@@ -55,7 +59,7 @@
       "domains": "Fachbereiche"
     },
     "buttons": {
-      "viewProjects": "Projekte ansehen",
+      "viewProjects": "Meine Arbeit entdecken",
       "techStack": "Tech-Stack",
       "letsConnect": "Verbinden",
       "downloadCV": "Lebenslauf herunterladen"
@@ -71,7 +75,7 @@
   "Page": {
     "projects": {
       "title": "Ausgewählte Engineering-Projekte",
-      "subtitle": "Systeme, die ich in Platform Engineering, KI und Unternehmenssoftware entworfen, gebaut und betrieben habe."
+      "subtitle": "Jedes Projekt begann mit einem realen operativen Problem, nicht mit einer Technologie-Entscheidung. Für jedes: die geschäftliche Herausforderung, die von mir entworfene Lösung und das Engineering, das sie in Produktion gebracht hat."
     },
     "skills": {
       "title": "Technische Kernkompetenzen"
@@ -130,10 +134,10 @@
     "title": "Wonach ich suche",
     "subtitle": "Ich bin offen für Möglichkeiten, bei denen ich:",
     "items": [
-      "KI-gestützte Produkte von Anfang bis Ende bauen von der Fachanforderung bis zur Produktion",
-      "Cloud-native Plattformen und KI-Infrastrukturen entwerfen und betreiben RAG, Agents, LLMOps",
-      "Technologie an Geschäftsergebnissen ausrichten Compliance (DORA / ACPR), Automatisierung, messbarer ROI",
-      "Als Software Engineer arbeiten Full-Stack, Cloud/DevOps und AI Engineering"
+      "Geschäftsprozesse und Informationssysteme analysieren und dann die richtige Lösung entwerfen Software, Automatisierung oder KI",
+      "Manuelle, sich wiederholende oder fragmentierte Workflows in zuverlässige automatisierte Systeme verwandeln",
+      "Erkennen, wo KI wirklich Mehrwert bringt, und sie liefern von Machbarkeit und ROI bis zur Produktion",
+      "Die Software, APIs, Integrationen und Cloud-Plattformen bauen und betreiben, die diese Lösungen ausliefern und betreiben"
     ]
   },
   "AvailableCTA": {
@@ -143,7 +147,7 @@
   },
   "WorkTogether": {
     "title": "Lassen Sie uns zusammenarbeiten",
-    "subtitle": "Ob Unternehmen, das seine Plattform modernisiert, Startup, das sein erstes KI-Produkt startet, oder Einzelperson mit einer Idee wenn Sie KI-, Cloud-native- oder Full-Stack-Engineering brauchen, lassen Sie uns sprechen.",
+    "subtitle": "Ob Unternehmen mit einem fragmentierten Prozess, der gestrafft werden soll, ein Team, das in manuellen Schritten versinkt, oder eine Führungskraft, die abwägt, wo KI sich wirklich lohnt schildern Sie das Geschäftsproblem, und wir finden die richtige Lösung.",
     "audiences": [
       "Unternehmen",
       "Startups",
@@ -171,7 +175,7 @@
   "data": {
     "name": "André",
     "fullName": "André Kanmegne",
-    "title": "Software Engineer · AI & Platform Engineering LLM · RAG · Kubernetes · GitOps · Automation",
+    "title": "Software- & KI-Engineer · Lösungsarchitektur · Geschäftsprozessautomatisierung",
     "location": "Paris, Frankreich",
     "contact": {
       "email": "kanmegneandre@gmail.com",
@@ -179,7 +183,7 @@
       "github": "https://github.com/AndreLiar",
       "linkedin": "https://www.linkedin.com/in/andre-kanmegne-dev"
     },
-    "summary": "Software Engineer Full-Stack, Cloud/DevOps und AI Engineering ich entwerfe und betreibe produktionsreife Systeme, die sicher, beobachtbar, KI-nativ und compliance-ready sind. Autor der Minicloud-Plattform: ein 90-Phasen-Enterprise-Kubernetes-Projekt, das das vollständige IS eines B2B-Versicherungsunternehmens simuliert 54+ aktive Workloads, Zero-Trust OPA Gatekeeper, vollständige KI-Governance (LiteLLM + vLLM + Qdrant RAG + Langfuse + minicloud-crew-agent), ERPNext PCG 2025 + TSCA + Factur-X und eine minicloud agent factory architecture. Derzeit IT-Automation-Engineer-Auszubildender bei HDI Global SE France.",
+    "summary": "Software- & KI-Engineer, der vom Geschäftsproblem ausgeht: Ich analysiere, wie Organisationen arbeiten, kartiere ihre Informationssysteme und Prozesse und entwerfe die Software-, Automatisierungs- und KI-Lösungen, die sie verbessern dann baue und betreibe ich sie in Produktion, sicher, beobachtbar und compliance-ready. Autor der Minicloud-Plattform: ein 90-Phasen-Enterprise-Kubernetes-Projekt, das das vollständige IS eines B2B-Versicherungsunternehmens simuliert 54+ aktive Workloads, Zero-Trust OPA Gatekeeper, vollständige KI-Governance (LiteLLM + vLLM + Qdrant RAG + Langfuse), ERPNext PCG 2025 + TSCA + Factur-X und von Retrieva, einem produktiven DORA-Compliance-Produkt (ICT-Drittparteienrisiko), das darauf läuft. Derzeit IT-Automation-Engineer-Auszubildender bei einem regulierten europäischen Versicherer.",
     "resumeSkills": [
       {
         "title": "Cloud, DevOps & Plattform",
@@ -1546,7 +1550,7 @@
   ],
   "Capabilities": {
     "title": "Engineering-Kompetenzen",
-    "subtitle": "Software Engineering ≠ Programmieren. Ich arbeite durchgängig über das gesamte Fach von Backend und Architektur bis Plattform, Zuverlässigkeit, Sicherheit, Testing und KI. Der Beweis sind die Projekte oben, nicht diese Liste.",
+    "subtitle": "Die Fähigkeiten hinter den Lösungen oben, durchgängig: von der Business- und Systemanalyse über Architektur, Plattform, Zuverlässigkeit, Sicherheit und Testing bis KI. Technologie im Dienst des Ergebnisses, nicht umgekehrt.",
     "blocks": [
       {
         "icon": "Server",

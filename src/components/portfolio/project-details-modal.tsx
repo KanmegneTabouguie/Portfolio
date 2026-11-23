@@ -69,7 +69,7 @@ export function ProjectDetailsModal({ project, isOpen, onClose }: ProjectDetails
                             {project.whyItMatters && (
                                 <section>
                                     <h3 className="text-lg font-semibold mb-3 flex items-center gap-2 text-primary">
-                                        <Lightbulb className="w-5 h-5" /> Why It Matters
+                                        <Lightbulb className="w-5 h-5" /> The Business Problem
                                     </h3>
                                     <p className="text-muted-foreground leading-relaxed">{project.whyItMatters}</p>
                                 </section>
