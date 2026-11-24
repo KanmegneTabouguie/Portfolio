@@ -43,6 +43,7 @@ import { ScrollProgress } from '@/components/portfolio/scroll-progress';
 import { RevealSection } from '@/components/portfolio/reveal-section';
 import { ProjectList } from '@/components/portfolio/project-list';
 import { EngineeringApproach } from '@/components/portfolio/engineering-approach';
+import { CapabilitiesGrid } from '@/components/portfolio/capabilities-grid';
 import { RecommendationCard } from '@/components/portfolio/recommendation-card';
 import type { PublishedTestimonial } from '@/lib/supabase';
 import { ICON_VARIANTS } from '@/lib/icon-constants';
@@ -129,32 +130,7 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
               {capabilitiesData.subtitle && (
                 <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed">{capabilitiesData.subtitle}</p>
               )}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-                {capabilitiesData.blocks.map((block: any, index: number) => {
-                  const BlockIcon = iconMap[block.icon] || Code;
-                  return (
-                    <div
-                      key={index}
-                      className="rounded-2xl border border-border bg-background p-6 text-left shadow-e1 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-e2"
-                    >
-                      <div className="flex items-center gap-3 mb-3">
-                        <div className="p-2 bg-primary/10 rounded-lg">
-                          <BlockIcon className="w-5 h-5 text-primary" aria-hidden />
-                        </div>
-                        <h3 className="text-xl font-headline font-semibold">{block.title}</h3>
-                      </div>
-                      <p className="text-muted-foreground leading-relaxed mb-4">{block.description}</p>
-                      <div className="flex flex-wrap gap-2">
-                        {block.tech.map((tech: string, i: number) => (
-                          <Badge key={i} variant="secondary" className="bg-secondary/50 px-2.5 py-0.5 text-xs font-medium">
-                            {tech}
-                          </Badge>
-                        ))}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
+              <CapabilitiesGrid blocks={capabilitiesData.blocks} lang={lang} />
               <div className="mt-10 text-center">
                 <Link
                   href={`/${lang}/skills`}
