@@ -21,7 +21,7 @@
     "linkedin": "LinkedIn",
     "name": "André Kanmegne",
     "roleLine": "Software & AI Engineer",
-    "eyebrow": "Solution Architecture · Automation · AI Engineering",
+    "eyebrow": "Solution Architecture · Agentic Engineering · Platform & Cloud",
     "headline": "Engineering Information Systems That Solve Business Problems.",
     "title": "Software Engineer",
     "titleHighlight": "Full-Stack · Cloud & DevOps · AI",
@@ -1584,6 +1584,30 @@
       "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/platform-engineering-bare-metal-kubernetes"
     }
   ],
+  "EngineeringApproach": {
+    "eyebrow": "Engineering Approach",
+    "title": "AI accelerates implementation. Engineering judgment ensures quality.",
+    "intro": "I use Claude Code and OpenAI Codex as implementation agents inside an engineering harness I design, not as autonomous replacements for architectural judgment. I define the architecture, constraints and acceptance criteria, delegate bounded tasks, and verify every result through tests, security checks, code review and production-readiness gates.",
+    "principle": "I delegate implementation, not engineering accountability.",
+    "steps": [
+      { "num": "01", "title": "Architect", "desc": "Requirements, domain models, architecture decisions, security and acceptance criteria I define and own." },
+      { "num": "02", "title": "Orchestrate", "desc": "Repository conventions, context, constraints, tools and bounded tasks handed to the agents." },
+      { "num": "03", "title": "Verify", "desc": "Static analysis, tests, security and architecture-conformance review. Changes that violate requirements are rejected, even when tests pass." },
+      { "num": "04", "title": "Deliver", "desc": "Approve, ship through CI/CD, observe runtime behaviour, and feed findings back into the next task." }
+    ],
+    "harnessTitle": "The engineering harness",
+    "harness": [
+      "Context engineering & project instructions",
+      "ADRs & coding standards",
+      "Bounded tasks & constraints",
+      "Tool permissions & guardrails",
+      "Automated tests & security checks",
+      "Human architecture review",
+      "CI/CD & runtime verification"
+    ],
+    "distinction": "Distinct from AI Engineering (building AI-powered systems such as RAG and agents): this is Agentic Software Engineering building software with AI coding agents under engineering control.",
+    "cta": "Explore the engineering work"
+  },
   "Capabilities": {
     "title": "Engineering Capabilities",
     "subtitle": "The capabilities behind the solutions above, end-to-end: from business and systems analysis to architecture, platform, reliability, security, testing and AI. Technology in service of the outcome, not the other way around.",
@@ -1783,6 +1807,21 @@
           "Reranking",
           "Hybrid Search (BM25)",
           "LLM-as-Judge"
+        ]
+      },
+      {
+        "icon": "BotMessageSquare",
+        "title": "Agentic Software Engineering",
+        "description": "Building software WITH AI coding agents inside an engineering harness I control context, bounded tasks, guardrails, and automated plus human verification. Agents accelerate implementation; I own architecture, correctness, security and production readiness. Distinct from AI Engineering above (building AI-powered systems): this is using agents to build software.",
+        "tech": [
+          "Claude Code",
+          "OpenAI Codex",
+          "Context Engineering",
+          "Agent Harness Design",
+          "ADRs & Coding Standards",
+          "Automated Verification",
+          "Code & Architecture Review",
+          "CI/CD Gates"
         ]
       }
     ],

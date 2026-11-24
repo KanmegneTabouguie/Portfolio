@@ -42,6 +42,7 @@ import { ScrollToTop } from '@/components/portfolio/scroll-to-top';
 import { ScrollProgress } from '@/components/portfolio/scroll-progress';
 import { RevealSection } from '@/components/portfolio/reveal-section';
 import { ProjectList } from '@/components/portfolio/project-list';
+import { EngineeringApproach } from '@/components/portfolio/engineering-approach';
 import { RecommendationCard } from '@/components/portfolio/recommendation-card';
 import type { PublishedTestimonial } from '@/lib/supabase';
 import { ICON_VARIANTS } from '@/lib/icon-constants';
@@ -72,7 +73,7 @@ const iconMap: { [key: string]: LucideIcon } = {
 };
 
 export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTags = {}, publishedTestimonials = [] }: MainContentProps) {
-  const { data, Page, Header: headerData, Hero: heroData, ProjectList: projectListData, ProjectCard: projectCardData, Footer: footerData, Testimonials: testimonialsData, LookingFor: lookingForData, AvailableCTA: availableCTAData, WorkTogether: workTogetherData, Capabilities: capabilitiesData } = messages;
+  const { data, Page, Header: headerData, Hero: heroData, ProjectList: projectListData, ProjectCard: projectCardData, Footer: footerData, Testimonials: testimonialsData, LookingFor: lookingForData, AvailableCTA: availableCTAData, WorkTogether: workTogetherData, Capabilities: capabilitiesData, EngineeringApproach: engineeringApproachData } = messages;
 
   const audienceIcons = [Building2, Rocket, UserRound];
 
@@ -109,6 +110,14 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
             <ProjectList projects={projects} projectListData={projectListData} projectCardData={projectCardData} />
           </div>
         </RevealSection>
+
+        {/* How I Engineer with AI the methodology (agent-assisted, engineer-governed).
+            Sits between the project evidence and the capability cards. */}
+        {engineeringApproachData && (
+          <RevealSection id="engineering-approach" className="py-10 md:py-16">
+            <EngineeringApproach data={engineeringApproachData} />
+          </RevealSection>
+        )}
 
         {/* Engineering Capabilities the discipline cards (curated summary).
             The exhaustive technology catalogue lives on the dedicated /skills

@@ -21,7 +21,7 @@
     "linkedin": "LinkedIn",
     "name": "André Kanmegne",
     "roleLine": "Ingénieur Logiciel & IA",
-    "eyebrow": "Architecture de solutions · Automatisation · Ingénierie IA",
+    "eyebrow": "Architecture de solutions · Ingénierie agentique · Plateforme & Cloud",
     "headline": "Concevoir des systèmes d'information qui résolvent des problèmes métier.",
     "title": "Software Engineer",
     "titleHighlight": "Full-Stack · Cloud & DevOps · AI",
@@ -1498,6 +1498,30 @@
       "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/platform-engineering-bare-metal-kubernetes"
     }
   ],
+  "EngineeringApproach": {
+    "eyebrow": "Approche d'ingénierie",
+    "title": "L'IA accélère l'implémentation. Le jugement d'ingénierie garantit la qualité.",
+    "intro": "J'utilise Claude Code et OpenAI Codex comme agents d'implémentation au sein d'un harnais d'ingénierie que je conçois, pas comme des substituts autonomes au jugement d'architecture. Je définis l'architecture, les contraintes et les critères d'acceptation, je délègue des tâches bornées, et je vérifie chaque résultat par des tests, des contrôles de sécurité, de la revue de code et des contrôles de mise en production.",
+    "principle": "Je délègue l'implémentation, pas la responsabilité d'ingénierie.",
+    "steps": [
+      { "num": "01", "title": "Architecturer", "desc": "Exigences, modèles de domaine, décisions d'architecture, sécurité et critères d'acceptation que je définis et assume." },
+      { "num": "02", "title": "Orchestrer", "desc": "Conventions du dépôt, contexte, contraintes, outils et tâches bornées confiés aux agents." },
+      { "num": "03", "title": "Vérifier", "desc": "Analyse statique, tests, sécurité et revue de conformité d'architecture. Les changements qui violent les exigences sont rejetés, même si les tests passent." },
+      { "num": "04", "title": "Livrer", "desc": "Valider, livrer via CI/CD, observer le comportement en production et réinjecter les constats dans la tâche suivante." }
+    ],
+    "harnessTitle": "Le harnais d'ingénierie",
+    "harness": [
+      "Ingénierie du contexte & instructions projet",
+      "ADR & standards de code",
+      "Tâches bornées & contraintes",
+      "Permissions d'outils & garde-fous",
+      "Tests automatisés & contrôles de sécurité",
+      "Revue d'architecture humaine",
+      "CI/CD & vérification en production"
+    ],
+    "distinction": "À distinguer de l'AI Engineering (construire des systèmes augmentés par l'IA comme le RAG et les agents) : il s'agit ici d'Agentic Software Engineering construire du logiciel avec des agents de code, sous contrôle d'ingénierie.",
+    "cta": "Explorer les travaux d'ingénierie"
+  },
   "Capabilities": {
     "title": "Compétences d'ingénierie",
     "subtitle": "Les compétences derrière les solutions ci-dessus, de bout en bout : de l'analyse métier et système à l'architecture, la plateforme, la fiabilité, la sécurité, les tests et l'IA. La technologie au service du résultat, pas l'inverse.",
@@ -1697,6 +1721,21 @@
           "Reranking",
           "Hybrid Search (BM25)",
           "LLM-as-Judge"
+        ]
+      },
+      {
+        "icon": "BotMessageSquare",
+        "title": "Agentic Software Engineering",
+        "description": "Construire du logiciel AVEC des agents de code, au sein d'un harnais d'ingénierie que je contrôle contexte, tâches bornées, garde-fous, et vérification automatisée et humaine. Les agents accélèrent l'implémentation ; je reste responsable de l'architecture, de la justesse, de la sécurité et de la mise en production. À distinguer de l'AI Engineering ci-dessus (construire des systèmes IA) : ici, on utilise des agents pour construire le logiciel.",
+        "tech": [
+          "Claude Code",
+          "OpenAI Codex",
+          "Ingénierie du contexte",
+          "Conception de harnais d'agents",
+          "ADR & standards de code",
+          "Vérification automatisée",
+          "Revue de code & d'architecture",
+          "Portes CI/CD"
         ]
       }
     ],

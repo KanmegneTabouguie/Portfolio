@@ -21,7 +21,7 @@
     "linkedin": "LinkedIn",
     "name": "André Kanmegne",
     "roleLine": "Software- & KI-Engineer",
-    "eyebrow": "Lösungsarchitektur · Automatisierung · KI-Engineering",
+    "eyebrow": "Lösungsarchitektur · Agentisches Engineering · Plattform & Cloud",
     "headline": "Informationssysteme, die Geschäftsprobleme lösen.",
     "title": "Software Engineer",
     "titleHighlight": "Full-Stack · Cloud & DevOps · KI",
@@ -1548,6 +1548,30 @@
       "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/platform-engineering-bare-metal-kubernetes"
     }
   ],
+  "EngineeringApproach": {
+    "eyebrow": "Engineering-Ansatz",
+    "title": "KI beschleunigt die Umsetzung. Engineering-Urteilsvermögen sichert die Qualität.",
+    "intro": "Ich nutze Claude Code und OpenAI Codex als Implementierungsagenten innerhalb eines Engineering-Harness, das ich entwerfe, nicht als autonomen Ersatz für architektonisches Urteilsvermögen. Ich definiere Architektur, Constraints und Abnahmekriterien, delegiere abgegrenzte Aufgaben und überprüfe jedes Ergebnis durch Tests, Sicherheitsprüfungen, Code-Review und Produktionsreife-Gates.",
+    "principle": "Ich delegiere die Umsetzung, nicht die Engineering-Verantwortung.",
+    "steps": [
+      { "num": "01", "title": "Architektur", "desc": "Anforderungen, Domänenmodelle, Architekturentscheidungen, Sicherheit und Abnahmekriterien, die ich definiere und verantworte." },
+      { "num": "02", "title": "Orchestrieren", "desc": "Repository-Konventionen, Kontext, Constraints, Tools und abgegrenzte Aufgaben für die Agenten." },
+      { "num": "03", "title": "Verifizieren", "desc": "Statische Analyse, Tests, Sicherheit und Architektur-Konformitätsprüfung. Änderungen, die Anforderungen verletzen, werden abgelehnt, auch wenn die Tests grün sind." },
+      { "num": "04", "title": "Ausliefern", "desc": "Freigeben, über CI/CD ausliefern, Laufzeitverhalten beobachten und Erkenntnisse in die nächste Aufgabe zurückführen." }
+    ],
+    "harnessTitle": "Das Engineering-Harness",
+    "harness": [
+      "Kontext-Engineering & Projektanweisungen",
+      "ADRs & Coding-Standards",
+      "Abgegrenzte Aufgaben & Constraints",
+      "Tool-Berechtigungen & Guardrails",
+      "Automatisierte Tests & Sicherheitsprüfungen",
+      "Menschliche Architektur-Review",
+      "CI/CD & Laufzeitverifikation"
+    ],
+    "distinction": "Abzugrenzen vom AI Engineering (KI-gestützte Systeme bauen wie RAG und Agents): hier geht es um Agentic Software Engineering Software mit KI-Coding-Agenten bauen, unter Engineering-Kontrolle.",
+    "cta": "Engineering-Arbeit entdecken"
+  },
   "Capabilities": {
     "title": "Engineering-Kompetenzen",
     "subtitle": "Die Fähigkeiten hinter den Lösungen oben, durchgängig: von der Business- und Systemanalyse über Architektur, Plattform, Zuverlässigkeit, Sicherheit und Testing bis KI. Technologie im Dienst des Ergebnisses, nicht umgekehrt.",
@@ -1747,6 +1771,21 @@
           "Reranking",
           "Hybrid Search (BM25)",
           "LLM-as-Judge"
+        ]
+      },
+      {
+        "icon": "BotMessageSquare",
+        "title": "Agentic Software Engineering",
+        "description": "Software MIT KI-Coding-Agenten bauen, innerhalb eines Engineering-Harness, das ich kontrolliere Kontext, abgegrenzte Aufgaben, Guardrails und automatisierte plus menschliche Verifikation. Agenten beschleunigen die Umsetzung; ich verantworte Architektur, Korrektheit, Sicherheit und Produktionsreife. Abzugrenzen vom AI Engineering oben (KI-Systeme bauen): hier bauen Agenten die Software.",
+        "tech": [
+          "Claude Code",
+          "OpenAI Codex",
+          "Kontext-Engineering",
+          "Agent-Harness-Design",
+          "ADRs & Coding-Standards",
+          "Automatisierte Verifikation",
+          "Code- & Architektur-Review",
+          "CI/CD-Gates"
         ]
       }
     ],
