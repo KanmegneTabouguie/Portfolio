@@ -37,6 +37,33 @@ function stripEmoji(str: string): string {
     .trim();
 }
 
+/** Decode the HTML entities that appear in the content (SSR-safe, no DOM). */
+function decodeEntities(str: string): string {
+  return str
+    .replace(/&mdash;|&ndash;|&minus;/g, "-")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&rsquo;|&lsquo;|&apos;/g, "'")
+    .replace(/&hellip;/g, "...")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+/** stripEmoji + decode entities — the one cleaner used for all resume text. */
+function clean(str: string): string {
+  return decodeEntities(stripEmoji(str));
+}
+
+/** Keep a string to at most the first `n` sentences (for a one-page summary). */
+function firstSentences(text: string, n: number): string {
+  const parts = text.match(/[^.!?]+[.!?]+/g);
+  if (!parts || parts.length <= n) return text.trim();
+  return parts.slice(0, n).join(" ").trim();
+}
+
 /** Strip HTML tags for ATS-friendly plain text, preserving list items as bullet lines. */
 function htmlToPlainLines(html: string): { bullets: string[]; paragraphs: string[] } {
   const bullets: string[] = [];
@@ -44,18 +71,18 @@ function htmlToPlainLines(html: string): { bullets: string[]; paragraphs: string
   const liRegex = /<li[^>]*>([\s\S]*?)<\/li>/gi;
   let match;
   while ((match = liRegex.exec(html)) !== null) {
-    const text = stripEmoji(match[1].replace(/<[^>]+>/g, "").trim());
+    const text = clean(match[1].replace(/<[^>]+>/g, "").trim());
     if (text) bullets.push(text);
   }
   // Extract paragraph text (non-list content)
   const pRegex = /<p[^>]*>([\s\S]*?)<\/p>/gi;
   while ((match = pRegex.exec(html)) !== null) {
-    const text = stripEmoji(match[1].replace(/<[^>]+>/g, "").trim());
+    const text = clean(match[1].replace(/<[^>]+>/g, "").trim());
     if (text) paragraphs.push(text);
   }
   // Fallback: if no structured content found, treat as paragraph
   if (bullets.length === 0 && paragraphs.length === 0) {
-    const plain = stripEmoji(html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+    const plain = clean(html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
     if (plain) paragraphs.push(plain);
   }
   return { bullets, paragraphs };
@@ -64,7 +91,7 @@ function htmlToPlainLines(html: string): { bullets: string[]; paragraphs: string
 /** Parse the summary string into a clean intro paragraph and bullet items. */
 function parseSummary(summary: string): { intro: string; bullets: string[] } {
   const lines = summary.split("\n").map((l) =>
-    stripEmoji(l.replace(/\*\*/g, "").replace(/\*/g, "")).trim()
+    clean(l.replace(/\*\*/g, "").replace(/\*/g, "")).trim()
   ).filter((l) => l.length > 0);
 
   const intro: string[] = [];
@@ -83,6 +110,39 @@ function parseSummary(summary: string): { intro: string; bullets: string[] } {
 
   return { intro: intro.join(" "), bullets };
 }
+
+/**
+ * Curated resume projects (SMART, impact-focused). Keyed by the project's stable
+ * repoUrl (locale-independent) so the resume shows exactly these three, in this
+ * order, independent of the portfolio's project ordering. Each line is a faithful
+ * summary of the project's real `impact`/`testPlan` evidence — nothing invented.
+ */
+const RESUME_PROJECTS: { repoUrl: string; line: Record<string, string> }[] = [
+  {
+    repoUrl: "https://github.com/andrelair-platform/retrieva",
+    line: {
+      en: "Built a multi-tenant DORA (EU 2022/2554) compliance SaaS: LLM-scored per-article vendor-document gap analysis and one-click EBA Register of Information export (RT.01.01→RT.04.01), delivered across 4 production phases.",
+      fr: "Conçu un SaaS multi-locataire de conformité DORA (UE 2022/2554) : analyse d'écart par article des documents fournisseurs notée par LLM et export en un clic du Registre d'information EBA (RT.01.01→RT.04.01), livré en 4 phases de production.",
+      de: "Ein mandantenfähiges DORA-Compliance-SaaS (EU 2022/2554) gebaut: LLM-bewertete artikelweise Lückenanalyse von Lieferantendokumenten und Ein-Klick-Export des EBA-Informationsregisters (RT.01.01→RT.04.01), ausgeliefert in 4 Produktionsphasen.",
+    },
+  },
+  {
+    repoUrl: "https://github.com/andrelair-platform/minicloud-ansible",
+    line: {
+      en: "Built and self-manage a bare-metal private cloud on a self-managed Kubernetes cluster (MAAS + OpenTofu + Ansible, IaC from hardware up), running 60+ workloads: fully automated zero-downtime upgrades across 3 Kubernetes minor versions, CIS-hardened (kube-bench 16/16 per node), recovered from real multi-node storage failures with no data loss.",
+      fr: "Conçu et auto-administré un cloud privé bare-metal sur un cluster Kubernetes auto-géré (MAAS + OpenTofu + Ansible, IaC depuis le matériel), exécutant plus de 60 workloads : mises à niveau sans interruption entièrement automatisées sur 3 versions mineures de Kubernetes, durci CIS (kube-bench 16/16 par nœud), récupéré de pannes de stockage multi-nœuds réelles sans perte de données.",
+      de: "Eine Bare-Metal-Private-Cloud auf einem selbstverwalteten Kubernetes-Cluster gebaut und selbst betrieben (MAAS + OpenTofu + Ansible, IaC ab der Hardware), 60+ Workloads: vollautomatische unterbrechungsfreie Upgrades über 3 Kubernetes-Minor-Versionen, CIS-gehärtet (kube-bench 16/16 pro Knoten), reale Multi-Node-Speicherausfälle ohne Datenverlust überstanden.",
+    },
+  },
+  {
+    repoUrl: "https://github.com/andrelair-platform/minicloud-rag-ingest",
+    line: {
+      en: "Engineered a fully in-cluster (zero external-API) RAG pipeline for French insurance documents (Docling OCR, heading-aware chunking, pgvector HNSW + BM25 hybrid retrieval, cross-encoder reranking); diagnosed and fixed an AVX-512 SIGILL by rebuilding pgvector (zero crashes since, verified across all 4 nodes).",
+      fr: "Conçu un pipeline RAG entièrement in-cluster (zéro appel d'API externe) pour des documents d'assurance en français (OCR Docling, découpage par titres, recherche hybride pgvector HNSW + BM25, reclassement cross-encoder) ; diagnostiqué et corrigé un SIGILL AVX-512 en recompilant pgvector (zéro crash depuis, vérifié sur les 4 nœuds).",
+      de: "Eine vollständig clusterinterne RAG-Pipeline (keine externen API-Aufrufe) für französische Versicherungsdokumente entwickelt (Docling-OCR, überschriftenbewusstes Chunking, pgvector HNSW + BM25 Hybridsuche, Cross-Encoder-Reranking); einen AVX-512-SIGILL durch Neukompilierung von pgvector diagnostiziert und behoben (seither keine Abstürze, auf allen 4 Knoten verifiziert).",
+    },
+  },
+];
 
 export function ResumeView({ data, lang, labels }: ResumeViewProps) {
   const handlePrint = () => window.print();
@@ -114,6 +174,21 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
     () => (summary ? parseSummary(summary) : { intro: "", bullets: [] }),
     [summary]
   );
+
+  // Caps that keep this a concise ~1-page "general" resume. The portfolio (and
+  // the project case studies) carry the exhaustive detail — tailor a copy per
+  // role from this baseline. Tune these numbers to taste.
+  const MAX_SUMMARY_BULLETS = 3;
+  const MAX_EXPERIENCE_BULLETS = 3;
+
+  // The three curated flagship projects, matched to the real project data by
+  // repoUrl and rendered with their SMART line in the current locale.
+  const resumeProjects = RESUME_PROJECTS
+    .map((rp) => {
+      const project = Array.isArray(projects) ? projects.find((p: any) => p?.repoUrl === rp.repoUrl) : null;
+      return project ? { project, line: rp.line[lang] ?? rp.line.en } : null;
+    })
+    .filter((x): x is { project: any; line: string } => x !== null);
 
   return (
     <div className="min-h-screen bg-gray-100 py-8 print:bg-white print:py-0" style={{ fontFamily: "'Inter', 'Segoe UI', Arial, sans-serif" }}>
@@ -173,12 +248,12 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
               </h2>
               {summaryIntro && (
                 <p className="text-[11px] leading-snug mb-1 text-gray-800">
-                  {summaryIntro}
+                  {firstSentences(summaryIntro, 2)}
                 </p>
               )}
               {summaryBullets.length > 0 && (
                 <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 space-y-0.5">
-                  {summaryBullets.map((bullet, i) => (
+                  {summaryBullets.slice(0, MAX_SUMMARY_BULLETS).map((bullet, i) => (
                     <li key={i}>{bullet}</li>
                   ))}
                 </ul>
@@ -207,7 +282,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                       ))}
                       {bullets.length > 0 && (
                         <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 space-y-0.5 mt-0.5">
-                          {bullets.map((point, idx) => {
+                          {bullets.slice(0, MAX_EXPERIENCE_BULLETS).map((point, idx) => {
                             const colonSplit = point.split(":");
                             if (colonSplit.length > 1 && colonSplit[0].length < 40) {
                               return (
@@ -278,14 +353,14 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
             </section>
           )}
 
-          {/* ── Projects ── */}
-          {projects && projects.length > 0 && (
+          {/* ── Projects (curated flagships, SMART impact lines) ── */}
+          {resumeProjects.length > 0 && (
             <section className="mb-3">
               <h2 className="font-bold uppercase text-black border-b border-gray-300 pb-0.5 mb-1.5" style={{ fontSize: "12px", letterSpacing: "0.1em", lineHeight: "1.3" }}>
                 Projects
               </h2>
               <div className="space-y-2">
-                {projects.map((project: any, index: number) => (
+                {resumeProjects.map(({ project, line }, index: number) => (
                   <div key={index}>
                     <div className="flex justify-between items-baseline mb-0.5">
                       <span className="font-bold text-[12px] text-black">{stripEmoji(project.title)}</span>
@@ -293,24 +368,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                         <span className="text-[10px] font-medium text-gray-600">{project.link.replace("https://", "").replace(/\/$/, '')}</span>
                       )}
                     </div>
-                    <p className="text-[11px] leading-snug text-gray-800 mb-0.5">{stripEmoji(project.purpose)}</p>
-                    {project.features && project.features.length > 0 && (
-                      <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 space-y-0.5 mb-1">
-                        {project.features.map((feature: string, idx: number) => {
-                          const cleanFeature = stripEmoji(feature);
-                          const colonIndex = cleanFeature.indexOf(":");
-                          if (colonIndex > 0 && colonIndex < 40) {
-                            return (
-                              <li key={idx}>
-                                <span className="font-bold">{cleanFeature.substring(0, colonIndex + 1)}</span>
-                                {cleanFeature.substring(colonIndex + 1)}
-                              </li>
-                            );
-                          }
-                          return <li key={idx}>{cleanFeature}</li>;
-                        })}
-                      </ul>
-                    )}
+                    <p className="text-[11px] leading-snug text-gray-800 mb-0.5">{line}</p>
                     <p className="text-[11px] text-gray-800 mt-0.5">
                       <span className="font-bold text-black">Technologies: </span>
                       {project.stack.join(", ")}
