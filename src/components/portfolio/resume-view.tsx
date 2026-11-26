@@ -242,13 +242,13 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
 
           {/* ── Professional Summary ── */}
           {(summaryIntro || summaryBullets.length > 0) && (
-            <section className="mb-3">
+            <section className="mb-2">
               <h2 className="font-bold uppercase text-black border-b border-gray-300 pb-0.5 mb-1.5" style={{ fontSize: "12px", letterSpacing: "0.1em", lineHeight: "1.3" }}>
                 Professional Summary
               </h2>
               {summaryIntro && (
                 <p className="text-[11px] leading-snug mb-1 text-gray-800">
-                  {firstSentences(summaryIntro, 2)}
+                  {firstSentences(summaryIntro, 1)}
                 </p>
               )}
               {summaryBullets.length > 0 && (
@@ -263,11 +263,11 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
 
           {/* ── Experience ── */}
           {workExperience && workExperience.length > 0 && (
-            <section className="mb-3">
+            <section className="mb-2">
               <h2 className="font-bold uppercase text-black border-b border-gray-300 pb-0.5 mb-1.5" style={{ fontSize: "12px", letterSpacing: "0.1em", lineHeight: "1.3" }}>
                 Experience
               </h2>
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 {workExperience.map((job: any, index: number) => {
                   const { bullets, paragraphs } = htmlToPlainLines(job.description || "");
                   return (
@@ -278,7 +278,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                       </div>
                       <div className="text-[11px] font-bold text-gray-700 mb-0.5">{job.subtitle}</div>
                       {paragraphs.length > 0 && paragraphs.map((p, idx) => (
-                        <p key={`p-${idx}`} className="text-[11px] leading-snug text-gray-800 my-0.5">{p}</p>
+                        <p key={`p-${idx}`} className="text-[11px] leading-snug text-gray-800 my-0.5">{firstSentences(p, 1)}</p>
                       ))}
                       {bullets.length > 0 && (
                         <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 space-y-0.5 mt-0.5">
@@ -305,11 +305,11 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
 
           {/* ── Education ── */}
           {education && education.length > 0 && (
-            <section className="mb-3">
+            <section className="mb-2">
               <h2 className="font-bold uppercase text-black border-b border-gray-300 pb-0.5 mb-1.5" style={{ fontSize: "12px", letterSpacing: "0.1em", lineHeight: "1.3" }}>
                 Education
               </h2>
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 {education.map((edu: any, index: number) => {
                   const { bullets, paragraphs } = htmlToPlainLines(edu.description || "");
                   return (
@@ -320,7 +320,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                       </div>
                       <div className="text-[11px] font-bold text-gray-700 mb-0.5">{edu.subtitle}</div>
                       {paragraphs.length > 0 && paragraphs.map((p, idx) => (
-                        <p key={`p-${idx}`} className="text-[11px] leading-snug text-gray-800 my-0.5">{p}</p>
+                        <p key={`p-${idx}`} className="text-[11px] leading-snug text-gray-800 my-0.5">{firstSentences(p, 1)}</p>
                       ))}
                       {bullets.length > 0 && (
                         <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 mt-0.5 space-y-0.5">
@@ -338,7 +338,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
 
           {/* ── Technical Skills ── */}
           {normalizedSkills.length > 0 && (
-            <section className="mb-3">
+            <section className="mb-2">
               <h2 className="font-bold uppercase text-black border-b border-gray-300 pb-0.5 mb-1.5" style={{ fontSize: "12px", letterSpacing: "0.1em", lineHeight: "1.3" }}>
                 Technical Skills
               </h2>
@@ -355,11 +355,11 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
 
           {/* ── Projects (curated flagships, SMART impact lines) ── */}
           {resumeProjects.length > 0 && (
-            <section className="mb-3">
+            <section className="mb-2">
               <h2 className="font-bold uppercase text-black border-b border-gray-300 pb-0.5 mb-1.5" style={{ fontSize: "12px", letterSpacing: "0.1em", lineHeight: "1.3" }}>
                 Projects
               </h2>
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 {resumeProjects.map(({ project, line }, index: number) => (
                   <div key={index}>
                     <div className="flex justify-between items-baseline mb-0.5">
@@ -371,7 +371,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                     <p className="text-[11px] leading-snug text-gray-800 mb-0.5">{line}</p>
                     <p className="text-[11px] text-gray-800 mt-0.5">
                       <span className="font-bold text-black">Technologies: </span>
-                      {project.stack.join(", ")}
+                      {project.stack.slice(0, 8).join(", ")}
                     </p>
                   </div>
                 ))}
