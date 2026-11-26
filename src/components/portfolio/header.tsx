@@ -67,7 +67,6 @@ export function Header({ headerData, name }: { headerData: any, name: string }) 
 
   const navLinks: NavLink[] = [
     { href: "#projects", label: headerData.projects },
-    { href: "#skills", label: headerData.skills },
     { href: `/${pathname.split('/')[1]}/skills`, label: headerData.nav?.techStack ?? "Tech Stack", external: true },
     { href: "#experience", label: headerData.experience },
     { href: `/${pathname.split('/')[1]}/resume`, label: "Resume", external: true },

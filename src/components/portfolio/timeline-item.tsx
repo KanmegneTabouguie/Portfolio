@@ -1,4 +1,8 @@
-import { Briefcase, Calendar, type LucideIcon } from "lucide-react";
+'use client';
+
+import { useEffect, useRef, useState } from "react";
+import { Briefcase, Calendar, ChevronDown, type LucideIcon } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 interface TimelineItemProps {
   date: string;
@@ -7,6 +11,8 @@ interface TimelineItemProps {
   description: string;
   icon?: LucideIcon;
   isLast?: boolean;
+  moreLabel?: string;
+  lessLabel?: string;
 }
 
 export function TimelineItem({
@@ -15,37 +21,101 @@ export function TimelineItem({
   subtitle,
   description,
   icon: Icon = Briefcase,
-  isLast
+  isLast,
+  moreLabel = "Show more",
+  lessLabel = "Show less",
 }: TimelineItemProps) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [inView, setInView] = useState(false);
+  const [expanded, setExpanded] = useState(false);
+
+  // Long roles (many bullets) collapse to the top highlights with a "Show more".
+  // Bullet count is derived from the HTML string, so it's identical on server and
+  // client (no hydration mismatch, no flash).
+  const bulletCount = (String(description).match(/<li/gi) || []).length;
+  const collapsible = bulletCount > 5;
+
+  // One-time self reveal (same perf-safe idiom as RevealSection): opacity +
+  // translateY only, honors prefers-reduced-motion, falls back to visible.
+  useEffect(() => {
+    const node = ref.current;
+    if (!node || typeof IntersectionObserver === "undefined") {
+      setInView(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="relative pl-8 sm:pl-12 py-2 group">
-      {/* Timeline Line */}
+    <div
+      ref={ref}
+      className={cn(
+        "group relative pb-14 pl-12 sm:pb-16 sm:pl-14",
+        "transition-[opacity,transform] duration-500 ease-out",
+        "motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
+        inView ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0",
+      )}
+    >
+      {/* Rail */}
       {!isLast && (
-        <div className="absolute left-[11px] sm:left-[15px] top-10 bottom-0 w-px bg-border group-hover:bg-primary/50 transition-colors duration-300" />
+        <div className="absolute left-[15px] sm:left-[19px] top-11 bottom-5 w-px bg-border transition-colors duration-300 group-hover:bg-primary/40" />
       )}
 
-      {/* Timeline Dot */}
-      <div className="absolute left-0 sm:left-1 top-1 w-6 h-6 rounded-full border-2 border-primary bg-background flex items-center justify-center z-10 group-hover:scale-110 transition-transform duration-300 shadow-sm group-hover:shadow-primary/20">
-        <div className="w-2 h-2 rounded-full bg-primary" />
+      {/* Dot with the role icon */}
+      <div className="absolute left-0 top-1 flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full border border-primary/25 bg-primary/10 text-primary shadow-e1 transition-transform duration-300 group-hover:scale-105">
+        <Icon className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden />
       </div>
 
-      {/* Content Card */}
-      <div
-        className="ml-2 sm:ml-4 p-4 sm:p-6 rounded-2xl bg-card border border-border shadow-e1 transition-all duration-200 hover:shadow-e2 hover:translate-x-1"
-      >
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-4 gap-2">
-          <h4 className="text-xl font-bold font-headline text-foreground group-hover:text-primary transition-colors">
+      {/* Content card */}
+      <div className="rounded-2xl border border-border bg-card p-5 shadow-e1 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-e2 sm:p-6">
+        <div className="mb-3 flex flex-col justify-between gap-2 sm:flex-row sm:items-start">
+          <h4 className="font-headline text-lg font-semibold leading-tight text-foreground transition-colors group-hover:text-primary sm:text-xl">
             {title}
           </h4>
-          <div className="flex items-center text-xs font-medium text-muted-foreground bg-secondary/50 px-3 py-1 rounded-full w-fit border border-transparent group-hover:border-primary/10 transition-colors">
-            <Calendar className="w-3 h-3 mr-2" />
+          <span className="inline-flex w-fit shrink-0 items-center gap-1.5 rounded-pill border border-border bg-secondary/40 px-3 py-1 text-xs font-medium text-muted-foreground">
+            <Calendar className="h-3 w-3" aria-hidden />
             {date}
-          </div>
+          </span>
         </div>
 
-        <div className="text-primary/80 font-medium mb-3 flex items-center text-sm" dangerouslySetInnerHTML={{ __html: subtitle }} />
+        <div
+          className="mb-3 flex items-center text-sm font-medium text-primary/80"
+          dangerouslySetInnerHTML={{ __html: subtitle }}
+        />
 
-        <div className="text-muted-foreground text-sm leading-relaxed prose prose-sm dark:prose-invert max-w-none" dangerouslySetInnerHTML={{ __html: description }} />
+        <div className="relative">
+          <div
+            style={{ maxHeight: collapsible ? (expanded ? "2400px" : "320px") : undefined }}
+            className={cn(
+              "prose prose-sm dark:prose-invert max-w-none text-sm leading-relaxed text-muted-foreground prose-ul:my-0 prose-ul:pl-4 prose-li:my-1.5 prose-li:leading-relaxed prose-li:marker:text-primary prose-strong:text-foreground",
+              collapsible && "overflow-hidden transition-[max-height] duration-500 ease-in-out",
+              collapsible && !expanded &&
+                "[mask-image:linear-gradient(to_bottom,black_62%,transparent)] [-webkit-mask-image:linear-gradient(to_bottom,black_62%,transparent)]",
+            )}
+            dangerouslySetInnerHTML={{ __html: description }}
+          />
+        </div>
+        {collapsible && (
+          <button
+            type="button"
+            onClick={() => setExpanded((v) => !v)}
+            aria-expanded={expanded}
+            className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+          >
+            {expanded ? lessLabel : moreLabel}
+            <ChevronDown className={cn("h-4 w-4 transition-transform duration-300", expanded && "rotate-180")} aria-hidden />
+          </button>
+        )}
       </div>
     </div>
   );

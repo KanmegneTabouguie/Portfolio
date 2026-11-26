@@ -86,7 +86,9 @@
     "journey": {
       "title": "Mon parcours",
       "workExperienceTitle": "Expérience professionnelle",
-      "educationTitle": "Formation"
+      "educationTitle": "Formation",
+      "showMore": "Voir plus",
+      "showLess": "Voir moins"
     },
     "extras": {
       "languagesTitle": "Langues",

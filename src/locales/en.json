@@ -86,7 +86,9 @@
     "journey": {
       "title": "My Journey",
       "workExperienceTitle": "Work Experience",
-      "educationTitle": "Education"
+      "educationTitle": "Education",
+      "showMore": "Show more",
+      "showLess": "Show less"
     },
     "extras": {
       "languagesTitle": "Languages",

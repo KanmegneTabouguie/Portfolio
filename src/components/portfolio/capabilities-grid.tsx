@@ -60,7 +60,7 @@ export function CapabilitiesGrid({ blocks, lang }: { blocks: CapabilityBlock[]; 
   }, []);
 
   return (
-    <div ref={ref} className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <div ref={ref} className="mx-auto grid max-w-5xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {blocks.map((block, index) => {
         const Icon = iconMap[block.icon] ?? Code;
         const extra = block.tech.length - MAX_TAGS;
@@ -76,24 +76,24 @@ export function CapabilitiesGrid({ blocks, lang }: { blocks: CapabilityBlock[]; 
             )}
           >
             {/* Inner = instant hover lift (own transition, no stagger delay). */}
-            <div className="flex h-full flex-col rounded-2xl border border-border bg-background p-5 text-left shadow-e1 transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-e2">
-              <div className="mb-2 flex items-center gap-3">
-                <div className="rounded-lg bg-primary/10 p-2">
+            <div className="flex h-full flex-col rounded-2xl border border-border bg-background p-6 text-left shadow-e1 transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-e2">
+              <div className="mb-4 flex items-center gap-3">
+                <div className="shrink-0 rounded-lg bg-primary/10 p-2">
                   <Icon className="h-5 w-5 text-primary" aria-hidden />
                 </div>
-                <h3 className="font-headline text-lg font-semibold">{block.title}</h3>
+                <h3 className="font-headline text-lg font-semibold leading-tight">{block.title}</h3>
               </div>
-              <p className="mb-3 line-clamp-2 text-sm leading-relaxed text-muted-foreground">{block.description}</p>
-              <div className="mt-auto flex flex-wrap gap-1.5">
+              <p className="mb-5 text-sm leading-relaxed text-muted-foreground">{block.description}</p>
+              <div className="mt-auto flex flex-wrap gap-2 border-t border-border/60 pt-4">
                 {block.tech.slice(0, MAX_TAGS).map((tech) => (
-                  <Badge key={tech} variant="secondary" className="bg-secondary/50 px-2 py-0.5 text-xs font-medium">
+                  <Badge key={tech} variant="secondary" className="bg-secondary/50 px-2.5 py-1 text-xs font-medium">
                     {tech}
                   </Badge>
                 ))}
                 {extra > 0 && (
                   <Link
                     href={`/${lang}/skills`}
-                    className="inline-flex items-center rounded-pill border border-border px-2 py-0.5 text-xs font-medium text-primary transition-colors hover:bg-accent hover:text-accent-foreground"
+                    className="inline-flex items-center rounded-pill border border-border px-2.5 py-1 text-xs font-medium text-primary transition-colors hover:bg-accent hover:text-accent-foreground"
                     aria-label={`See ${extra} more ${block.title} technologies on the full tech stack page`}
                   >
                     +{extra}

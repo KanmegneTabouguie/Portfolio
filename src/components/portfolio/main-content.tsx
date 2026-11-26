@@ -24,8 +24,8 @@ import {
   Layout,
   Network,
   FlaskConical,
+  Languages,
   ArrowRight,
-  Calendar,
   Building2,
   Rocket,
   UserRound,
@@ -74,7 +74,7 @@ const iconMap: { [key: string]: LucideIcon } = {
 };
 
 export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTags = {}, publishedTestimonials = [] }: MainContentProps) {
-  const { data, Page, Header: headerData, Hero: heroData, ProjectList: projectListData, ProjectCard: projectCardData, Footer: footerData, Testimonials: testimonialsData, LookingFor: lookingForData, AvailableCTA: availableCTAData, WorkTogether: workTogetherData, Capabilities: capabilitiesData, EngineeringApproach: engineeringApproachData } = messages;
+  const { data, Page, Header: headerData, Hero: heroData, ProjectList: projectListData, ProjectCard: projectCardData, Footer: footerData, Testimonials: testimonialsData, LookingFor: lookingForData, WorkTogether: workTogetherData, Capabilities: capabilitiesData, EngineeringApproach: engineeringApproachData } = messages;
 
   const audienceIcons = [Building2, Rocket, UserRound];
 
@@ -145,53 +145,18 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
         )}
 
         {/* Work together audience-aware CTA (enterprise / startup / individual) */}
-        {workTogetherData && (
-          <RevealSection id="work-together" className="py-10 md:py-16">
-            <div className="container mx-auto px-4">
-              <div className="mx-auto max-w-4xl rounded-3xl border border-border bg-muted px-6 py-12 text-center shadow-e1 md:px-12 md:py-14">
-                {Array.isArray(workTogetherData.audiences) && (
-                  <div className="mb-6 flex flex-wrap items-center justify-center gap-2.5">
-                    {workTogetherData.audiences.map((audience: string, i: number) => {
-                      const AudienceIcon = audienceIcons[i] ?? Building2;
-                      return (
-                        <span
-                          key={audience}
-                          className="inline-flex items-center gap-2 rounded-pill border border-border bg-card px-4 py-1.5 text-sm font-medium text-foreground shadow-e1"
-                        >
-                          <AudienceIcon className="h-4 w-4 text-primary" aria-hidden />
-                          {audience}
-                        </span>
-                      );
-                    })}
-                  </div>
-                )}
-                <h2 className="mb-4">{workTogetherData.title}</h2>
-                <p className="mx-auto mb-8 max-w-2xl text-muted-foreground leading-relaxed">
-                  {workTogetherData.subtitle}
-                </p>
-                <a
-                  href="#contact"
-                  className="inline-flex h-12 items-center justify-center gap-2 rounded-pill bg-primary px-8 text-base font-medium text-primary-foreground shadow-e1 transition-all hover:shadow-e2 active:scale-[0.98]"
-                >
-                  <Calendar className="h-4 w-4" aria-hidden />
-                  {workTogetherData.cta}
-                </a>
-              </div>
-            </div>
-          </RevealSection>
-        )}
 
         {/* Experience */}
         <RevealSection id="experience" className="py-10 md:py-16 bg-card">
           <div className="container mx-auto px-4">
             <h2 className="text-center mb-12">{Page.journey.title}</h2>
-            <div className="relative max-w-2xl mx-auto">
+            <div className="relative max-w-3xl mx-auto">
               <h3 className="text-center my-8 flex items-center justify-center gap-2">
                 <Briefcase className={ICON_VARIANTS.sectionHeader} /> {Page.journey.workExperienceTitle}
               </h3>
               <div>
                 {workExperience.map((item: any, index: number) => (
-                  <TimelineItem key={index} {...item} isLast={index === workExperience.length - 1} />
+                  <TimelineItem key={index} {...item} isLast={index === workExperience.length - 1} moreLabel={Page.journey?.showMore} lessLabel={Page.journey?.showLess} />
                 ))}
               </div>
 
@@ -207,27 +172,39 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
           </div>
         </RevealSection>
 
-        {/* Extras */}
+        {/* Extras languages + interests, as two matching cards. */}
         <RevealSection id="extras" className="py-10 md:py-16">
-          <div className="container mx-auto px-4 text-center">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h3 className="mb-4">{Page.extras.languagesTitle}</h3>
-                <div className="flex justify-center gap-4 flex-wrap">
-                  {languages.map((lang: any) => (
-                    <Badge variant="secondary" key={lang.name} className="text-lg py-1 px-3">
-                      {lang.name} ({lang.level})
-                    </Badge>
-                  ))}
-                </div>
-              </div>
-              <div>
-                <h3 className="text-2xl font-headline font-semibold mb-4 flex items-center justify-center gap-2">
-                  <Heart className={ICON_VARIANTS.sectionHeader} /> {Page.extras.interestsTitle}
+          <div className="container mx-auto px-4">
+            <div className="mx-auto grid max-w-3xl gap-6 md:grid-cols-2">
+              <div className="rounded-2xl border border-border bg-card p-6 text-left shadow-e1">
+                <h3 className="mb-4 flex items-center gap-2 font-headline text-lg font-semibold">
+                  <Languages className="h-5 w-5 text-primary" aria-hidden /> {Page.extras.languagesTitle}
                 </h3>
-                <div className="flex justify-center gap-2 flex-wrap">
+                <ul className="space-y-2">
+                  {languages.map((lang: any) => (
+                    <li
+                      key={lang.name}
+                      className="flex items-center justify-between gap-3 rounded-xl bg-background px-3 py-2"
+                    >
+                      <span className="text-sm font-medium text-foreground">{lang.name}</span>
+                      <span className="rounded-pill bg-secondary/50 px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
+                        {lang.level}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="rounded-2xl border border-border bg-card p-6 text-left shadow-e1">
+                <h3 className="mb-4 flex items-center gap-2 font-headline text-lg font-semibold">
+                  <Heart className="h-5 w-5 text-primary" aria-hidden /> {Page.extras.interestsTitle}
+                </h3>
+                <div className="flex flex-wrap gap-2">
                   {interests.map((interest: any) => (
-                    <Badge variant="outline" key={interest} className="text-md py-1 px-3">
+                    <Badge
+                      variant="outline"
+                      key={interest}
+                      className="rounded-pill border-border px-3 py-1 text-sm font-medium"
+                    >
                       {interest}
                     </Badge>
                   ))}
@@ -281,6 +258,22 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
         <RevealSection id="contact" className="py-10 md:py-16 bg-subtle-gradient">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
+              {Array.isArray(workTogetherData?.audiences) && (
+                <div className="mb-6 flex flex-wrap items-center justify-center gap-2.5">
+                  {workTogetherData.audiences.map((audience: string, i: number) => {
+                    const AudienceIcon = audienceIcons[i] ?? Building2;
+                    return (
+                      <span
+                        key={audience}
+                        className="inline-flex items-center gap-2 rounded-pill border border-border bg-card px-4 py-1.5 text-sm font-medium text-foreground shadow-e1"
+                      >
+                        <AudienceIcon className="h-4 w-4 text-primary" aria-hidden />
+                        {audience}
+                      </span>
+                    );
+                  })}
+                </div>
+              )}
               <h2 className="mb-2">{Page.contact.title}</h2>
               <p className="text-muted-foreground max-w-xl mx-auto leading-loose">{Page.contact.subtitle}</p>
             </div>
@@ -288,25 +281,6 @@ export function MainContent({ messages, lang = 'en', blogPosts = [], blogPostTag
           </div>
         </RevealSection>
       </main>
-
-      {/* Available for opportunities banner */}
-      {availableCTAData && (
-        <RevealSection className="py-16 bg-primary text-primary-foreground">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">{availableCTAData.title}</h2>
-            <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto text-lg leading-relaxed">
-              {availableCTAData.subtitle}
-            </p>
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 bg-primary-foreground text-primary font-semibold px-8 py-3 rounded-pill hover:bg-primary-foreground/90 transition-all duration-300 hover:-translate-y-0.5 active:scale-[0.98] shadow-lg"
-            >
-              <Calendar className="h-4 w-4" aria-hidden />
-              {availableCTAData.cta}
-            </a>
-          </div>
-        </RevealSection>
-      )}
 
       <Footer footerData={footerData} data={data} />
       <ScrollToTop />
