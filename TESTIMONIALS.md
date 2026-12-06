@@ -29,7 +29,7 @@ Keep `SUPABASE_SECRET_KEY` server-only. Never prefix it with `NEXT_PUBLIC_`.
 
 Generate `TESTIMONIAL_ENCRYPTION_KEY` with `openssl rand -hex 32`. Keep it stable: changing it before all pending recommendations are published or deleted makes those pending quotes impossible to decrypt. If omitted, the server derives the encryption key from the Supabase server secret for backward-compatible operation.
 
-Create a Cloudflare Turnstile widget restricted to `devandre.sbs` and its `www` hostname. Put its public sitekey in `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and its server-only secret in `TURNSTILE_SECRET_KEY`. Local development automatically uses Cloudflare's official always-pass test keys.
+Create a Cloudflare Turnstile widget restricted to `kanmegne.com` and its `www` hostname. Put its public sitekey in `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and its server-only secret in `TURNSTILE_SECRET_KEY`. Local development automatically uses Cloudflare's official always-pass test keys.
 
 ## 3. Use the workflow
 

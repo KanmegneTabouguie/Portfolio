@@ -5,7 +5,7 @@ import { getDictionary } from '@/lib/dictionaries';
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.devandre.sbs';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://kanmegne.com';
 
   // OpenGraph wants BCP-47 language_TERRITORY (en_US), not a bare language code.
   const ogLocaleMap: Record<string, string> = { en: 'en_US', fr: 'fr_FR', de: 'de_DE' };
@@ -92,7 +92,7 @@ export default async function LangLayout({
   // two conflicting Person entities. The WebSite references the Person by @id.
   const { lang } = await params;
   const dict = await getDictionary(lang);
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.devandre.sbs';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://kanmegne.com';
 
   const jsonLd = {
     '@context': 'https://schema.org',

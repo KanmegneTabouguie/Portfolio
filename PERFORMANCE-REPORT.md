@@ -1,7 +1,7 @@
 # Portfolio Performance Optimization Report
 
 **Date:** 2026-08-17
-**Measured on:** `https://www.devandre.sbs/en` Lighthouse 13.4.0, mobile, simulated throttling
+**Measured on:** `https://kanmegne.com/en` Lighthouse 13.4.0, mobile, simulated throttling
 
 ---
 
@@ -50,7 +50,7 @@ Wired the generated CSS variables (`--font-inter`, `--font-playfair`) into `tail
 
 Lighthouse `errors-in-console` failed on:
 ```
-Manifest fetch from https://www.devandre.sbs/en/manifest.webmanifest failed, code 404
+Manifest fetch from https://kanmegne.com/en/manifest.webmanifest failed, code 404
 ```
 The i18n middleware was rewriting `/manifest.webmanifest` → `/en/manifest.webmanifest` (307), which then 404'd because the metadata route only exists at the root.
 
@@ -105,7 +105,7 @@ Build: `✓ Compiled successfully`, 0 warnings from app code.
 
 ---
 
-## Final results (verified live on `www.devandre.sbs/en`)
+## Final results (verified live on `kanmegne.com/en`)
 
 | Category | Baseline | Final | Notes |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Confirmed on the live deploy:
 ## Best Practices ceiling Cloudflare, not the app
 
 The `deprecations` audit (weight 5 of ~26) fails on three warnings, **all** from
-`https://www.devandre.sbs/cdn-cgi/challenge-platform/scripts/jsd/main.js`:
+`https://kanmegne.com/cdn-cgi/challenge-platform/scripts/jsd/main.js`:
 - Shared Storage API deprecated
 - `StorageType.persistent` deprecated
 - Protected Audience API deprecated

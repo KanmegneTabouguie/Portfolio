@@ -2,7 +2,7 @@
 
 A modern, high-performance portfolio website for a **Fullstack Software & DevOps Engineer**, featuring internationalization (EN, FR, DE), a completely dynamic architecture, and an integrated enterprise-grade CV generation engine.
 
-Live Preview: [https://devandre.sbs](https://devandre.sbs)
+Live Preview: [https://kanmegne.com](https://kanmegne.com)
 
 ## ✨ Core Features
 

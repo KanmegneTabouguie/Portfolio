@@ -8,7 +8,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
   const publishedTestimonials = await getPublishedTestimonials(lang);
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.devandre.sbs';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://kanmegne.com';
 
   return (
     <>
