@@ -180,9 +180,9 @@
     "title": "Ingénieur Logiciel & IA · Architecture de solutions · Automatisation des processus métier",
     "location": "Paris, France",
     "contact": {
-      "email": "kanmegneandre@gmail.com",
+      "email": "contact@kanmegne.com",
       "phone": "+33000000000",
-      "github": "https://github.com/AndreLiar",
+      "github": "https://github.com/KanmegneTabouguie",
       "linkedin": "https://www.linkedin.com/in/andre-kanmegne-dev"
     },
     "summary": "Ingénieur Logiciel & IA qui part du problème métier : j'analyse le fonctionnement des organisations, je cartographie leurs systèmes d'information et leurs processus, et je conçois les solutions logicielles, d'automatisation et d'IA qui les améliorent puis je les construis et les opère en production, sécurisées, observables et conformes. Auteur de la plateforme minicloud : un projet Kubernetes 90 phases simulant le SI complet d'un assureur B2B 54+ workloads actifs, zero-trust OPA Gatekeeper, gouvernance IA complète (LiteLLM + vLLM + Qdrant RAG + Langfuse), ERPNext PCG 2025 + TSCA + Factur-X et de Retrieva, un produit de conformité DORA (risque ICT tiers) en production qui tourne dessus. Actuellement Ingénieur IT Automation en alternance chez un assureur européen réglementé, appliquant la même rigueur d'ingénierie à de vrais processus d'entreprise.",

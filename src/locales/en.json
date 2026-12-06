@@ -180,9 +180,9 @@
     "title": "Software & AI Engineer · Solution Architecture · Business Process Automation",
     "location": "Paris, France",
     "contact": {
-      "email": "kanmegneandre@gmail.com",
+      "email": "contact@kanmegne.com",
       "phone": "+33000000000",
-      "github": "https://github.com/AndreLiar",
+      "github": "https://github.com/KanmegneTabouguie",
       "linkedin": "https://www.linkedin.com/in/andre-kanmegne-dev"
     },
     "summary": "Software & AI Engineer who starts from the business problem: I analyze how organizations operate, map their information systems and workflows, and design the software, automation and AI solutions that improve them then build and operate them in production, secure, observable and compliance-ready. Author of the minicloud platform: a 90-phase enterprise Kubernetes project simulating the complete information system of a B2B insurance company 54+ active workloads, OPA Gatekeeper zero-trust, a full AI-governance stack (LiteLLM + vLLM + Qdrant RAG + Langfuse), and ERPNext with French PCG 2025 + TSCA + Factur-X and of Retrieva, a live DORA third-party-ICT-risk compliance product running on it. Currently an IT Automation Engineer apprentice at a regulated European insurer, applying the same engineering rigour to real enterprise workflows.",
