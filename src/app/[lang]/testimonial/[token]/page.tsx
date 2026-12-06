@@ -9,7 +9,7 @@ export default async function TestimonialSubmissionPage({ params }: { params: Pr
   return (
     <main className="min-h-screen bg-muted px-4 py-12 md:py-20">
       <TestimonialForm token={token} lang={lang} />
-      <p className="mt-8 text-center text-sm text-muted-foreground"><Link href={`/${lang}`} className="hover:text-primary">devandre.sbs</Link></p>
+      <p className="mt-8 text-center text-sm text-muted-foreground"><Link href={`/${lang}`} className="hover:text-primary">kanmegne.com</Link></p>
     </main>
   );
 }

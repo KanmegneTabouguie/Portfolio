@@ -76,7 +76,7 @@
 
 ### 8. **Performance Metrics Targets**
 
-#### Lighthouse Scores (measured on `www.devandre.sbs/en`, mobile)
+#### Lighthouse Scores (measured on `kanmegne.com/en`, mobile)
 - **Performance:** low-to-mid 90s after fixing the SSR/LCP blocker (was 70). Confirm the exact number in Chrome DevTools → Lighthouse or PageSpeed Insights see `PERFORMANCE-REPORT.md`
 - **Accessibility:** 95 (ARIA labels, semantic HTML)
 - **Best Practices:** 82 capped on this domain by Cloudflare Bot Fight Mode's `challenge-platform` deprecations (not app code). Audit the `*.vercel.app` URL or disable Bot Fight Mode to reach ~96
@@ -185,4 +185,4 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 - ✅ Structured data ready
 - ✅ SEO complete
 
-**Measured Lighthouse (mobile, `www.devandre.sbs/en`):** Performance low-to-mid 90s (LCP render delay cut from 2,890 ms to 159 ms), Accessibility 95, Best Practices 82 (Cloudflare-capped), SEO 100. Full breakdown and fix history in `PERFORMANCE-REPORT.md`.
+**Measured Lighthouse (mobile, `kanmegne.com/en`):** Performance low-to-mid 90s (LCP render delay cut from 2,890 ms to 159 ms), Accessibility 95, Best Practices 82 (Cloudflare-capped), SEO 100. Full breakdown and fix history in `PERFORMANCE-REPORT.md`.
