@@ -2,6 +2,7 @@
 import type { Metadata, Viewport } from 'next';
 import { headers } from 'next/headers';
 import { Toaster } from "@/components/ui/toaster";
+import { Analytics } from "@vercel/analytics/next";
 import { defaultLocale } from '@/i18n-config';
 import { figtree, roboto } from './fonts';
 import "./globals.css";
@@ -46,6 +47,7 @@ export default async function RootLayout({
       <body className="font-body antialiased" suppressHydrationWarning>
         {children}
         <Toaster />
+        <Analytics />
       </body>
     </html>
   );
