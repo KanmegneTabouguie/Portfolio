@@ -110,6 +110,7 @@
     "features": "Features",
     "stack": "Stack",
     "liveDemo": "Live Demo",
+    "docs": "Docs",
     "github": "GitHub"
   },
   "Footer": {
@@ -759,7 +760,7 @@
           "Intent-classified RAG with reranking, context compression and answer validation LLMOps, not a naive chatbot.",
           "Runs on my own platform: GitOps-delivered and promoted dev→prod by Kargo (git-warehouse, 2 images), with its own Qdrant collection + PostgreSQL datastore."
         ],
-        "link": "https://retrieva.online",
+        "link": "",
         "repoUrl": "https://github.com/retrieva-app/retrieva",
         "atsKeywords": [
           "DORA",
@@ -776,18 +777,6 @@
           "Multi-Tenant SaaS",
           "Next.js",
           "Express"
-        ],
-        "liveEndpoints": [
-          {
-            "label": "Retrieva live application",
-            "command": "https://retrieva.online",
-            "url": "https://retrieva.online"
-          },
-          {
-            "label": "Retrieva product & architecture docs",
-            "command": "https://andrelair-platform.github.io/retrieva/",
-            "url": "https://andrelair-platform.github.io/retrieva/"
-          }
         ],
         "scope": [
           "4 phases in production: DORA copilot → vendor-doc assessment → questionnaires → monitoring + Register export.",
@@ -809,59 +798,172 @@
         ]
       },
       {
-        "title": "ktayl Policy Service Insurance PAS (Go)",
-        "oneLinePitch": "The transactional core of an insurer, built right a Go policy-administration service that runs the full contract lifecycle end-to-end, proven by a real policy bound live through a cross-service machine-to-machine call.",
-        "purpose": "The system-of-record for insurance contracts in the ktayl-solution IS. It owns the policy lifecycle and exposes it as a governed REST API that other domains (underwriting, billing) call to issue and activate real policies.",
-        "role": "Backend / Software Engineer. Designed the domain model, the Go service, the PostgreSQL schema and migrations, the OpenAPI contract, the machine-to-machine auth, and the GitOps deployment.",
-        "impact": "Live in production: a real policy (UW-369188ABE405, €400) issued end-to-end via a cross-service machine-to-machine call · full lifecycle create→submit→activate · idempotent re-issue.",
+        "title": "ChopNow — Food-Delivery SaaS (PWA + NestJS)",
+        "oneLinePitch": "A full multi-sided food-delivery marketplace — consumer, courier, vendor and admin — in one Next.js 16 PWA, backed by a NestJS/Prisma/PostGIS API with geospatial dispatch, Stripe payments, and Terraform-provisioned infra across two clouds.",
+        "purpose": "An end-to-end, production-shaped food-delivery marketplace: four role-based experiences (consumer, livreur, vendeur, admin) on a single Next.js 16 PWA, a NestJS + Prisma + PostGIS backend for orders, geospatial dispatch and catalogue, Stripe for payments and payouts — all provisioned as code (DigitalOcean staging, Hetzner production).",
+        "role": "Full-Stack Engineer. Designed the role model + role-scoped auth, the NestJS/Prisma domain with PostGIS geo-queries, the Stripe payment/payout flow, the real-time dispatch, and the two-cloud Terraform infrastructure.",
+        "impact": "Four role-based apps in one PWA · geospatial courier↔order dispatch on PostGIS · Stripe payments + vendor/courier payouts · Redis-backed real-time order state · Terraform infra across DigitalOcean (staging) + Hetzner (prod).",
         "features": [
-          "Full contract lifecycle (creation → activation → suspension → termination) with coverages and premium tracking, backed by PostgreSQL with SQL migrations.",
-          "Versioned REST API (OpenAPI) consumed machine-to-machine: the underwriting domain obtains an Authentik client-credentials `policy:write` token and creates/submits/activates policies in the live service.",
-          "Event publishing on NATS (policy bound/activated) so downstream domains react without coupling."
+          "Single Next.js 16 PWA serving four roles — consumer ordering, courier delivery, vendor catalogue/orders, admin oversight — installable and offline-capable.",
+          "NestJS + Prisma backend: orders, catalogue, dispatch and payments; PostGIS for courier↔order matching and delivery-zone queries.",
+          "Stripe integration for customer payments and vendor/courier payouts.",
+          "Redis-backed real-time order state and dispatch events.",
+          "Infrastructure-as-code: Terraform provisions DigitalOcean (staging) and Hetzner (production)."
         ],
         "stack": [
-          "Go 1.25",
-          "PostgreSQL (CNPG)",
-          "NATS",
-          "Authentik (OIDC client-credentials)",
-          "OpenAPI",
-          "Docker",
-          "ArgoCD/Kargo (GitOps)"
+          "Next.js 16 (PWA)",
+          "NestJS",
+          "Prisma",
+          "PostgreSQL + PostGIS",
+          "Redis",
+          "Stripe",
+          "Terraform",
+          "DigitalOcean / Hetzner",
+          "Docker"
         ],
-        "whyItMatters": "This is the 'Software Engineer builds a real business service and keeps it in production' proof: a domain microservice with a versioned contract, secured service-to-service auth, events, migrations and a full test pyramid not a CRUD demo.",
+        "whyItMatters": "A real multi-sided marketplace is where the hard problems live — payments, payouts, geospatial dispatch, four different user journeys with conflicting incentives, and keeping it all consistent in real time. ChopNow is that end-to-end product, built and deployed as code, not a single-page demo.",
         "differentiators": [
-          "Real cross-service issuance proven in prod (underwriting → policy-service via client-credentials M2M), not a mocked call.",
-          "Contract-first: OpenAPI + contract tests caught wire-format bugs (RFC3339) before merge.",
-          "Full test pyramid (unit → integration on real Postgres → contract → smoke) + supply chain (Trivy/Cosign/SBOM), promoted dev→prod by Kargo."
+          "Multi-sided marketplace (consumer / courier / vendor / admin) with role-scoped auth in one PWA codebase.",
+          "Geospatial dispatch on PostGIS — real courier↔order matching, not a toy distance calc.",
+          "Two-cloud Terraform (DigitalOcean staging, Hetzner prod); payments + payouts via Stripe."
         ],
-        "link": "https://andrelair-platform.github.io/ktayl-policy-service/",
-        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-policy-service",
+        "link": "",
+        "repoUrl": "https://github.com/chopnowproject/chopnow-app",
         "atsKeywords": [
-          "Go",
-          "Golang",
-          "Microservice",
-          "REST API",
-          "OpenAPI",
+          "Full-Stack",
+          "Next.js",
+          "PWA",
+          "NestJS",
+          "Prisma",
           "PostgreSQL",
+          "PostGIS",
+          "Stripe",
+          "Redis",
+          "Terraform",
+          "Marketplace",
+          "Geospatial",
+          "SaaS"
+        ]
+      },
+      {
+        "title": "ktayl-core — Insurance Modular Monolith (Spring Modulith)",
+        "oneLinePitch": "The transactional core of an insurer built as a modular monolith — policy, premium billing and AML screening as independent Spring Modulith modules in one deployable, with build-time-enforced boundaries and a documented, evidence-gated path to extract a service only when it earns it.",
+        "purpose": "The system-of-record for the ktayl-solution insurance IS: a Spring Boot + Spring Modulith (Java 21) modular monolith that houses custom insurance domains as modules (policy, premium billing, sanctions screening…) instead of a sprawl of premature microservices — with enforced module boundaries, events between modules, and an ADR-documented extraction path.",
+        "role": "Backend / Software Architect. Set the modular-monolith architecture (ADR-led), the module boundaries + inter-module events, the domain model + Flyway migrations, the test pyramid, and the GitOps delivery.",
+        "impact": "Custom insurance domains as bounded Spring Modulith modules in one deployable · boundaries verified at build time · first modules: Billing (premium→cash→GL) + AML sanctions screening · documented service-extraction criteria.",
+        "features": [
+          "Spring Modulith modules (policy, billing, screening…) with compile-time-verified boundaries — no module reaches into another's internals.",
+          "Event-driven between modules (Spring Modulith events) so domains stay decoupled without the operational cost of N services.",
+          "Billing module: premium → cash → general-ledger posting; AML module integrating a sanctions-screening engine.",
+          "Flyway migrations, a full test pyramid, and ArgoCD/Kargo GitOps delivery.",
+          "ADR-documented decision to stay a monolith until a module genuinely warrants extraction (architecture-strategy)."
+        ],
+        "stack": [
+          "Java 21",
+          "Spring Boot",
+          "Spring Modulith",
+          "PostgreSQL (CNPG)",
+          "Flyway",
+          "Maven",
+          "Docker",
+          "ArgoCD / Kargo"
+        ],
+        "whyItMatters": "The default 'microservices everywhere' choice pays distributed-systems cost before any scale justifies it. ktayl-core is the senior counter-move: a modular monolith with hard, build-enforced module boundaries and events, so the code is decoupled like services but deploys and operates like one app — and extraction becomes an evidence-gated decision, not a reflex.",
+        "differentiators": [
+          "Spring Modulith enforces module boundaries at build time — decoupled domains without premature microservices.",
+          "ADR-driven architecture with a documented, evidence-gated service-extraction path.",
+          "Real insurance modules (premium billing → GL, AML sanctions screening), not a demo domain."
+        ],
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-core",
+        "atsKeywords": [
+          "Java",
+          "Java 21",
+          "Spring Boot",
+          "Spring Modulith",
+          "Modular Monolith",
+          "Domain-Driven Design",
           "Event-Driven",
-          "NATS",
-          "OAuth2",
-          "Client Credentials",
+          "PostgreSQL",
+          "Flyway",
           "Insurance",
-          "Kubernetes",
+          "Microservices",
+          "GitOps"
+        ]
+      },
+      {
+        "title": "GitOps Platform ArgoCD + Kargo",
+        "oneLinePitch": "Every change to ~95 services ships the same way a reviewed Git commit, never a human on the cluster. ArgoCD reconciles, Kargo promotes dev→prod behind a CODEOWNERS gate, and the supply chain is signed end-to-end.",
+        "purpose": "The delivery layer: every cluster resource is declared in Git and reconciled by ArgoCD (app-of-apps). Kargo promotes one immutable artifact dev→prod behind a CODEOWNERS gate, and ArgoCD deploys it no manual kubectl in production.",
+        "role": "Platform / Release Engineer. Designed the GitOps repo architecture (app-of-apps, Helm wrapper charts, 2-env overlays), the CODEOWNERS-gated prod pipeline, and the Kargo promotion + supply-chain controls.",
+        "impact": "~95 ArgoCD applications reconciled from Git · zero manual kubectl in prod · 6 custom services promoted dev→prod through Kargo behind a CODEOWNERS gate.",
+        "features": [
+          "ArgoCD app-of-apps: minicloud-gitops is the single source of truth (apps/ Applications, helm-values/ overrides, services/ manifests); AppProject with locked sourceRepos.",
+          "Two-environment standard (dev + prod) with git-gated auto-sync; prod moves only via a CODEOWNERS-reviewed, GPG-signed PR.",
+          "Kargo multi-stage promotion: CI builds & proves one immutable image, Kargo opens the dev→prod promotion PR, ArgoCD deploys it CI never touches the cluster.",
+          "Helm golden path: each service is a thin wrapper chart depending on a shared library chart one Helm render, one ArgoCD source.",
+          "Supply chain on every custom image: Trivy CRITICAL exit-1, Cosign keyless signing (GitHub OIDC → Sigstore Fulcio), syft CycloneDX SBOM as OCI referrers, GPG-signed bump commits."
+        ],
+        "stack": [
+          "ArgoCD (app-of-apps)",
+          "Kargo",
+          "Helm",
+          "Kustomize",
+          "GitHub Actions",
+          "Cosign",
+          "syft (SBOM)",
+          "Trivy",
+          "OPA Gatekeeper",
+          "AppProject RBAC"
+        ],
+        "whyItMatters": "GitOps is easy to demo and hard to operate. This platform runs the real discipline: a locked source repo, a human-gated prod path, immutable artifacts promoted by Kargo, and a supply chain that fails the build on a CRITICAL CVE or a missing signature.",
+        "differentiators": [
+          "Kargo promotes one immutable artifact across stages CI proves, Kargo promotes, ArgoCD deploys (no sync-over-async CI driving deploys).",
+          "Prod is git-gated (CODEOWNERS + GPG signatures), not a human clicking Sync; selfHeal + prune keep the cluster matching Git.",
+          "End-to-end supply chain: Trivy + Cosign keyless + syft SBOM as OCI referrers on every custom image."
+        ],
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-gitops",
+        "atsKeywords": [
           "GitOps",
-          "Contract Testing"
+          "ArgoCD",
+          "Kargo",
+          "Continuous Delivery",
+          "Helm",
+          "Kustomize",
+          "CI/CD",
+          "GitHub Actions",
+          "Cosign",
+          "SBOM",
+          "Supply Chain Security",
+          "Trivy",
+          "RBAC",
+          "Progressive Delivery"
+        ],
+        "screenshots": [
+          {
+            "title": "ArgoCD All Platform Applications",
+            "caption": "ArgoCD app tiles showing the full platform: Authentik, Backstage, Vault, Grafana, Harbor, Longhorn, Plane CE, and all AI/ML workloads all Synced and Healthy. Health status panel (left) shows 62 Healthy apps across the cluster.",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/screenshot-argocd.png"
+          }
+        ],
+        "scope": [
+          "Repo architecture: app-of-apps apps/ Applications, helm-values/ overrides, services/ manifests; AppProject with locked sourceRepos.",
+          "Two environments (dev + prod) with git-gated auto-sync; prod gated by CODEOWNERS + GPG-signed PRs.",
+          "Kargo promotes one immutable image dev→prod: CI proves the artifact, Kargo opens the PR, ArgoCD deploys.",
+          "Helm golden path: services are thin wrapper charts on a shared library chart (one Helm render, one ArgoCD source)."
         ],
         "architecture": [
-          "Go microservice, PostgreSQL (CNPG) with SQL migrations; self-contained domain (policies, coverages, premium).",
-          "Versioned REST API (OpenAPI); machine-to-machine auth via Authentik client-credentials (`policy:write` scope, JWKS-verified).",
-          "Publishes lifecycle events on NATS; consumers (analytics, downstream domains) subscribe.",
-          "Built/signed in CI (Trivy + Cosign + SBOM), promoted dev→prod by Kargo behind a CODEOWNERS gate."
+          "ArgoCD app-of-apps reconciles ~95 Applications from Git (recurse:true root app).",
+          "Per-service Kargo Project + Warehouse + dev/prod Stages; the promotion PR is merged via signed squash.",
+          "CI dual-pushes images to Harbor (dev) + ghcr.io (prod, SHA-tagged) with Cosign + syft SBOM.",
+          "Argo Rollouts canary/BlueGreen with Prometheus AnalysisTemplates as the runtime safety brake."
         ],
         "testPlan": [
-          "Unit (domain logic) + integration against a real PostgreSQL (disposable-DB guard).",
-          "Contract tests vs the OpenAPI so consumers can't drift (caught the RFC3339 datetime bug pre-merge).",
-          "Live smoke on the deployed service before prod promotion."
+          "Every prod image: Trivy CRITICAL exit-1, Cosign signature + syft SBOM verified as OCI referrers.",
+          "Prod changes require a CODEOWNERS review + verified GPG signature before auto-sync.",
+          "Kargo promotes only dev-verified Freight; Rollouts AnalysisRuns gate the canary on live metrics.",
+          "ArgoCD selfHeal + prune keep the cluster matching Git; drift is auto-corrected."
         ]
       },
       {
@@ -929,43 +1031,23 @@
           "Langfuse trace audit: spot-check 10 LiteLLM requests each verified as a Langfuse trace with correct cost attribution, model name, and department tag attached",
           "Regression integration: LiteLLM /health, Langfuse tracing active, Grafana datasource reachable, and dept key routing all included in the 62-check automated regression suite (regression checks #17–#26 62 PASS / 0 FAIL)"
         ],
-        "link": "https://litellm.devandre.sbs/v1/models",
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
         "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-litellm-custom",
         "screenshots": [
           {
             "title": "Grafana Cost Dashboard Live Spend Data",
             "caption": "LiteLLM PostgreSQL datasource provisioned via ESO + Grafana sidecar. SQL queries against LiteLLM_SpendLogs: $1.67 spend, 2.52M tokens, 1.38K requests real production traffic.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/grafana-litellm-cost.png",
-            "link": "https://grafana.devandre.sbs"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/grafana-litellm-cost.png"
           },
           {
             "title": "Langfuse phi3-financial Eval Trace (correctness: 1.00)",
             "caption": "Trace eval-T11 from the RAG eval CI gate. Input: 'Explain the difference between a call option and a put option.' Tagged prompt-eval, git release pinned. Ragas faithfulness=0.80, hit_rate=0.80.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/langfuse-phi3-trace.png",
-            "link": "https://langfuse.devandre.sbs"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/langfuse-phi3-trace.png"
           },
           {
             "title": "Langfuse 25-Trace Eval Pipeline (ai-gateway project)",
             "caption": "All 25 eval traces (T1–T25) from the ArgoCD PostSync CI gate. Financial domain questions with per-trace correctness scores. Columns: answer_relevancy, faithfulness, hit_rate, mrr, rouge_l.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/langfuse-eval-traces.png",
-            "link": "https://langfuse.devandre.sbs"
-          }
-        ],
-        "liveEndpoints": [
-          {
-            "label": "LiteLLM API Live curl (Groq via Enterprise Gateway)",
-            "command": "curl -s -X POST https://litellm.devandre.sbs/v1/chat/completions -H \"Authorization: Bearer sk-portfolio-demo\" -H \"Content-Type: application/json\" -d '{\"model\": \"groq-fallback\", \"messages\": [{\"role\": \"user\", \"content\": \"What is an LLM gateway?\"}], \"max_tokens\": 60}'",
-            "url": "https://litellm.devandre.sbs/v1/models"
-          },
-          {
-            "label": "Grafana LiteLLM Cost Dashboard",
-            "command": "https://grafana.devandre.sbs/d/litellm-cost-dept",
-            "url": "https://grafana.devandre.sbs/d/litellm-cost-dept"
-          },
-          {
-            "label": "Langfuse LLMOps Tracing (ai-gateway project)",
-            "command": "https://langfuse.devandre.sbs",
-            "url": "https://langfuse.devandre.sbs"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/langfuse-eval-traces.png"
           }
         ],
         "oneLinePitch": "One OpenAI-compatible endpoint in front of 8 LLM providers so applications survive a provider outage with zero code changes, PII never leaves the building, and every euro of spend is capped and traced."
@@ -1051,7 +1133,7 @@
           },
           {
             "title": "rag-ingest component in Backstage IDP",
-            "caption": "Backstage catalog entry for the rag-ingest service showing owner (andrelair-platform), lifecycle (production), system (minicloud-platform), and its description as a cluster-native RAG ingestion pipeline. Source Repository and ArgoCD Application links visible in the sidebar.",
+            "caption": "Backstage catalog entry for the rag-ingest service showing owner (KanmegneTabouguie), lifecycle (production), system (minicloud-platform), and its description as a cluster-native RAG ingestion pipeline. Source Repository and ArgoCD Application links visible in the sidebar.",
             "src": "/screenshots/rag-ingest-component.png"
           },
           {
@@ -1059,6 +1141,142 @@
             "caption": "Backstage API tab showing the rag-ingest-api OpenAPI 3.1 spec rendered live. Endpoints: GET /health (liveness probe), GET /ready (readiness probe), POST /ingest (document ingestion into pgvector). The service runs as an internal cluster service at rag-ingest.ai.svc.cluster.local:8001.",
             "src": "/screenshots/rag-ingest-api-overview.png"
           }
+        ]
+      },
+      {
+        "title": "ktayl-claims — Insurance Claims Management",
+        "oneLinePitch": "The claims lifecycle of an insurer done to enterprise standard — a Java/Spring service with an Angular adjuster workbench, four-eyes financial controls, event-driven downstream, and a strangler integration incrementally replacing a legacy SOAP claims system.",
+        "purpose": "Claims management for the ktayl-solution IS: FNOL → assessment → reserving → settlement, with maker-checker (four-eyes) controls on financial actions, event-driven notifications, and a strangler-pattern facade that incrementally replaces a legacy SOAP claims system.",
+        "role": "Full-Stack / Backend Engineer. Built the Spring claims domain + Angular workbench, the four-eyes approval workflow, the lifecycle event publishing, and the SOAP strangler integration.",
+        "impact": "Full claims lifecycle (FNOL→settlement) · four-eyes maker-checker on financial actions · event-driven downstream · legacy SOAP integrated via a strangler facade (incremental replacement, no big-bang).",
+        "features": [
+          "Claims lifecycle: FNOL intake, assessment, reserving and settlement, with full status/audit trail.",
+          "Four-eyes (maker-checker) controls on financial actions — no single user both creates and approves a payout.",
+          "Angular claims workbench for adjusters over a Spring backend domain + REST API.",
+          "Event-driven: claim lifecycle events published for downstream domains.",
+          "Strangler integration: a facade over a legacy SOAP claims system, migrated incrementally."
+        ],
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "Angular",
+          "PostgreSQL",
+          "REST + SOAP",
+          "Event-Driven",
+          "Docker",
+          "ArgoCD / Kargo"
+        ],
+        "whyItMatters": "Claims is where insurers pay money — so it's where controls matter: segregation of duties (four-eyes), auditability, and safe migration off legacy systems. This service treats claims as an enterprise financial workflow and demonstrates the strangler pattern over real legacy SOAP, rather than a risky greenfield rewrite.",
+        "differentiators": [
+          "Four-eyes maker-checker on financial actions — real segregation-of-duties control.",
+          "Strangler-pattern migration over a legacy SOAP system, not a big-bang rewrite.",
+          "Event-driven Java/Spring + Angular full-stack, platform-delivered via GitOps."
+        ],
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-claims",
+        "atsKeywords": [
+          "Java",
+          "Spring Boot",
+          "Angular",
+          "Insurance",
+          "Claims",
+          "Four-Eyes",
+          "Maker-Checker",
+          "Strangler Pattern",
+          "SOAP",
+          "Event-Driven",
+          "REST",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "title": "ktayl-underwriting — Underwriting & Pricing Engine",
+        "oneLinePitch": "The underwriting workbench of an insurer — intake → appetite → rating → quote → bind — as a FastAPI pricing engine behind a Next.js workbench, proven by a real policy bound end-to-end through a governed cross-service call.",
+        "purpose": "Underwriting & pricing for the ktayl-solution IS: a FastAPI rating/underwriting engine with a Next.js underwriter workbench (BFF) that runs the full journey — submission intake → appetite decisioning → rating → quote → bind — and binds real policies by calling the policy system machine-to-machine.",
+        "role": "Full-Stack / Backend Engineer. Built the FastAPI underwriting + rating engine, the Next.js workbench (BFF), the appetite/rating rules, and the cross-service bind via Authentik client-credentials.",
+        "impact": "Full underwriting lifecycle live on dev (intake→appetite→rating→quote→bind) · a real policy bound end-to-end via a cross-service M2M call · Next.js underwriter workbench over a FastAPI engine.",
+        "features": [
+          "Underwriting workbench (Next.js BFF): submission intake, appetite decisioning, rating, quote generation and bind.",
+          "FastAPI rating/pricing engine with appetite rules and a rating model.",
+          "Binds real policies by calling the policy system machine-to-machine (Authentik client-credentials, JWKS-verified).",
+          "Event-driven downstream, with its own datastore and migrations.",
+          "Full test layers and GitOps delivery (Kargo git-Warehouse promotion)."
+        ],
+        "stack": [
+          "Python",
+          "FastAPI",
+          "Next.js",
+          "PostgreSQL (CNPG)",
+          "Authentik (OIDC M2M)",
+          "Docker",
+          "ArgoCD / Kargo"
+        ],
+        "whyItMatters": "Underwriting is the pricing brain of an insurer — appetite, rating and bind. This engine runs that journey end-to-end and proves it by binding a real policy through a governed service-to-service call — a real domain workflow across services, not a form that writes to a table.",
+        "differentiators": [
+          "End-to-end intake→bind, proven by a real bound policy via cross-service M2M.",
+          "FastAPI pricing engine + Next.js workbench (BFF) — clean separation.",
+          "Platform-delivered with Kargo git-Warehouse promotion."
+        ],
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-underwriting",
+        "atsKeywords": [
+          "Python",
+          "FastAPI",
+          "Next.js",
+          "Insurance",
+          "Underwriting",
+          "Pricing",
+          "Rating",
+          "OAuth2",
+          "Client Credentials",
+          "Event-Driven",
+          "PostgreSQL",
+          "Microservice"
+        ]
+      },
+      {
+        "title": "ktayl-iam — Access Governance (IAM / IGA)",
+        "oneLinePitch": "The access-governance brain of the IS — a role/entitlement model with access-certification campaigns, SCIM provisioning and segregation-of-duties, serving as the single RBAC source of truth for who-can-do-what across every platform tool.",
+        "purpose": "Identity governance (IGA) for the ktayl-solution IS: the authoritative role/entitlement model, access-certification campaigns, SCIM provisioning/de-provisioning, segregation-of-duties (SoD), and a Joiner-Mover-Leaver lifecycle driven by HR events — the RBAC source of truth that other tools (Grafana, Backstage, ArgoCD…) consume.",
+        "role": "Backend / Security Engineer. Built the role/entitlement model, the access-certification + SoD logic, the SCIM provisioning, and the JML lifecycle wiring to the HR event bus.",
+        "impact": "Authoritative application→role→group model (the platform's RBAC source of truth) · access-certification campaigns · SCIM provisioning · SoD checks · JML lifecycle driven by HR events on NATS.",
+        "features": [
+          "Role/entitlement model mapping application → role → identity-provider group — the canonical RBAC source consumed by every platform tool.",
+          "Access-certification campaigns (periodic recertification of who has what).",
+          "SCIM provisioning / de-provisioning to downstream apps.",
+          "Segregation-of-duties (SoD) rule checks on role assignment.",
+          "Joiner-Mover-Leaver lifecycle driven by HR events on NATS (JetStream)."
+        ],
+        "stack": [
+          "TypeScript / Node",
+          "PostgreSQL",
+          "SCIM",
+          "Authentik (OIDC)",
+          "NATS (JML events)",
+          "Docker",
+          "ArgoCD / Kargo"
+        ],
+        "whyItMatters": "Who-can-do-what is the hardest thing to keep correct across a platform of many tools. ktayl-iam makes access governable rather than ad-hoc: one authoritative role model, recertification campaigns, automated provisioning, SoD guardrails, and lifecycle driven by real HR events — the IGA discipline a regulated insurer is expected to have.",
+        "differentiators": [
+          "A single authoritative RBAC source of truth consumed by every platform tool — not per-app ad-hoc roles.",
+          "Governance built in: access-certification campaigns + segregation-of-duties checks.",
+          "Event-driven Joiner-Mover-Leaver lifecycle off the HR bus (NATS), with SCIM provisioning."
+        ],
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-iam",
+        "atsKeywords": [
+          "IAM",
+          "IGA",
+          "Access Governance",
+          "RBAC",
+          "SCIM",
+          "Segregation of Duties",
+          "SoD",
+          "Access Certification",
+          "Joiner-Mover-Leaver",
+          "TypeScript",
+          "NATS",
+          "Authentik"
         ]
       },
       {
@@ -1110,82 +1328,6 @@
           "dbt medallion: staging → marts; the `policy_portfolio` mart as the data product.",
           "CNPG analytics Postgres; RO roles + network policies; secrets via Vault→ESO.",
           "Metabase self-provisioned by an idempotent Python job; CronJobs orchestrated from minicloud-gitops."
-        ]
-      },
-      {
-        "title": "GitOps Platform ArgoCD + Kargo",
-        "oneLinePitch": "Every change to ~95 services ships the same way a reviewed Git commit, never a human on the cluster. ArgoCD reconciles, Kargo promotes dev→prod behind a CODEOWNERS gate, and the supply chain is signed end-to-end.",
-        "purpose": "The delivery layer: every cluster resource is declared in Git and reconciled by ArgoCD (app-of-apps). Kargo promotes one immutable artifact dev→prod behind a CODEOWNERS gate, and ArgoCD deploys it no manual kubectl in production.",
-        "role": "Platform / Release Engineer. Designed the GitOps repo architecture (app-of-apps, Helm wrapper charts, 2-env overlays), the CODEOWNERS-gated prod pipeline, and the Kargo promotion + supply-chain controls.",
-        "impact": "~95 ArgoCD applications reconciled from Git · zero manual kubectl in prod · 6 custom services promoted dev→prod through Kargo behind a CODEOWNERS gate.",
-        "features": [
-          "ArgoCD app-of-apps: minicloud-gitops is the single source of truth (apps/ Applications, helm-values/ overrides, services/ manifests); AppProject with locked sourceRepos.",
-          "Two-environment standard (dev + prod) with git-gated auto-sync; prod moves only via a CODEOWNERS-reviewed, GPG-signed PR.",
-          "Kargo multi-stage promotion: CI builds & proves one immutable image, Kargo opens the dev→prod promotion PR, ArgoCD deploys it CI never touches the cluster.",
-          "Helm golden path: each service is a thin wrapper chart depending on a shared library chart one Helm render, one ArgoCD source.",
-          "Supply chain on every custom image: Trivy CRITICAL exit-1, Cosign keyless signing (GitHub OIDC → Sigstore Fulcio), syft CycloneDX SBOM as OCI referrers, GPG-signed bump commits."
-        ],
-        "stack": [
-          "ArgoCD (app-of-apps)",
-          "Kargo",
-          "Helm",
-          "Kustomize",
-          "GitHub Actions",
-          "Cosign",
-          "syft (SBOM)",
-          "Trivy",
-          "OPA Gatekeeper",
-          "AppProject RBAC"
-        ],
-        "whyItMatters": "GitOps is easy to demo and hard to operate. This platform runs the real discipline: a locked source repo, a human-gated prod path, immutable artifacts promoted by Kargo, and a supply chain that fails the build on a CRITICAL CVE or a missing signature.",
-        "differentiators": [
-          "Kargo promotes one immutable artifact across stages CI proves, Kargo promotes, ArgoCD deploys (no sync-over-async CI driving deploys).",
-          "Prod is git-gated (CODEOWNERS + GPG signatures), not a human clicking Sync; selfHeal + prune keep the cluster matching Git.",
-          "End-to-end supply chain: Trivy + Cosign keyless + syft SBOM as OCI referrers on every custom image."
-        ],
-        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-gitops",
-        "atsKeywords": [
-          "GitOps",
-          "ArgoCD",
-          "Kargo",
-          "Continuous Delivery",
-          "Helm",
-          "Kustomize",
-          "CI/CD",
-          "GitHub Actions",
-          "Cosign",
-          "SBOM",
-          "Supply Chain Security",
-          "Trivy",
-          "RBAC",
-          "Progressive Delivery"
-        ],
-        "screenshots": [
-          {
-            "title": "ArgoCD All Platform Applications",
-            "caption": "ArgoCD app tiles showing the full platform: Authentik, Backstage, Vault, Grafana, Harbor, Longhorn, Plane CE, and all AI/ML workloads all Synced and Healthy. Health status panel (left) shows 62 Healthy apps across the cluster.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/screenshot-argocd.png",
-            "link": "https://argocd.devandre.sbs"
-          }
-        ],
-        "scope": [
-          "Repo architecture: app-of-apps apps/ Applications, helm-values/ overrides, services/ manifests; AppProject with locked sourceRepos.",
-          "Two environments (dev + prod) with git-gated auto-sync; prod gated by CODEOWNERS + GPG-signed PRs.",
-          "Kargo promotes one immutable image dev→prod: CI proves the artifact, Kargo opens the PR, ArgoCD deploys.",
-          "Helm golden path: services are thin wrapper charts on a shared library chart (one Helm render, one ArgoCD source)."
-        ],
-        "architecture": [
-          "ArgoCD app-of-apps reconciles ~95 Applications from Git (recurse:true root app).",
-          "Per-service Kargo Project + Warehouse + dev/prod Stages; the promotion PR is merged via signed squash.",
-          "CI dual-pushes images to Harbor (dev) + ghcr.io (prod, SHA-tagged) with Cosign + syft SBOM.",
-          "Argo Rollouts canary/BlueGreen with Prometheus AnalysisTemplates as the runtime safety brake."
-        ],
-        "testPlan": [
-          "Every prod image: Trivy CRITICAL exit-1, Cosign signature + syft SBOM verified as OCI referrers.",
-          "Prod changes require a CODEOWNERS review + verified GPG signature before auto-sync.",
-          "Kargo promotes only dev-verified Freight; Rollouts AnalysisRuns gate the canary on live metrics.",
-          "ArgoCD selfHeal + prune keep the cluster matching Git; drift is auto-corrected."
         ]
       },
       {
@@ -1242,32 +1384,27 @@
           {
             "title": "MAAS Bare-Metal Node Provisioning",
             "caption": "MAAS UI showing ThinkPad cluster nodes enrolled, commissioned, and deployed with Ubuntu 24.04 LTS via PXE boot. Each machine is managed as infrastructure-as-code via OpenTofu. Screenshot shows the initial 3-node setup cluster later expanded to 5 nodes (star-kitten + swift-mac).",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/maas-machines-overview.png",
-            "link": "http://100.88.123.8:5240/MAAS"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/maas-machines-overview.png"
           },
           {
             "title": "Grafana Kubernetes Cluster Dashboards",
-            "caption": "Grafana dashboard list at grafana.devandre.sbs Kubernetes All-in-one Cluster Monitoring, Compute Resources per Namespace/Pod/Workload, CoreDNS, Alertmanager, and cert-manager dashboards. All pre-provisioned via kube-prometheus-stack Helm chart.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/screenshot-grafana.png",
-            "link": "https://grafana.devandre.sbs/dashboards"
+            "caption": "Grafana dashboard list Kubernetes All-in-one Cluster Monitoring, Compute Resources per Namespace/Pod/Workload, CoreDNS, Alertmanager, and cert-manager dashboards. All pre-provisioned via kube-prometheus-stack Helm chart.",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/screenshot-grafana.png"
           },
           {
             "title": "set-hog k3s Control Plane (ThinkPad T71)",
             "caption": "MAAS machine detail for set-hog (10.0.0.2): Lenovo ThinkPad T71 Gen 1, 4 cores @ 1.8 GHz, 15.9 GB RAM, 512 GB NVMe. Runs the k3s control plane API server, scheduler, controller-manager, and etcd.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/set-hog-detail.png",
-            "link": "http://100.88.123.8:5240/MAAS"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/set-hog-detail.png"
           },
           {
             "title": "fast-skunk k3s Worker (ThinkPad T590)",
             "caption": "MAAS machine detail for fast-skunk (10.0.0.4): Lenovo ThinkPad T590, 8 cores, 15.9 GB RAM, 512 GB NVMe. Runs AI/ML workloads (LiteLLM, RAG services) and platform services.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/fast-skunk-detail.png",
-            "link": "http://100.88.123.8:5240/MAAS"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/fast-skunk-detail.png"
           },
           {
             "title": "fast-heron k3s Worker (ThinkPad T590)",
             "caption": "MAAS machine detail for fast-heron (10.0.0.7): Lenovo ThinkPad T590, 8 cores, 15.9 GB RAM, 512 GB NVMe. k3s worker node running observability stack (Prometheus, Grafana, Loki) and collaboration services.",
-            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/fast-heron-detail.png",
-            "link": "http://100.88.123.8:5240/MAAS"
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/fast-heron-detail.png"
           }
         ],
         "scope": [
@@ -1292,121 +1429,94 @@
         ]
       },
       {
-        "title": "Digital Workplace Self-Hosted M365 Alternative",
-        "oneLinePitch": "A self-hosted alternative to Microsoft 365 for a simulated B2B insurer mail, chat, video, files, in-browser office editing and e-signature, every app behind one SSO and reachable browser-first on any device.",
-        "purpose": "The collaboration layer of the ktayl-solution IS: a complete self-hosted digital workplace (mail, chat, video, files, e-sign) replacing Microsoft 365 / Google Workspace, assembled from open-source apps on the Kubernetes + GitOps platform and unified behind Authentik SSO + MFA.",
-        "role": "Solutions Architect & Platform Integrator. Assembled the workplace suite from best-of-breed open-source apps, wired every one behind Authentik SSO, and hardened mail delivery through Amazon SES.",
-        "impact": "A full M365-equivalent workplace live mail, chat, video, files + office, e-sign every app behind Authentik SSO + TOTP · outbound mail SPF/DKIM/DMARC-aligned via Amazon SES, inbound via an SES→S3→SQS bridge · browser-first BYOD access, no managed endpoints.",
+        "title": "AI Agents — LangGraph ReAct + CrewAI (OpenAI-compatible)",
+        "oneLinePitch": "Two production-shaped agent services — a LangGraph ReAct research agent and a 3-stage CrewAI compliance pipeline — both OpenAI-compatible, with RAG + web tools, structured citations, step streaming, Langfuse tracing and a RAGAS eval gate.",
+        "purpose": "Governed, observable agents served behind an OpenAI-compatible API: minicloud-agent (a LangGraph ReAct research agent with RAG + web tools) and minicloud-crew-agent (a CrewAI Researcher→Analyst→Compliance pipeline for financial/insurance research) — both traced in Langfuse, eval-gated with RAGAS, and run through the platform's AI gateway.",
+        "role": "AI Engineer. Built both agent services, the tool layer (RAG + web), the structured-citation + streaming output, the Langfuse tracing integration, and the RAGAS evaluation harness.",
+        "impact": "Two OpenAI-compatible agent services · structured citations + step streaming · resilient tools · Langfuse tracing on every run · RAGAS eval gate (faithfulness / answer-relevancy / context precision-recall) in CI.",
         "features": [
-          "Mail: Stalwart (JMAP/IMAP/SMTP) relaying outbound through Amazon SES with aligned SPF/DKIM/DMARC; inbound via an SES→S3→SQS→bridge pipeline.",
-          "Collaboration suite: Matrix/Element chat, Jitsi video, Nextcloud + OnlyOffice for files and in-browser office editing, Docuseal e-signature each GitOps-delivered, TLS-terminated and backed up.",
-          "Identity as the perimeter: Authentik OIDC SSO + TOTP in front of every app; browser-first BYOD / zero-trust access over Tailscale + Cloudflare Tunnel, no managed endpoints.",
-          "Cross-app automation: n8n and Temporal orchestrate workplace processes."
+          "minicloud-agent: a LangGraph ReAct research agent — RAG + web tools, structured citations, step streaming, resilient tool calls.",
+          "minicloud-crew-agent: a CrewAI 3-agent pipeline (Researcher → Analyst → Compliance) with compliance-validated output and per-agent traces.",
+          "Served OpenAI-compatible, so any client — including the LiteLLM gateway — consumes them as 'models'.",
+          "Full Langfuse tracing (per step / per agent) for observability and debugging.",
+          "RAGAS evaluation harness (faithfulness, answer relevancy, context precision/recall) wired as a CI gate."
         ],
         "stack": [
-          "Authentik (OIDC/SSO)",
-          "Stalwart Mail + SES",
-          "Matrix / Element",
-          "Jitsi Meet",
-          "Nextcloud / OnlyOffice",
-          "Docuseal",
-          "n8n",
-          "Temporal",
-          "cert-manager / TLS",
-          "Kubernetes / GitOps"
+          "Python",
+          "LangGraph",
+          "CrewAI",
+          "LangChain",
+          "LiteLLM",
+          "Langfuse",
+          "RAGAS",
+          "FastAPI",
+          "Docker",
+          "Kubernetes"
         ],
-        "whyItMatters": "Most 'self-hosted' demos stop at one app. This is a coherent, SSO-unified workplace a company could actually run the open-source answer to 'can you replace Microsoft 365 without the per-seat bill or your data leaving your control?'",
+        "whyItMatters": "Agents are easy to prototype and hard to trust. These are built the production way — an OpenAI-compatible surface, resilient tools, full tracing, and an automated eval gate — so quality is measured (RAGAS), not assumed. That turns 'a cool agent demo' into an observable, testable service.",
         "differentiators": [
-          "A coherent SSO-unified workplace, not a pile of single apps.",
-          "Identity is the perimeter SSO + MFA + browser-first BYOD to every service, no endpoint management.",
-          "Production-grade mail: SES-relayed with SPF/DKIM/DMARC aligned, not a toy SMTP."
-        ],
-        "atsKeywords": [
-          "Digital Workplace",
-          "M365 Alternative",
-          "Authentik",
-          "SSO",
-          "IAM",
-          "Stalwart",
-          "Matrix",
-          "Jitsi",
-          "Nextcloud",
-          "OnlyOffice",
-          "Amazon SES",
-          "Zero Trust",
-          "BYOD",
-          "Self-Hosted"
+          "Two agent paradigms — LangGraph ReAct and CrewAI multi-agent — both productionised.",
+          "Observability + evals first-class: Langfuse traces + a RAGAS CI gate.",
+          "OpenAI-compatible and routed through the LiteLLM gateway (budgets / DLP inherited)."
         ],
         "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-gitops",
-        "liveEndpoints": [
-          {
-            "label": "Homer platform dashboard with all service links",
-            "command": "https://homer.devandre.sbs",
-            "url": "https://homer.devandre.sbs"
-          },
-          {
-            "label": "ArgoCD GitOps reconciliation state for all applications",
-            "command": "https://argocd.devandre.sbs",
-            "url": "https://argocd.devandre.sbs"
-          },
-          {
-            "label": "Grafana platform observability dashboards",
-            "command": "https://grafana.devandre.sbs",
-            "url": "https://grafana.devandre.sbs"
-          },
-          {
-            "label": "Platform Docs Docusaurus phase runbooks",
-            "command": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
-            "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/"
-          }
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-agent",
+        "atsKeywords": [
+          "AI Agents",
+          "LangGraph",
+          "CrewAI",
+          "LangChain",
+          "RAG",
+          "LLMOps",
+          "Langfuse",
+          "RAGAS",
+          "Evaluation",
+          "Python",
+          "FastAPI",
+          "OpenAI-compatible"
         ]
       },
       {
-        "title": "ERPNext HR & Finance for a French Insurer",
-        "oneLinePitch": "ERPNext configured as the HR and finance backbone of a simulated French insurer the 845-account PCG 2025 chart, insurance tax (TSCA), a Factur-X e-invoicing PoC, and a tested custom DSN/SEPA payroll extension.",
-        "purpose": "The ERP + HR system of record for the ktayl-solution IS: ERPNext/Frappe on MariaDB, configured for French insurance accounting and extended with custom code where the off-the-shelf product stops short.",
-        "role": "Solutions Architect & Backend Engineer. Configured ERPNext for the French insurance chart of accounts and tax, and wrote the custom payroll (DSN + SEPA) extension with its test suite.",
-        "impact": "845-account PCG 2025 chart + TSCA insurance-tax templates (9/13/33%) configured · Factur-X Minimum e-invoicing PoC (5 assertions pass) · custom DSN + SEPA payroll extension unit-tested (108 tests, ~76% coverage) · HR as the IS source of truth, behind Authentik SSO.",
+        "title": "Backstage — Internal Developer Platform",
+        "oneLinePitch": "A self-service developer portal — a custom Backstage with Authentik-group RBAC and golden-path scaffolders that generate a database, an app bundle or a Kargo pipeline from a form, so the platform's paved road is one click, not a wiki page.",
+        "purpose": "The developer-experience layer of the platform: a customised Backstage IDP with a software catalog, TechDocs, rendered API docs, Authentik-group RBAC, and self-service golden-path scaffolders (new database, new app bundle, new Kargo-promoted service) that codify the platform's paved road.",
+        "role": "Platform Engineer. Built the custom Backstage image, the Authentik-group RBAC (a custom OIDC sign-in resolver + permission policy), and the golden-path scaffolder templates.",
+        "impact": "Software catalog + TechDocs + API docs in one portal · RBAC by Authentik groups (admin / developer / read-only) · self-service scaffolders for a database, an app-bundle and a Kargo-promoted service — the paved road as templates.",
         "features": [
-          "French insurance accounting: the 845-account PCG 2025 chart + TSCA tax templates (9/13/33%) configured in ERPNext/Frappe on MariaDB.",
-          "Factur-X e-invoicing PoC (Minimum profile) CII XML generation validated by 5 assertions.",
-          "Custom payroll extension: French DSN declaration + SEPA transfer generation, unit-tested (108 tests, ~76% coverage).",
-          "HR is the IS source of truth; GitOps-delivered, SSO-gated (Authentik), secrets via ESO/Vault, backed up."
+          "Custom Backstage image with the software catalog, TechDocs, and rendered OpenAPI specs.",
+          "RBAC by Authentik groups: a custom OIDC sign-in resolver maps groups → ownership, plus a permission policy (admin / developer / read-only).",
+          "Golden-path scaffolders: generate a new database, a new app bundle, or a new Kargo-promoted service from a form.",
+          "Platform-integrated: Vault/ESO-managed secrets and GitOps delivery."
         ],
         "stack": [
-          "ERPNext / Frappe",
-          "MariaDB",
-          "Python",
-          "Authentik (OIDC/SSO)",
-          "Factur-X",
-          "ESO / Vault",
-          "Kubernetes / GitOps"
+          "Backstage",
+          "TypeScript / Node",
+          "Authentik (OIDC)",
+          "PostgreSQL",
+          "Docker",
+          "ArgoCD / Kargo"
         ],
-        "whyItMatters": "It shows I can take a large off-the-shelf ERP and genuinely fit it to a regulated French insurer the chart of accounts, the insurance tax, e-invoicing and payroll not just install it and call it done.",
+        "whyItMatters": "Platform engineering only pays off when the paved road is self-service. This Backstage turns the platform's conventions into one-click scaffolders and a governed catalog — so a developer gets a correctly-wired database or service from a form, instead of copying YAML from a wiki and getting it subtly wrong.",
         "differentiators": [
-          "Real French insurance config: PCG 2025, TSCA, Factur-X not a generic demo company.",
-          "Extended with tested custom code (DSN + SEPA payroll), not just configuration.",
-          "Delivered the platform way: GitOps, SSO, Vault-managed secrets, backups."
-        ],
-        "atsKeywords": [
-          "ERPNext",
-          "Frappe",
-          "ERP",
-          "HR",
-          "Finance",
-          "PCG 2025",
-          "TSCA",
-          "Factur-X",
-          "Payroll",
-          "DSN",
-          "SEPA",
-          "MariaDB",
-          "Insurance",
-          "Accounting"
+          "Golden-path scaffolders codify the paved road (DB / app-bundle / Kargo) as templates.",
+          "RBAC by real Authentik groups, not allow-all.",
+          "A genuine IDP — catalog + TechDocs + scaffolders — fully platform-integrated."
         ],
         "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-erpnext"
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-backstage",
+        "atsKeywords": [
+          "Backstage",
+          "Internal Developer Platform",
+          "IDP",
+          "Platform Engineering",
+          "TypeScript",
+          "Authentik",
+          "RBAC",
+          "Scaffolder",
+          "TechDocs",
+          "Developer Experience",
+          "Golden Path"
+        ]
       }
     ],
     "workExperience": [

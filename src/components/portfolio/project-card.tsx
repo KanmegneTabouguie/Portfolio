@@ -11,7 +11,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Github, PlayCircle, BookOpen } from "lucide-react";
+import { Github, PlayCircle, BookOpen, FileText } from "lucide-react";
 import { ProjectDetailsModal } from "./project-details-modal";
 
 interface ProjectCardProps {
@@ -154,8 +154,17 @@ export function ProjectCard({
               {link && (
                 <Button asChild variant="ghost" className="flex-1 rounded-pill border border-border bg-card text-foreground hover:bg-accent hover:text-accent-foreground">
                   <a href={link} target="_blank" rel="noopener noreferrer">
-                    <PlayCircle className="mr-2 h-4 w-4" />
-                    {t.liveDemo}
+                    {link.includes("github.io") || link.includes("/docs") ? (
+                      <>
+                        <FileText className="mr-2 h-4 w-4" />
+                        {t.docs ?? "Docs"}
+                      </>
+                    ) : (
+                      <>
+                        <PlayCircle className="mr-2 h-4 w-4" />
+                        {t.liveDemo}
+                      </>
+                    )}
                   </a>
                 </Button>
               )}
