@@ -724,7 +724,7 @@
           "Tourne sur ma propre plateforme : livré en GitOps et promu dev→prod par Kargo (git-warehouse, 2 images), avec sa propre collection Qdrant + datastore PostgreSQL."
         ],
         "link": "https://retrieva.online",
-        "repoUrl": "https://github.com/andrelair-platform/retrieva",
+        "repoUrl": "https://github.com/retrieva-app/retrieva",
         "atsKeywords": [
           "DORA",
           "Conformité réglementaire",
@@ -799,7 +799,7 @@
           "Pyramide de tests complète (unitaire → intégration sur vrai Postgres → contrat → smoke) + supply chain (Trivy/Cosign/SBOM), promu dev→prod par Kargo."
         ],
         "link": "https://andrelair-platform.github.io/ktayl-policy-service/",
-        "repoUrl": "https://github.com/andrelair-platform/ktayl-policy-service",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-policy-service",
         "atsKeywords": [
           "Go",
           "Golang",
@@ -857,7 +857,7 @@
           "GitHub Actions"
         ],
         "link": "https://grafana.devandre.sbs",
-        "repoUrl": "https://github.com/andrelair-platform/minicloud-gitops",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-gitops",
         "scope": [
           "Phase 1 Passerelle de base : LiteLLM avec Ollama local ; clés virtuelles par département avec allowlists de modèles et plafonds de budget par clé.",
           "Phase 2 Expansion cloud : ajout de Groq, OpenAI, Gemini, DeepSeek, Mistral, Anthropic Claude, HuggingFace featherless-ai ; chaîne de fallback à 3 niveaux Ollama→Groq→DeepSeek configurée.",
@@ -912,8 +912,8 @@
           "cosign",
           "Init containers Kubernetes"
         ],
-        "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/andrelair-platform/minicloud-rag-ingest",
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-rag-ingest",
         "oneLinePitch": "Compréhension souveraine de documents d'assurance en français du PDF aux vecteurs cherchables en un seul appel, sans qu'aucune donnée ne quitte le cluster. Livré malgré un crash SIGILL au niveau CPU en recompilant le moteur vectoriel de PostgreSQL depuis les sources.",
         "whyItMatters": "Off-the-shelf RAG tooling splits documents by character count and has no awareness of legal structure. French insurance contracts are organised around articles, clauses, and annexes a chunk that straddles two articles loses the legal context of both. This pipeline splits at heading boundaries, tags every chunk with doc_type/section/article metadata, and stores it in a vector+BM25 hybrid index so retrieval is both semantically accurate and keyword-precise. The whole pipeline runs in-cluster with no external API calls during ingestion a hard requirement for handling confidential insurance documents.",
         "differentiators": [
@@ -923,13 +923,13 @@
           "Docling-compatible proxy (minicloud-markitdown-proxy) routes scanned images to the heavy Docling OCR pod and handles text-based PDFs/Office files with MarkItDown in-pod; both consumers (Open WebUI + rag-ingest) call the same endpoint without knowing which backend ran"
         ],
         "architecture": [
-          "minicloud-markitdown-proxy (github.com/andrelair-platform/minicloud-markitdown-proxy) FastAPI proxy; scanned images go to Docling OCR pod (ghcr.io/docling-project/docling-serve-cpu:v1.26.0, 4.4 GB, Helm-deployed); PDFs + Office files go to MarkItDown (PyMuPDF, in-pod); response format mimics Docling /v1/convert/file so Open WebUI DOCLING_SERVER_URL points here unchanged",
-          "minicloud-rag-ingest (github.com/andrelair-platform/minicloud-rag-ingest) FastAPI ingestion service; POST /ingest: forward to markitdown-proxy → structure-aware heading chunker (French insurance regex) → batch embed via LiteLLM text-embedding-3-small (1536-dim, batch 64) → pgvector INSERT with vmetadata JSONB; fully in-cluster, no local tools required",
-          "minicloud-postgresql-noavx512 (github.com/andrelair-platform/minicloud-postgresql-noavx512) custom Bitnami PostgreSQL 18.4.0 image; vector.so rebuilt from source with -mno-avx512f/bw/vl/dq to fix SIGILL on i7-8565U/i7-10510U; HNSW index on vector(1536) + GIN index with french dictionary",
+          "minicloud-markitdown-proxy (github.com/KanmegneTabouguie/minicloud-markitdown-proxy) FastAPI proxy; scanned images go to Docling OCR pod (ghcr.io/docling-project/docling-serve-cpu:v1.26.0, 4.4 GB, Helm-deployed); PDFs + Office files go to MarkItDown (PyMuPDF, in-pod); response format mimics Docling /v1/convert/file so Open WebUI DOCLING_SERVER_URL points here unchanged",
+          "minicloud-rag-ingest (github.com/KanmegneTabouguie/minicloud-rag-ingest) FastAPI ingestion service; POST /ingest: forward to markitdown-proxy → structure-aware heading chunker (French insurance regex) → batch embed via LiteLLM text-embedding-3-small (1536-dim, batch 64) → pgvector INSERT with vmetadata JSONB; fully in-cluster, no local tools required",
+          "minicloud-postgresql-noavx512 (github.com/KanmegneTabouguie/minicloud-postgresql-noavx512) custom Bitnami PostgreSQL 18.4.0 image; vector.so rebuilt from source with -mno-avx512f/bw/vl/dq to fix SIGILL on i7-8565U/i7-10510U; HNSW index on vector(1536) + GIN index with french dictionary",
           "Hybrid retrieval HNSW vector scan (0.31ms) + BM25 GIN FTS (2.71ms); BM25 uses rank_bm25 patched with NLTK Snowball French stemmer via init container; cross-encoder ms-marco-MiniLM-L-6-v2 re-ranks and filters to top-3",
           "GitOps delivery all three services deployed via ArgoCD; each has GitHub Actions CI: docker build → Harbor push via Tailscale → cosign keyless sign → GPG-signed gitops bump into minicloud-gitops"
         ],
-        "repoBlueprint": "minicloud-markitdown-proxy/   github.com/andrelair-platform/minicloud-markitdown-proxy\n  main.py                      FastAPI proxy routing by file extension\n  Dockerfile                   python:3.12-slim, UID 1000, port 8000\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-rag-ingest/        github.com/andrelair-platform/minicloud-rag-ingest\n  main.py                      FastAPI service convert -> chunk -> embed -> INSERT\n  Dockerfile                   python:3.12-slim, UID 1000, port 8001\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-postgresql-noavx512/  github.com/andrelair-platform/minicloud-postgresql-noavx512\n  Dockerfile                   Bitnami 18.4.0 base + vector.so rebuilt -mno-avx512f\n  .github/workflows/ci.yml     build -> Harbor -> cosign",
+        "repoBlueprint": "minicloud-markitdown-proxy/   github.com/KanmegneTabouguie/minicloud-markitdown-proxy\n  main.py                      FastAPI proxy routing by file extension\n  Dockerfile                   python:3.12-slim, UID 1000, port 8000\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-rag-ingest/        github.com/KanmegneTabouguie/minicloud-rag-ingest\n  main.py                      FastAPI service convert -> chunk -> embed -> INSERT\n  Dockerfile                   python:3.12-slim, UID 1000, port 8001\n  .github/workflows/ci.yml     build -> Harbor -> cosign -> gitops bump\n\nminicloud-postgresql-noavx512/  github.com/KanmegneTabouguie/minicloud-postgresql-noavx512\n  Dockerfile                   Bitnami 18.4.0 base + vector.so rebuilt -mno-avx512f\n  .github/workflows/ci.yml     build -> Harbor -> cosign",
         "scope": [
           "Phase 1 Conversion layer (minicloud-markitdown-proxy): needed a single endpoint that both Open WebUI and rag-ingest could call without knowing which backend ran; built a Docling-compatible proxy routing by file extension",
           "Phase 2 SIGILL diagnosis and fix (minicloud-postgresql-noavx512): every HNSW INSERT crashed with SIGILL on all 4 cluster CPUs; traced to pgvector 0.8.4 emitting AVX-512 EVEX instructions; rebuilt vector.so without AVX-512 and packaged as a custom Harbor image",
@@ -1001,8 +1001,8 @@
           "Produit de données cross-domaine : promeut le GWP à la prime de souscription faisant autorité quand elle existe.",
           "Séparation code/déploiement : dbt+ingest+provisionneur dans leur propre repo ; minicloud-gitops les clone et les exécute (CronJobs/ESO/netpols)."
         ],
-        "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/andrelair-platform/ktayl-data-platform",
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ktayl-data-platform",
         "atsKeywords": [
           "Data Engineering",
           "dbt",
@@ -1057,8 +1057,8 @@
           "La prod est contrôlée par Git (CODEOWNERS + signatures GPG), pas un humain qui clique sur Sync ; selfHeal + prune gardent le cluster aligné sur Git.",
           "Chaîne d'approvisionnement de bout en bout : Trivy + Cosign keyless + SBOM syft en OCI referrers sur chaque image custom."
         ],
-        "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/andrelair-platform/minicloud-gitops",
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-gitops",
         "atsKeywords": [
           "GitOps",
           "ArgoCD",
@@ -1079,7 +1079,7 @@
           {
             "title": "ArgoCD Toutes les Applications de la Plateforme",
             "caption": "Tuiles ArgoCD montrant la plateforme complète : Authentik, Backstage, Vault, Grafana, Harbor, Longhorn, Plane CE et tous les workloads IA/ML tous Synced et Healthy. Le panneau de statut de santé (gauche) affiche toutes les apps saines sur le cluster.",
-            "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/screenshot-argocd.png",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/screenshot-argocd.png",
             "link": "https://argocd.devandre.sbs"
           }
         ],
@@ -1134,8 +1134,8 @@
           "Mises à jour k3s sans interruption via les Plans de system-upgrade-controller (cordon uniquement, compatible finalizers Longhorn).",
           "Conforme au benchmark CIS (kube-bench 16/16), chiffrement au repos et pare-feu au niveau hôte."
         ],
-        "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/andrelair-platform/minicloud-ansible",
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-ansible",
         "atsKeywords": [
           "Kubernetes",
           "k3s",
@@ -1156,31 +1156,31 @@
           {
             "title": "MAAS Provisionnement Bare-Metal des Nœuds",
             "caption": "Interface MAAS montrant les nœuds ThinkPad du cluster enrollés, commissionnés et déployés avec Ubuntu 24.04 LTS via PXE boot. Chaque machine est gérée en infrastructure-as-code via OpenTofu. Capture de l'installation initiale à 3 nœuds cluster étendu ensuite à 5 nœuds (star-kitten + swift-mac).",
-            "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/maas-machines-overview.png",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/maas-machines-overview.png",
             "link": "http://100.88.123.8:5240/MAAS"
           },
           {
             "title": "Grafana Tableaux de Bord Cluster Kubernetes",
             "caption": "Liste des tableaux de bord Grafana sur grafana.devandre.sbs Kubernetes All-in-one Cluster Monitoring, Compute Resources par Namespace/Pod/Workload, CoreDNS, Alertmanager et cert-manager. Tous pré-provisionnés via le chart Helm kube-prometheus-stack.",
-            "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/screenshot-grafana.png",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/screenshot-grafana.png",
             "link": "https://grafana.devandre.sbs/dashboards"
           },
           {
             "title": "set-hog Plan de Contrôle k3s (ThinkPad T71)",
             "caption": "Détail machine MAAS pour set-hog (10.0.0.2) : Lenovo ThinkPad T71 Gen 1, 4 cœurs @ 1,8 GHz, 15,9 Go RAM, 512 Go NVMe. Exécute le plan de contrôle k3s serveur API, scheduleur, controller-manager et etcd.",
-            "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/set-hog-detail.png",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/set-hog-detail.png",
             "link": "http://100.88.123.8:5240/MAAS"
           },
           {
             "title": "fast-skunk Nœud Worker k3s (ThinkPad T590)",
             "caption": "Détail machine MAAS pour fast-skunk (10.0.0.4) : Lenovo ThinkPad T590, 8 cœurs, 15,9 Go RAM, 512 Go NVMe. Exécute les workloads IA/ML (LiteLLM, services RAG) et les services de plateforme.",
-            "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/fast-skunk-detail.png",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/fast-skunk-detail.png",
             "link": "http://100.88.123.8:5240/MAAS"
           },
           {
             "title": "fast-heron Nœud Worker k3s (ThinkPad T590)",
             "caption": "Détail machine MAAS pour fast-heron (10.0.0.7) : Lenovo ThinkPad T590, 8 cœurs, 15,9 Go RAM, 512 Go NVMe. Nœud worker k3s exécutant la stack d'observabilité (Prometheus, Grafana, Loki) et les services de collaboration.",
-            "src": "https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/static/img/fast-heron-detail.png",
+            "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/static/img/fast-heron-detail.png",
             "link": "http://100.88.123.8:5240/MAAS"
           }
         ],
@@ -1251,8 +1251,8 @@
           "BYOD",
           "Self-Hosted"
         ],
-        "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/andrelair-platform/minicloud-gitops",
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-gitops",
         "liveEndpoints": [
           {
             "label": "Homer tableau de bord plateforme avec tous les liens de services",
@@ -1271,8 +1271,8 @@
           },
           {
             "label": "Docs Plateforme runbooks de phases Docusaurus",
-            "command": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-            "url": "https://andrelair-platform.github.io/minicloud-platform-docs/"
+            "command": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+            "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/"
           }
         ]
       },
@@ -1319,8 +1319,8 @@
           "Insurance",
           "Accounting"
         ],
-        "link": "https://andrelair-platform.github.io/minicloud-platform-docs/",
-        "repoUrl": "https://github.com/andrelair-platform/minicloud-erpnext"
+        "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
+        "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-erpnext"
       }
     ],
     "workExperience": [
@@ -1401,7 +1401,7 @@
         "reliability"
       ],
       "readTime": 11,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/engineering-harness-for-ai-agents"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/engineering-harness-for-ai-agents"
     },
     {
       "slug": "llm-model-lifecycle-quantization",
@@ -1418,7 +1418,7 @@
         "open-source"
       ],
       "readTime": 8,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/llm-model-lifecycle-quantization"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/llm-model-lifecycle-quantization"
     },
     {
       "slug": "llm-quantization-demystified",
@@ -1435,7 +1435,7 @@
         "bare-metal"
       ],
       "readTime": 8,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/llm-quantization-demystified"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/llm-quantization-demystified"
     },
     {
       "slug": "llm-slm-quantization-inference-serving",
@@ -1453,7 +1453,7 @@
         "mlops"
       ],
       "readTime": 9,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/llm-slm-quantization-inference-serving"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/llm-slm-quantization-inference-serving"
     },
     {
       "slug": "k3s-why-lightweight-kubernetes-bare-metal",
@@ -1468,7 +1468,7 @@
         "devops"
       ],
       "readTime": 7,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/k3s-why-lightweight-kubernetes-bare-metal"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/k3s-why-lightweight-kubernetes-bare-metal"
     },
     {
       "slug": "kubernetes-configmap-auto-reload-stakater-reloader",
@@ -1482,7 +1482,7 @@
         "platform-engineering"
       ],
       "readTime": 8,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/kubernetes-configmap-auto-reload-stakater-reloader"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/kubernetes-configmap-auto-reload-stakater-reloader"
     },
     {
       "slug": "platform-engineering-bare-metal-kubernetes",
@@ -1497,7 +1497,7 @@
         "bare-metal"
       ],
       "readTime": 12,
-      "url": "https://andrelair-platform.github.io/minicloud-platform-docs/blog/platform-engineering-bare-metal-kubernetes"
+      "url": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/blog/platform-engineering-bare-metal-kubernetes"
     }
   ],
   "EngineeringApproach": {
