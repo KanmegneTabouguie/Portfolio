@@ -248,7 +248,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
               </h2>
               {summaryIntro && (
                 <p className="text-[11px] leading-snug mb-1 text-gray-800">
-                  {firstSentences(summaryIntro, 1)}
+                  {firstSentences(summaryIntro, 3)}
                 </p>
               )}
               {summaryBullets.length > 0 && (
