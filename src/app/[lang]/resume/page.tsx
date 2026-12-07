@@ -19,11 +19,13 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
             siteName: dictionary.Metadata?.title ?? title,
             title,
             description,
+            images: [{ url: `${baseUrl}/images/og-image.jpg`, width: 1200, height: 630, alt: title }],
         },
         twitter: {
             card: 'summary_large_image',
             title,
             description,
+            images: [`${baseUrl}/images/og-image.jpg`],
         },
         alternates: {
             canonical: `${baseUrl}/${lang}/resume`,
