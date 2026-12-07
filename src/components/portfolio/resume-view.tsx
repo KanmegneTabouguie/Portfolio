@@ -179,7 +179,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
   // the project case studies) carry the exhaustive detail - tailor a copy per
   // role from this baseline. Tune these numbers to taste.
   const MAX_SUMMARY_BULLETS = 3;
-  const MAX_EXPERIENCE_BULLETS = 3;
+  const MAX_EXPERIENCE_BULLETS = 5;
 
   // The three curated flagship projects, matched to the real project data by
   // repoUrl and rendered with their SMART line in the current locale.
