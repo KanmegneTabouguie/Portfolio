@@ -119,7 +119,7 @@ function parseSummary(summary: string): { intro: string; bullets: string[] } {
  */
 const RESUME_PROJECTS: { repoUrl: string; line: Record<string, string> }[] = [
   {
-    repoUrl: "https://github.com/andrelair-platform/retrieva",
+    repoUrl: "https://github.com/retrieva-app/retrieva",
     line: {
       en: "Built a multi-tenant DORA (EU 2022/2554) compliance SaaS: LLM-scored per-article vendor-document gap analysis and one-click EBA Register of Information export (RT.01.01→RT.04.01), delivered across 4 production phases.",
       fr: "Conçu un SaaS multi-locataire de conformité DORA (UE 2022/2554) : analyse d'écart par article des documents fournisseurs notée par LLM et export en un clic du Registre d'information EBA (RT.01.01→RT.04.01), livré en 4 phases de production.",
@@ -127,7 +127,7 @@ const RESUME_PROJECTS: { repoUrl: string; line: Record<string, string> }[] = [
     },
   },
   {
-    repoUrl: "https://github.com/andrelair-platform/minicloud-ansible",
+    repoUrl: "https://github.com/KanmegneTabouguie/minicloud-ansible",
     line: {
       en: "Built and self-manage a bare-metal private cloud on a self-managed Kubernetes cluster (MAAS + OpenTofu + Ansible, IaC from hardware up), running 60+ workloads: fully automated zero-downtime upgrades across 3 Kubernetes minor versions, CIS-hardened (kube-bench 16/16 per node), recovered from real multi-node storage failures with no data loss.",
       fr: "Conçu et auto-administré un cloud privé bare-metal sur un cluster Kubernetes auto-géré (MAAS + OpenTofu + Ansible, IaC depuis le matériel), exécutant plus de 60 workloads : mises à niveau sans interruption entièrement automatisées sur 3 versions mineures de Kubernetes, durci CIS (kube-bench 16/16 par nœud), récupéré de pannes de stockage multi-nœuds réelles sans perte de données.",
@@ -135,7 +135,7 @@ const RESUME_PROJECTS: { repoUrl: string; line: Record<string, string> }[] = [
     },
   },
   {
-    repoUrl: "https://github.com/andrelair-platform/minicloud-rag-ingest",
+    repoUrl: "https://github.com/KanmegneTabouguie/minicloud-rag-ingest",
     line: {
       en: "Engineered a fully in-cluster (zero external-API) RAG pipeline for French insurance documents (Docling OCR, heading-aware chunking, pgvector HNSW + BM25 hybrid retrieval, cross-encoder reranking); diagnosed and fixed an AVX-512 SIGILL by rebuilding pgvector (zero crashes since, verified across all 4 nodes).",
       fr: "Conçu un pipeline RAG entièrement in-cluster (zéro appel d'API externe) pour des documents d'assurance en français (OCR Docling, découpage par titres, recherche hybride pgvector HNSW + BM25, reclassement cross-encoder) ; diagnostiqué et corrigé un SIGILL AVX-512 en recompilant pgvector (zéro crash depuis, vérifié sur les 4 nœuds).",
