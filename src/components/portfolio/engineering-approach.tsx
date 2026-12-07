@@ -12,7 +12,7 @@ interface EngineeringApproachData {
   cta: string;
 }
 
-// "How I Engineer with AI" — the methodology section. Positioning (what I do)
+// "How I Engineer with AI" - the methodology section. Positioning (what I do)
 // lives in the hero; this section shows HOW: agents accelerate implementation
 // inside an engineering harness I design and remain accountable for.
 export function EngineeringApproach({ data }: { data: EngineeringApproachData }) {

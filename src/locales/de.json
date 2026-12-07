@@ -762,14 +762,14 @@
         ]
       },
       {
-        "title": "IKIP — Plattform für industrielle Wissensintelligenz",
-        "oneLinePitch": "Eine mandantenfähige Dokumenten-Intelligenz- + RAG-Plattform, die industrielle Handbücher, Spezifikationen und Wartungsprozeduren in sicheres, zitierbares, durchsuchbares Wissen verwandelt — versionierte Ingestion, hybrides Retrieval mit Reranking, fundierte Antworten mit Zitaten und Enthaltung, Mandantenisolation und eine vollständige Evaluationssuite.",
+        "title": "IKIP - Plattform für industrielle Wissensintelligenz",
+        "oneLinePitch": "Eine mandantenfähige Dokumenten-Intelligenz- + RAG-Plattform, die industrielle Handbücher, Spezifikationen und Wartungsprozeduren in sicheres, zitierbares, durchsuchbares Wissen verwandelt - versionierte Ingestion, hybrides Retrieval mit Reranking, fundierte Antworten mit Zitaten und Enthaltung, Mandantenisolation und eine vollständige Evaluationssuite.",
         "purpose": "Eine produktionsreife mandantenfähige RAG-Plattform für industrielles Wissen: Sie nimmt Gerätehandbücher, Spezifikationen, Wartungsprozeduren, Fehlerbehebungs-Leitfäden und Teilekataloge auf und liefert fundierte, zitierbare Antworten. Dagster orchestriert eine versionierte Ingestions-/Kuratierungspipeline; ein FastAPI-Service + ein LangGraph-Workflow übernehmen Retrieval und Generierung zur Laufzeit; PostgreSQL + pgvector speichern Anwendungs- und Vektordaten; Object Storage hält die Quellartefakte.",
         "role": "KI- / Full-Stack-Engineer & Architekt. Entwurf des Monorepos (Python-Services + TypeScript-Webapp), der Dagster-Ingestionspipeline, des LangGraph-RAG-Workflows, der Mandantenisolation, der Evaluationssuiten und der Observability + Kostenkontrollen.",
         "impact": "Versionierte Ingestion → hybrides lexikalisches+Vektor-Retrieval mit Reranking → fundierte Antworten mit Zitaten, Enthaltung und Prompt-Injection-Abwehr · Mandantenisolation · Evaluationssuiten (Retrieval, Faithfulness, Sicherheit, numerische Genauigkeit, Multi-Turn) · Telemetrie + Rate Limiting + Kostenkontrollen.",
         "features": [
           "Versionierte Dokumenten-Ingestion: Multi-Format-Extraktion, OCR-Routing, Bereinigung, Metadaten-Anreicherung und Chunking, mit Validierung und Qualitätsbericht.",
-          "Hybrides Retrieval — lexikalisch + Vektor (pgvector) mit Reranking — hinter fundierter RAG-Generierung mit Quellenzitaten und Enthaltung.",
+          "Hybrides Retrieval - lexikalisch + Vektor (pgvector) mit Reranking - hinter fundierter RAG-Generierung mit Quellenzitaten und Enthaltung.",
           "Vertrauens-Kontrollen: Prompt-Injection-Abwehr, geräte-bewusste Dokumentensuche und Konversationsgedächtnis.",
           "Mandantenfähige API + Web-Anwendung mit Authentifizierung und Isolationskontrollen.",
           "Evaluationssuiten (Retrieval, Faithfulness, Sicherheit, numerische Genauigkeit, Multi-Turn) + Telemetrie, Rate Limiting und Kostenkontrollen."
@@ -787,7 +787,7 @@
           "uv",
           "Docker"
         ],
-        "whyItMatters": "Industrielles Wissen steckt in PDFs — Handbüchern, Spezifikationen, Wartungsprozeduren — und eine falsche, nicht fundierte Antwort zu einer Maschine ist gefährlich. IKIP ist eine vollständige RAG-Plattform, kein Chatbot: versionierte Ingestion, hybrides Retrieval, Antworten, die ihre Quellen zitieren und sich bei Unsicherheit enthalten, Mandantenisolation und eine Evaluationssuite, die Faithfulness und Sicherheit misst — genau die Teile, die RAG im echten industriellen Umfeld vertrauenswürdig machen.",
+        "whyItMatters": "Industrielles Wissen steckt in PDFs - Handbüchern, Spezifikationen, Wartungsprozeduren - und eine falsche, nicht fundierte Antwort zu einer Maschine ist gefährlich. IKIP ist eine vollständige RAG-Plattform, kein Chatbot: versionierte Ingestion, hybrides Retrieval, Antworten, die ihre Quellen zitieren und sich bei Unsicherheit enthalten, Mandantenisolation und eine Evaluationssuite, die Faithfulness und Sicherheit misst - genau die Teile, die RAG im echten industriellen Umfeld vertrauenswürdig machen.",
         "differentiators": [
           "Ein vollständiges mandantenfähiges RAG-Produkt (Ingestion → Retrieval → fundierte Generierung → Evaluation), keine Einzelpipeline und keine Demo.",
           "Vertrauenswürdigkeit eingebaut: Zitate, Enthaltung, Prompt-Injection-Abwehr und eine Evaluationssuite (Faithfulness / Sicherheit / numerische Genauigkeit).",
@@ -814,13 +814,13 @@
         ]
       },
       {
-        "title": "ChopNow — Essenslieferungs-SaaS (PWA + NestJS)",
-        "oneLinePitch": "Ein vollständiger mehrseitiger Essenslieferungs-Marktplatz — Kunde, Kurier, Händler und Admin — in einer einzigen Next.js-16-PWA, gestützt auf eine NestJS/Prisma/PostGIS-API mit geo-räumlichem Dispatch, Stripe-Zahlungen und Terraform-provisionierter Infrastruktur über zwei Clouds.",
-        "purpose": "Ein produktionsnaher End-to-End-Essenslieferungs-Marktplatz: vier rollenbasierte Erlebnisse (Kunde, Kurier, Händler, Admin) in einer einzigen Next.js-16-PWA, ein NestJS- + Prisma- + PostGIS-Backend für Bestellungen, geo-räumlichen Dispatch und Katalog, Stripe für Zahlungen und Auszahlungen — alles as-code provisioniert (DigitalOcean Staging, Hetzner Produktion).",
+        "title": "ChopNow - Essenslieferungs-SaaS (PWA + NestJS)",
+        "oneLinePitch": "Ein vollständiger mehrseitiger Essenslieferungs-Marktplatz - Kunde, Kurier, Händler und Admin - in einer einzigen Next.js-16-PWA, gestützt auf eine NestJS/Prisma/PostGIS-API mit geo-räumlichem Dispatch, Stripe-Zahlungen und Terraform-provisionierter Infrastruktur über zwei Clouds.",
+        "purpose": "Ein produktionsnaher End-to-End-Essenslieferungs-Marktplatz: vier rollenbasierte Erlebnisse (Kunde, Kurier, Händler, Admin) in einer einzigen Next.js-16-PWA, ein NestJS- + Prisma- + PostGIS-Backend für Bestellungen, geo-räumlichen Dispatch und Katalog, Stripe für Zahlungen und Auszahlungen - alles as-code provisioniert (DigitalOcean Staging, Hetzner Produktion).",
         "role": "Full-Stack-Engineer. Entwurf des Rollenmodells + rollen-gescopter Auth, der NestJS/Prisma-Domäne mit PostGIS-Geo-Abfragen, des Stripe-Zahlungs-/Auszahlungsflusses, des Echtzeit-Dispatch und der Zwei-Cloud-Terraform-Infrastruktur.",
         "impact": "Vier rollenbasierte Apps in einer PWA · geo-räumlicher Kurier↔Bestellung-Dispatch auf PostGIS · Stripe-Zahlungen + Händler-/Kurier-Auszahlungen · Echtzeit-Bestellstatus (Redis) · Terraform-Infra über DigitalOcean (Staging) + Hetzner (Prod).",
         "features": [
-          "Eine Next.js-16-PWA für vier Rollen — Kundenbestellung, Kurierlieferung, Händlerkatalog/-bestellungen, Admin-Übersicht — installierbar und offline-fähig.",
+          "Eine Next.js-16-PWA für vier Rollen - Kundenbestellung, Kurierlieferung, Händlerkatalog/-bestellungen, Admin-Übersicht - installierbar und offline-fähig.",
           "NestJS- + Prisma-Backend: Bestellungen, Katalog, Dispatch und Zahlungen; PostGIS für Kurier↔Bestellung-Matching und Liefergebiete.",
           "Stripe-Integration für Kundenzahlungen und Händler-/Kurier-Auszahlungen.",
           "Echtzeit-Bestellstatus und Dispatch-Events über Redis.",
@@ -837,10 +837,10 @@
           "DigitalOcean / Hetzner",
           "Docker"
         ],
-        "whyItMatters": "Ein echter mehrseitiger Marktplatz bündelt die schweren Probleme — Zahlungen, Auszahlungen, geo-räumlicher Dispatch, vier Nutzerreisen mit widerstreitenden Interessen, alles in Echtzeit konsistent. ChopNow ist genau dieses End-to-End-Produkt, as-code gebaut und deployt, keine Einzelseiten-Demo.",
+        "whyItMatters": "Ein echter mehrseitiger Marktplatz bündelt die schweren Probleme - Zahlungen, Auszahlungen, geo-räumlicher Dispatch, vier Nutzerreisen mit widerstreitenden Interessen, alles in Echtzeit konsistent. ChopNow ist genau dieses End-to-End-Produkt, as-code gebaut und deployt, keine Einzelseiten-Demo.",
         "differentiators": [
           "Mehrseitiger Marktplatz (Kunde / Kurier / Händler / Admin) mit rollen-gescopter Auth in einer PWA-Codebasis.",
-          "Geo-räumlicher Dispatch auf PostGIS — echtes Kurier↔Bestellung-Matching, keine Spielzeug-Distanzrechnung.",
+          "Geo-räumlicher Dispatch auf PostGIS - echtes Kurier↔Bestellung-Matching, keine Spielzeug-Distanzrechnung.",
           "Zwei-Cloud-Terraform (DigitalOcean Staging, Hetzner Prod); Zahlungen + Auszahlungen über Stripe."
         ],
         "link": "",
@@ -862,13 +862,13 @@
         ]
       },
       {
-        "title": "ktayl-core — Modularer Monolith für Versicherung (Spring Modulith)",
-        "oneLinePitch": "Der transaktionale Kern eines Versicherers als modularer Monolith — Police, Prämienabrechnung und AML-Screening als eigenständige Spring-Modulith-Module in einem Deployable, mit zur Compile-Zeit erzwungenen Grenzen und einem dokumentierten, evidenzbasierten Pfad, einen Service erst zu extrahieren, wenn er es verdient.",
-        "purpose": "Das Führungssystem des ktayl-solution-Versicherungs-IS: ein modularer Monolith mit Spring Boot + Spring Modulith (Java 21), der die Versicherungsdomänen als Module (Police, Prämienabrechnung, Sanktions-Screening…) beherbergt statt eines Wildwuchses verfrühter Microservices — mit erzwungenen Modulgrenzen, Events zwischen Modulen und einem per ADR dokumentierten Extraktionspfad.",
+        "title": "ktayl-core - Modularer Monolith für Versicherung (Spring Modulith)",
+        "oneLinePitch": "Der transaktionale Kern eines Versicherers als modularer Monolith - Police, Prämienabrechnung und AML-Screening als eigenständige Spring-Modulith-Module in einem Deployable, mit zur Compile-Zeit erzwungenen Grenzen und einem dokumentierten, evidenzbasierten Pfad, einen Service erst zu extrahieren, wenn er es verdient.",
+        "purpose": "Das Führungssystem des ktayl-solution-Versicherungs-IS: ein modularer Monolith mit Spring Boot + Spring Modulith (Java 21), der die Versicherungsdomänen als Module (Police, Prämienabrechnung, Sanktions-Screening…) beherbergt statt eines Wildwuchses verfrühter Microservices - mit erzwungenen Modulgrenzen, Events zwischen Modulen und einem per ADR dokumentierten Extraktionspfad.",
         "role": "Backend-Engineer / Software-Architekt. Festlegung der modularen Monolith-Architektur (ADR-geführt), der Modulgrenzen + Inter-Modul-Events, des Domänenmodells + Flyway-Migrationen, der Testpyramide und der GitOps-Auslieferung.",
         "impact": "Versicherungsdomänen als begrenzte Spring-Modulith-Module in einem Deployable · Grenzen zur Compile-Zeit verifiziert · erste Module: Abrechnung (Prämie→Zahlung→Hauptbuch) + AML-Sanktions-Screening · dokumentierte Service-Extraktionskriterien.",
         "features": [
-          "Spring-Modulith-Module (Police, Abrechnung, Screening…) mit zur Compile-Zeit verifizierten Grenzen — kein Modul greift auf die Internas eines anderen zu.",
+          "Spring-Modulith-Module (Police, Abrechnung, Screening…) mit zur Compile-Zeit verifizierten Grenzen - kein Modul greift auf die Internas eines anderen zu.",
           "Ereignisgesteuert zwischen Modulen (Spring-Modulith-Events), um Domänen zu entkoppeln ohne den Betriebsaufwand von N Services.",
           "Abrechnungsmodul: Prämie → Zahlung → Hauptbuch-Buchung; AML-Modul mit integrierter Sanktions-Screening-Engine.",
           "Flyway-Migrationen, vollständige Testpyramide und ArgoCD/Kargo-GitOps-Auslieferung.",
@@ -884,9 +884,9 @@
           "Docker",
           "ArgoCD / Kargo"
         ],
-        "whyItMatters": "Die Standardwahl „Microservices überall“ zahlt die Kosten verteilter Systeme, bevor irgendeine Skalierung sie rechtfertigt. ktayl-core ist der Senior-Gegenzug: ein modularer Monolith mit harten, erzwungenen Modulgrenzen + Events — Code so entkoppelt wie Services, aber Deployment und Betrieb wie eine App; Extraktion wird zur evidenzbasierten Entscheidung, nicht zum Reflex.",
+        "whyItMatters": "Die Standardwahl „Microservices überall“ zahlt die Kosten verteilter Systeme, bevor irgendeine Skalierung sie rechtfertigt. ktayl-core ist der Senior-Gegenzug: ein modularer Monolith mit harten, erzwungenen Modulgrenzen + Events - Code so entkoppelt wie Services, aber Deployment und Betrieb wie eine App; Extraktion wird zur evidenzbasierten Entscheidung, nicht zum Reflex.",
         "differentiators": [
-          "Spring Modulith erzwingt Modulgrenzen zur Compile-Zeit — entkoppelte Domänen ohne verfrühte Microservices.",
+          "Spring Modulith erzwingt Modulgrenzen zur Compile-Zeit - entkoppelte Domänen ohne verfrühte Microservices.",
           "ADR-geführte Architektur mit dokumentiertem, evidenzbasiertem Service-Extraktionspfad.",
           "Echte Versicherungsmodule (Prämienabrechnung → Hauptbuch, AML-Sanktions-Screening), keine Demo-Domäne."
         ],
@@ -1034,7 +1034,7 @@
           "Phase 1 Core-Gateway: LiteLLM mit lokalem Ollama; virtuelle Abteilungsschlüssel mit Modell-Allowlists und Budget-Caps",
           "Phase 2 Cloud-Erweiterung: Groq, OpenAI, Gemini, DeepSeek, Mistral, Anthropic Claude, HuggingFace hinzugefügt; 3-stufige Fallback-Chain Ollama→Groq→DeepSeek konfiguriert",
           "Phase 3 PII/DLP: Presidio als LiteLLM pre_call_hook integriert; Finanz-Allow-List verhindert Maskierung von Jahreszahlen und Ländernamen",
-          "Phase 4 Resilienz: Circuit Breaker (cooldown=60s, allowed_fails=3) + Valkey Prompt-Cache (600s TTL); deepseek-r1:7b auf Cloud-First-Routing umgestellt (5–8s statt 40+s)",
+          "Phase 4 Resilienz: Circuit Breaker (cooldown=60s, allowed_fails=3) + Valkey Prompt-Cache (600s TTL); deepseek-r1:7b auf Cloud-First-Routing umgestellt (5-8s statt 40+s)",
           "Phase 5 LLMOps: Langfuse v3.201.1 mit ClickHouse-Backend + Valkey-Cache; Authentik OIDC SSO; jede Anfrage mit Kosten, Latenz, Modell und Abteilungs-Tag getracet",
           "Phase 6 Kostentransparenz: Grafana-Dashboard mit 6 SQL-Panels gegen LiteLLM_SpendLogs; PostgreSQL-Datasource via ESO + Grafana-Sidecar bereitgestellt",
           "Phase 7 NVIDIA NIM-Tier: nemotron-70b, llama-8b, deepseek-r1 als Premium-Modell-Tier hinzugefügt; API-Key via ESO ExternalSecret aus Vault synchronisiert"
@@ -1045,7 +1045,7 @@
           "PII-Guardrail-Verifikation: Testprompts mit IBAN, SSN, E-Mail-Adressen Maskierung bestätigt; Jahreszahlen (2024, 2025) und Ländernamen (France, Belgique) durch die Finanz-Allow-List unverändert",
           "Grafana-Dashboard-Abfragetest: SQL aus Grafana Explore gegen LiteLLM_SpendLogs Zeilenanzahl entspricht dem erwarteten Anfragevolumen; rawQuery:true als Pflichtfeld im PostgreSQL-Plugin bestätigt",
           "Langfuse-Trace-Audit: 10 LiteLLM-Anfragen stichprobenartig geprüft jede als Langfuse-Trace mit korrekter Kostenzuordnung, Modellname und Abteilungs-Tag verifiziert",
-          "Regressionsintegration: LiteLLM /health, Langfuse-Tracing aktiv, Grafana-Datasource erreichbar und Abteilungsschlüssel-Routing in der automatisierten 62-Check-Regressionsuite enthalten (Regressionsprüfungen #17–#26 62 PASS / 0 FAIL)"
+          "Regressionsintegration: LiteLLM /health, Langfuse-Tracing aktiv, Grafana-Datasource erreichbar und Abteilungsschlüssel-Routing in der automatisierten 62-Check-Regressionsuite enthalten (Regressionsprüfungen #17-#26 62 PASS / 0 FAIL)"
         ],
         "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
         "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-litellm-custom",
@@ -1062,7 +1062,7 @@
           },
           {
             "title": "Langfuse 25-Trace-Eval-Pipeline (ai-gateway Projekt)",
-            "caption": "Alle 25 Eval-Traces (T1–T25) vom ArgoCD-PostSync-CI-Gate. Finanzdomänen-Fragen mit trace-spezifischen Korrektheitsbewertungen. Spalten: answer_relevancy, faithfulness, hit_rate, mrr, rouge_l.",
+            "caption": "Alle 25 Eval-Traces (T1-T25) vom ArgoCD-PostSync-CI-Gate. Finanzdomänen-Fragen mit trace-spezifischen Korrektheitsbewertungen. Spalten: answer_relevancy, faithfulness, hit_rate, mrr, rouge_l.",
             "src": "https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-litellm-custom/main/docs/screenshots/langfuse-eval-traces.png"
           }
         ],
@@ -1160,14 +1160,14 @@
         ]
       },
       {
-        "title": "ktayl-claims — Schadenmanagement (Versicherung)",
-        "oneLinePitch": "Der Schaden-Lebenszyklus eines Versicherers auf Enterprise-Niveau — ein Java/Spring-Service mit Angular-Sachbearbeiter-Workbench, Vier-Augen-Kontrolle bei finanziellen Aktionen, ereignisgesteuert nachgelagert, und eine Strangler-Integration, die ein Legacy-SOAP-Schadensystem schrittweise ablöst.",
+        "title": "ktayl-claims - Schadenmanagement (Versicherung)",
+        "oneLinePitch": "Der Schaden-Lebenszyklus eines Versicherers auf Enterprise-Niveau - ein Java/Spring-Service mit Angular-Sachbearbeiter-Workbench, Vier-Augen-Kontrolle bei finanziellen Aktionen, ereignisgesteuert nachgelagert, und eine Strangler-Integration, die ein Legacy-SOAP-Schadensystem schrittweise ablöst.",
         "purpose": "Schadenmanagement des ktayl-solution-IS: Schadenmeldung → Bewertung → Reservierung → Regulierung, mit Maker-Checker-Kontrolle (Vier-Augen) bei finanziellen Aktionen, ereignisgesteuerten Benachrichtigungen und einer Strangler-Fassade, die ein Legacy-SOAP-Schadensystem schrittweise ersetzt.",
         "role": "Full-Stack- / Backend-Engineer. Aufbau der Spring-Schadendomäne + Angular-Workbench, des Vier-Augen-Freigabe-Workflows, der Lebenszyklus-Event-Publikation und der SOAP-Strangler-Integration.",
         "impact": "Vollständiger Schaden-Lebenszyklus (Meldung→Regulierung) · Vier-Augen-Kontrolle bei finanziellen Aktionen · ereignisgesteuert nachgelagert · Legacy-SOAP via Strangler-Fassade integriert (schrittweise, kein Big-Bang).",
         "features": [
           "Schaden-Lebenszyklus: Meldung, Bewertung, Reservierung und Regulierung, mit vollständigem Status-/Audit-Trail.",
-          "Vier-Augen-Kontrolle (Maker-Checker) bei finanziellen Aktionen — kein Nutzer erstellt und genehmigt eine Zahlung allein.",
+          "Vier-Augen-Kontrolle (Maker-Checker) bei finanziellen Aktionen - kein Nutzer erstellt und genehmigt eine Zahlung allein.",
           "Angular-Schaden-Workbench für Sachbearbeiter über einer Spring-Backend-Domäne + REST-API.",
           "Ereignisgesteuert: Schaden-Lebenszyklus-Events für nachgelagerte Domänen publiziert.",
           "Strangler-Integration: Fassade über einem Legacy-SOAP-Schadensystem, schrittweise migriert."
@@ -1182,9 +1182,9 @@
           "Docker",
           "ArgoCD / Kargo"
         ],
-        "whyItMatters": "Im Schaden zahlt der Versicherer — dort zählen Kontrollen: Funktionstrennung (Vier-Augen), Auditierbarkeit und sichere Migration aus Legacy. Dieser Service behandelt Schaden als Enterprise-Finanz-Workflow und demonstriert das Strangler-Pattern über echtem Legacy-SOAP statt einer riskanten Greenfield-Neuentwicklung.",
+        "whyItMatters": "Im Schaden zahlt der Versicherer - dort zählen Kontrollen: Funktionstrennung (Vier-Augen), Auditierbarkeit und sichere Migration aus Legacy. Dieser Service behandelt Schaden als Enterprise-Finanz-Workflow und demonstriert das Strangler-Pattern über echtem Legacy-SOAP statt einer riskanten Greenfield-Neuentwicklung.",
         "differentiators": [
-          "Vier-Augen-Maker-Checker bei finanziellen Aktionen — echte Funktionstrennung.",
+          "Vier-Augen-Maker-Checker bei finanziellen Aktionen - echte Funktionstrennung.",
           "Strangler-Migration über einem Legacy-SOAP-System, kein Big-Bang-Rewrite.",
           "Ereignisgesteuertes Java/Spring + Angular Full-Stack, per GitOps ausgeliefert."
         ],
@@ -1206,9 +1206,9 @@
         ]
       },
       {
-        "title": "ktayl-underwriting — Underwriting- & Pricing-Engine",
-        "oneLinePitch": "Die Underwriting-Workbench eines Versicherers — Intake → Appetit → Rating → Angebot → Bindung — als FastAPI-Pricing-Engine hinter einer Next.js-Workbench, bewiesen durch eine echte, end-to-end über einen gouvernierten Service-Aufruf gebundene Police.",
-        "purpose": "Underwriting & Pricing des ktayl-solution-IS: eine FastAPI-Underwriting-/Rating-Engine mit einer Next.js-Underwriter-Workbench (BFF), die den gesamten Weg durchläuft — Antragseingang → Appetit-Entscheidung → Rating → Angebot → Bindung — und echte Policen bindet, indem sie das Police-System Machine-to-Machine aufruft.",
+        "title": "ktayl-underwriting - Underwriting- & Pricing-Engine",
+        "oneLinePitch": "Die Underwriting-Workbench eines Versicherers - Intake → Appetit → Rating → Angebot → Bindung - als FastAPI-Pricing-Engine hinter einer Next.js-Workbench, bewiesen durch eine echte, end-to-end über einen gouvernierten Service-Aufruf gebundene Police.",
+        "purpose": "Underwriting & Pricing des ktayl-solution-IS: eine FastAPI-Underwriting-/Rating-Engine mit einer Next.js-Underwriter-Workbench (BFF), die den gesamten Weg durchläuft - Antragseingang → Appetit-Entscheidung → Rating → Angebot → Bindung - und echte Policen bindet, indem sie das Police-System Machine-to-Machine aufruft.",
         "role": "Full-Stack- / Backend-Engineer. Aufbau der FastAPI-Underwriting- + Rating-Engine, der Next.js-Workbench (BFF), der Appetit-/Rating-Regeln und der Service-übergreifenden Bindung via Authentik-Client-Credentials.",
         "impact": "Vollständiger Underwriting-Zyklus live auf Dev (Intake→Appetit→Rating→Angebot→Bindung) · eine echte Police end-to-end via Service-übergreifenden M2M-Aufruf gebunden · Next.js-Underwriter-Workbench über einer FastAPI-Engine.",
         "features": [
@@ -1227,10 +1227,10 @@
           "Docker",
           "ArgoCD / Kargo"
         ],
-        "whyItMatters": "Underwriting ist das Preis-Gehirn eines Versicherers — Appetit, Rating und Bindung. Diese Engine durchläuft diesen Weg end-to-end und beweist ihn, indem sie eine echte Police über einen gouvernierten Service-zu-Service-Aufruf bindet — ein echter Domänen-Workflow über Services, kein Formular, das in eine Tabelle schreibt.",
+        "whyItMatters": "Underwriting ist das Preis-Gehirn eines Versicherers - Appetit, Rating und Bindung. Diese Engine durchläuft diesen Weg end-to-end und beweist ihn, indem sie eine echte Police über einen gouvernierten Service-zu-Service-Aufruf bindet - ein echter Domänen-Workflow über Services, kein Formular, das in eine Tabelle schreibt.",
         "differentiators": [
           "End-to-End Intake→Bindung, bewiesen durch eine echte gebundene Police via Service-übergreifendes M2M.",
-          "FastAPI-Pricing-Engine + Next.js-Workbench (BFF) — saubere Trennung.",
+          "FastAPI-Pricing-Engine + Next.js-Workbench (BFF) - saubere Trennung.",
           "Über die Plattform ausgeliefert mit Kargo-git-Warehouse-Promotion."
         ],
         "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
@@ -1251,13 +1251,13 @@
         ]
       },
       {
-        "title": "ktayl-iam — Access Governance (IAM / IGA)",
-        "oneLinePitch": "Das Access-Governance-Gehirn des IS — ein Rollen-/Berechtigungsmodell mit Access-Certification-Kampagnen, SCIM-Provisionierung und Funktionstrennung, als einzige RBAC-Quelle der Wahrheit dafür, wer-was-darf über alle Plattform-Tools hinweg.",
-        "purpose": "Identity Governance (IGA) des ktayl-solution-IS: das maßgebliche Rollen-/Berechtigungsmodell, Access-Certification-Kampagnen, SCIM-Provisionierung/-Deprovisionierung, Funktionstrennung (SoD) und ein Joiner-Mover-Leaver-Lebenszyklus, der von HR-Events gesteuert wird — die RBAC-Quelle der Wahrheit, die andere Tools (Grafana, Backstage, ArgoCD…) konsumieren.",
+        "title": "ktayl-iam - Access Governance (IAM / IGA)",
+        "oneLinePitch": "Das Access-Governance-Gehirn des IS - ein Rollen-/Berechtigungsmodell mit Access-Certification-Kampagnen, SCIM-Provisionierung und Funktionstrennung, als einzige RBAC-Quelle der Wahrheit dafür, wer-was-darf über alle Plattform-Tools hinweg.",
+        "purpose": "Identity Governance (IGA) des ktayl-solution-IS: das maßgebliche Rollen-/Berechtigungsmodell, Access-Certification-Kampagnen, SCIM-Provisionierung/-Deprovisionierung, Funktionstrennung (SoD) und ein Joiner-Mover-Leaver-Lebenszyklus, der von HR-Events gesteuert wird - die RBAC-Quelle der Wahrheit, die andere Tools (Grafana, Backstage, ArgoCD…) konsumieren.",
         "role": "Backend- / Security-Engineer. Aufbau des Rollen-/Berechtigungsmodells, der Access-Certification- + SoD-Logik, der SCIM-Provisionierung und der JML-Lebenszyklus-Anbindung an den HR-Event-Bus.",
         "impact": "Maßgebliches Anwendung→Rolle→Gruppe-Modell (die RBAC-Quelle der Wahrheit der Plattform) · Access-Certification-Kampagnen · SCIM-Provisionierung · SoD-Prüfungen · JML-Lebenszyklus gesteuert von HR-Events auf NATS.",
         "features": [
-          "Rollen-/Berechtigungsmodell, das Anwendung → Rolle → IdP-Gruppe abbildet — die kanonische RBAC-Quelle, die jedes Plattform-Tool konsumiert.",
+          "Rollen-/Berechtigungsmodell, das Anwendung → Rolle → IdP-Gruppe abbildet - die kanonische RBAC-Quelle, die jedes Plattform-Tool konsumiert.",
           "Access-Certification-Kampagnen (periodische Rezertifizierung, wer was hat).",
           "SCIM-Provisionierung / -Deprovisionierung zu nachgelagerten Apps.",
           "Funktionstrennungs-Prüfungen (SoD) bei der Rollenzuweisung.",
@@ -1272,9 +1272,9 @@
           "Docker",
           "ArgoCD / Kargo"
         ],
-        "whyItMatters": "Wer-was-darf ist das Schwerste, über eine Plattform vieler Tools korrekt zu halten. ktayl-iam macht Zugriff governierbar statt ad-hoc: ein maßgebliches Rollenmodell, Rezertifizierungs-Kampagnen, automatisierte Provisionierung, SoD-Leitplanken und ein von echten HR-Events gesteuerter Lebenszyklus — die IGA-Disziplin, die von einem regulierten Versicherer erwartet wird.",
+        "whyItMatters": "Wer-was-darf ist das Schwerste, über eine Plattform vieler Tools korrekt zu halten. ktayl-iam macht Zugriff governierbar statt ad-hoc: ein maßgebliches Rollenmodell, Rezertifizierungs-Kampagnen, automatisierte Provisionierung, SoD-Leitplanken und ein von echten HR-Events gesteuerter Lebenszyklus - die IGA-Disziplin, die von einem regulierten Versicherer erwartet wird.",
         "differentiators": [
-          "Eine einzige maßgebliche RBAC-Quelle, von jedem Tool konsumiert — keine ad-hoc-Rollen pro App.",
+          "Eine einzige maßgebliche RBAC-Quelle, von jedem Tool konsumiert - keine ad-hoc-Rollen pro App.",
           "Governance eingebaut: Access-Certification-Kampagnen + Funktionstrennungs-Prüfungen.",
           "Ereignisgesteuerter Joiner-Mover-Leaver-Lebenszyklus über den HR-Bus (NATS), mit SCIM-Provisionierung."
         ],
@@ -1445,15 +1445,15 @@
         ]
       },
       {
-        "title": "KI-Agenten — LangGraph ReAct + CrewAI (OpenAI-kompatibel)",
-        "oneLinePitch": "Zwei produktionsnahe Agenten-Services — ein LangGraph-ReAct-Recherche-Agent und eine 3-stufige CrewAI-Compliance-Pipeline — beide OpenAI-kompatibel, mit RAG + Web-Tools, strukturierten Zitaten, Schritt-Streaming, Langfuse-Tracing und einem RAGAS-Eval-Gate.",
-        "purpose": "Governierte, beobachtbare Agenten hinter einer OpenAI-kompatiblen API: minicloud-agent (LangGraph-ReAct-Recherche-Agent mit RAG + Web-Tools) und minicloud-crew-agent (CrewAI-Pipeline Rechercheur→Analyst→Compliance für Finanz-/Versicherungsrecherche) — beide in Langfuse getrackt, per RAGAS-Eval gegatet und über das KI-Gateway der Plattform geführt.",
+        "title": "KI-Agenten - LangGraph ReAct + CrewAI (OpenAI-kompatibel)",
+        "oneLinePitch": "Zwei produktionsnahe Agenten-Services - ein LangGraph-ReAct-Recherche-Agent und eine 3-stufige CrewAI-Compliance-Pipeline - beide OpenAI-kompatibel, mit RAG + Web-Tools, strukturierten Zitaten, Schritt-Streaming, Langfuse-Tracing und einem RAGAS-Eval-Gate.",
+        "purpose": "Governierte, beobachtbare Agenten hinter einer OpenAI-kompatiblen API: minicloud-agent (LangGraph-ReAct-Recherche-Agent mit RAG + Web-Tools) und minicloud-crew-agent (CrewAI-Pipeline Rechercheur→Analyst→Compliance für Finanz-/Versicherungsrecherche) - beide in Langfuse getrackt, per RAGAS-Eval gegatet und über das KI-Gateway der Plattform geführt.",
         "role": "KI-Engineer. Aufbau beider Agenten-Services, der Tool-Schicht (RAG + Web), der strukturierten-Zitat- + Streaming-Ausgabe, der Langfuse-Tracing-Integration und des RAGAS-Eval-Harnischs.",
         "impact": "Zwei OpenAI-kompatible Agenten-Services · strukturierte Zitate + Schritt-Streaming · resiliente Tools · Langfuse-Tracing bei jedem Lauf · RAGAS-Eval-Gate (Faithfulness / Answer-Relevancy / Context-Precision-Recall) in der CI.",
         "features": [
-          "minicloud-agent: LangGraph-ReAct-Recherche-Agent — RAG + Web-Tools, strukturierte Zitate, Schritt-Streaming, resiliente Tool-Aufrufe.",
+          "minicloud-agent: LangGraph-ReAct-Recherche-Agent - RAG + Web-Tools, strukturierte Zitate, Schritt-Streaming, resiliente Tool-Aufrufe.",
           "minicloud-crew-agent: CrewAI-3-Agenten-Pipeline (Rechercheur → Analyst → Compliance) mit Compliance-validierter Ausgabe und Traces pro Agent.",
-          "OpenAI-kompatibel serviert, sodass jeder Client — auch das LiteLLM-Gateway — sie als „Modelle“ konsumiert.",
+          "OpenAI-kompatibel serviert, sodass jeder Client - auch das LiteLLM-Gateway - sie als „Modelle“ konsumiert.",
           "Vollständiges Langfuse-Tracing (pro Schritt / pro Agent) für Observability und Debugging.",
           "RAGAS-Eval-Harnisch (Faithfulness, Answer Relevancy, Context Precision/Recall) als CI-Gate verdrahtet."
         ],
@@ -1469,9 +1469,9 @@
           "Docker",
           "Kubernetes"
         ],
-        "whyItMatters": "Agenten sind leicht zu prototypen und schwer vertrauenswürdig zu machen. Diese sind auf Produktionsweise gebaut — OpenAI-kompatible Oberfläche, resiliente Tools, vollständiges Tracing und ein automatisiertes Eval-Gate — damit Qualität gemessen (RAGAS) und nicht angenommen wird. So wird aus „einer coolen Agenten-Demo“ ein beobachtbarer, testbarer Service.",
+        "whyItMatters": "Agenten sind leicht zu prototypen und schwer vertrauenswürdig zu machen. Diese sind auf Produktionsweise gebaut - OpenAI-kompatible Oberfläche, resiliente Tools, vollständiges Tracing und ein automatisiertes Eval-Gate - damit Qualität gemessen (RAGAS) und nicht angenommen wird. So wird aus „einer coolen Agenten-Demo“ ein beobachtbarer, testbarer Service.",
         "differentiators": [
-          "Zwei Agenten-Paradigmen — LangGraph-ReAct und CrewAI-Multi-Agent — beide produktionalisiert.",
+          "Zwei Agenten-Paradigmen - LangGraph-ReAct und CrewAI-Multi-Agent - beide produktionalisiert.",
           "Observability + Evals erstklassig: Langfuse-Traces + ein RAGAS-CI-Gate.",
           "OpenAI-kompatibel und über das LiteLLM-Gateway geführt (Budgets / DLP geerbt)."
         ],
@@ -1493,11 +1493,11 @@
         ]
       },
       {
-        "title": "Backstage — Internes Entwicklerportal (IDP)",
-        "oneLinePitch": "Ein Self-Service-Entwicklerportal — ein angepasstes Backstage mit RBAC über Authentik-Gruppen und Golden-Path-Scaffoldern, die aus einem Formular eine Datenbank, ein App-Bundle oder eine Kargo-Pipeline generieren — der befestigte Weg der Plattform per Klick, keine Wiki-Seite.",
+        "title": "Backstage - Internes Entwicklerportal (IDP)",
+        "oneLinePitch": "Ein Self-Service-Entwicklerportal - ein angepasstes Backstage mit RBAC über Authentik-Gruppen und Golden-Path-Scaffoldern, die aus einem Formular eine Datenbank, ein App-Bundle oder eine Kargo-Pipeline generieren - der befestigte Weg der Plattform per Klick, keine Wiki-Seite.",
         "purpose": "Die Developer-Experience-Schicht der Plattform: ein angepasstes Backstage-IDP mit Software-Katalog, TechDocs, gerenderter API-Doku, RBAC über Authentik-Gruppen und Self-Service-Golden-Path-Scaffoldern (neue Datenbank, neues App-Bundle, neuer Kargo-promoteter Service), die den befestigten Weg der Plattform kodifizieren.",
         "role": "Platform-Engineer. Aufbau des angepassten Backstage-Images, des RBAC über Authentik-Gruppen (OIDC-Sign-in-Resolver + Permission-Policy) und der Golden-Path-Scaffolder-Templates.",
-        "impact": "Software-Katalog + TechDocs + API-Doku in einem Portal · RBAC über Authentik-Gruppen (Admin / Developer / Read-only) · Self-Service-Scaffolder für eine Datenbank, ein App-Bundle und einen Kargo-promoteten Service — der befestigte Weg als Templates.",
+        "impact": "Software-Katalog + TechDocs + API-Doku in einem Portal · RBAC über Authentik-Gruppen (Admin / Developer / Read-only) · Self-Service-Scaffolder für eine Datenbank, ein App-Bundle und einen Kargo-promoteten Service - der befestigte Weg als Templates.",
         "features": [
           "Angepasstes Backstage-Image mit Software-Katalog, TechDocs und gerenderten OpenAPI-Specs.",
           "RBAC über Authentik-Gruppen: ein angepasster OIDC-Sign-in-Resolver bildet Gruppen → Ownership ab, plus eine Permission-Policy (Admin / Developer / Read-only).",
@@ -1512,11 +1512,11 @@
           "Docker",
           "ArgoCD / Kargo"
         ],
-        "whyItMatters": "Platform Engineering zahlt sich erst aus, wenn der befestigte Weg Self-Service ist. Dieses Backstage macht die Konventionen der Plattform zu Ein-Klick-Scaffoldern und einem governierten Katalog — ein Entwickler bekommt eine korrekt verdrahtete Datenbank oder einen Service aus einem Formular, statt YAML aus einem Wiki zu kopieren und es subtil falsch zu machen.",
+        "whyItMatters": "Platform Engineering zahlt sich erst aus, wenn der befestigte Weg Self-Service ist. Dieses Backstage macht die Konventionen der Plattform zu Ein-Klick-Scaffoldern und einem governierten Katalog - ein Entwickler bekommt eine korrekt verdrahtete Datenbank oder einen Service aus einem Formular, statt YAML aus einem Wiki zu kopieren und es subtil falsch zu machen.",
         "differentiators": [
           "Golden-Path-Scaffolder kodifizieren den befestigten Weg (DB / App-Bundle / Kargo) als Templates.",
           "RBAC über echte Authentik-Gruppen, kein Allow-all.",
-          "Ein echtes IDP — Katalog + TechDocs + Scaffolder — voll plattform-integriert."
+          "Ein echtes IDP - Katalog + TechDocs + Scaffolder - voll plattform-integriert."
         ],
         "link": "https://kanmegnetabouguie.github.io/minicloud-platform-docs/",
         "repoUrl": "https://github.com/KanmegneTabouguie/minicloud-backstage",
@@ -1543,7 +1543,7 @@
         "description": "<p><strong>Werkstudent, der 3 Produktionsautomatisierungen umgesetzt und dem Frankreich-Team die Autonomie f&uuml;r Anwendungs-Deployment verschafft hat &mdash; von Automatisierung &uuml;ber L&ouml;sungsarchitektur bis ITSM/IAM und Cloud-Migration.</strong></p><ul><li><strong>Deployment-Autonomie f&uuml;r Entwickler (Frankreich):</strong> &Uuml;bernahm die Deployment-Plattform der deutschen Zentrale und etablierte diese F&auml;higkeit f&uuml;r das Frankreich-Team &mdash; franz&ouml;sische Entwickler k&ouml;nnen ihre L&ouml;sungen mit minimaler Abh&auml;ngigkeit von der zentralen Technik entwickeln und deployen.</li><li><strong>Schaden-Rechnungsautomatisierung (&minus;70 %):</strong> Python-Pipeline, die Schaden-Rechnungsbatches einliest, validiert und verarbeitet, mit Datenqualit&auml;tsregeln, die Inkonsistenzen vor nachgelagerten Finanzsystemen erkennen &mdash; Zyklus um ~70 % verk&uuml;rzt und wiederkehrende manuelle Pr&uuml;fungen des Finance-Teams entfielen (Ansatz auf weitere Prozesse ausgeweitet).</li><li><strong>Legacy-Datenabgleich:</strong> Dateibasierte, wiederholbare Pipeline, die das manuelle Neuerfassen von Mainframe-Extrakten mit fester Satzl&auml;nge ersetzt (Mitversicherung: mehrere Satzarten, Legacy-Kodierung, franz&ouml;sische Locale) &mdash; wendet die Mitversicherungs-/Provisions-/Steuerlogik an und erzeugt eine pr&uuml;fsichere Excel-Arbeitsmappe gem&auml;&szlig; der Finance-Vorlage.</li><li><strong>Schaden-E-Mail-Archivierung (Produktion, 24/7):</strong> Python-Automatisierung, die das manuelle Ziehen von Outlook-E-Mails in das richtige Schadendossier im elektronischen Archiv (GED) ersetzt: Schadennummer-Erkennung, Aufl&ouml;sung &uuml;ber eine Referenztabelle mit ~36.000 Eintr&auml;gen (Hot-Reload), Deduplizierung, Dokumentenimport, dann Best&auml;tigung oder Quarant&auml;ne mit Audit-Trail &mdash; l&auml;uft unbeaufsichtigt auf einer Windows-VM (Task Scheduler, offline/air-gapped, selbstheilend) mit Tracking-Dashboard.</li><li><strong>L&ouml;sungsarchitektur &amp; KI-Transformation:</strong> Als Architekt einer ma&szlig;geschneiderten L&ouml;sung Durchf&uuml;hrung eines Software-/Solution-Evaluation-Process (SEP: Build-vs-Buy, Technologie-/Anbietervergleich nach definierten Kriterien) und Scoping eines KI-Integrations-Prototyps f&uuml;r die ITSM-Plattform zur Verbesserung von Support und Wissensmanagement; IT-Koordination Frankreich&ndash;Deutschland und Dokumentation.</li><li><strong>Fachanwendungen &amp; ITSM:</strong> Administration und Support von 8+ gesch&auml;ftskritischen Anwendungen (Schaden, Underwriting, Finance, HR); Betrieb des zweistufigen ITSM &mdash; GLPI (franz&ouml;sische First-Line) und ServiceNow (Gruppen-Eskalation) &mdash; und Beitrag zu deren Weiterentwicklung.</li><li><strong>IT-Support &amp; IAM:</strong> N1/N2-Support f&uuml;r mehrere hundert franz&ouml;sische Nutzer (GLPI) mit N3/N4-Eskalation (ServiceNow); Verwaltung von Gesch&auml;ftsrollen und Zugriffen (IAM) sowie vollst&auml;ndiges On-/Offboarding, in Abstimmung mit HR und den zentralen deutschen Teams.</li><li><strong>Cloud &amp; Modern Workplace:</strong> Beitrag zum Modern-Workplace-/Cloud-Programm (Windows 365, Intune) &mdash; Test, Validierung, Nutzeradoption &mdash; und Unterst&uuml;tzung der Lift-and-Shift-Migration von On-Premise-VMs nach Azure IaaS (Azure Migrate) und von Anwendungen nach Azure.</li></ul>"
       },
       {
-        "date": "Jul 2024 – Aug 2024",
+        "date": "Jul 2024 - Aug 2024",
         "title": "Software Engineer (Praktikant)",
         "subtitle": "FedHub, Remote",
         "description": "<ul><li><strong>Datenextraktions-Pipelines:</strong> Entwicklung und Bereitstellung robuster ETL- und Daten-Scraping-Pipelines (Python, BeautifulSoup) zur Automatisierung der On-Demand-Erfassung von Geschäftsdaten, wodurch wöchentlich stundenlange manuelle Datenverarbeitung eliminiert wurde.</li><li><strong>Frontend & Performance-Optimierung:</strong> Entwicklung eines umfassenden UI-Refactorings über einen hybriden Stack (React, TypeScript, Laravel). Implementierung fortschrittlicher Rendering-Strategien und Asset-Komprimierung zur drastischen Verbesserung der Core Web Vitals und der SEO-Sichtbarkeit.</li></ul>"
@@ -1552,7 +1552,7 @@
     "education": [
       {
         "date": "2022 - 2027",
-        "title": "Master – Experte fuer Fullstack-Webentwicklung (RNCP-Titel Nr. 39583 – Stufe 7, Bac+5 staatlich anerkannt)",
+        "title": "Master - Experte fuer Fullstack-Webentwicklung (RNCP-Titel Nr. 39583 - Stufe 7, Bac+5 staatlich anerkannt)",
         "subtitle": "Ynov Campus, Paris",
         "description": "<p>Fuenfjaehriges integriertes Programm mit Fullstack-Entwicklung, DevOps, Cloud-Infrastruktur und Unternehmenssystemen. Module: React, Node.js, Next.js, Docker, Kubernetes, GitHub Actions, AWS, Azure, Software-Architektur, Agile/Scrum, KI und Data Science, Anwendungssicherheit.</p>"
       }

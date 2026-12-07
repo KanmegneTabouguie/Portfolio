@@ -16,7 +16,7 @@ export function proxy(request: NextRequest) {
   }
 
   // Forward the active locale so the root layout (which owns <html>) can set
-  // <html lang> correctly per page — otherwise /fr and /de wrongly inherit "en".
+  // <html lang> correctly per page - otherwise /fr and /de wrongly inherit "en".
   const locale =
     locales.find((l) => pathname.startsWith(`/${l}/`) || pathname === `/${l}`) ??
     defaultLocale;

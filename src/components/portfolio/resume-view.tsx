@@ -52,7 +52,7 @@ function decodeEntities(str: string): string {
     .trim();
 }
 
-/** stripEmoji + decode entities — the one cleaner used for all resume text. */
+/** stripEmoji + decode entities - the one cleaner used for all resume text. */
 function clean(str: string): string {
   return decodeEntities(stripEmoji(str));
 }
@@ -115,7 +115,7 @@ function parseSummary(summary: string): { intro: string; bullets: string[] } {
  * Curated resume projects (SMART, impact-focused). Keyed by the project's stable
  * repoUrl (locale-independent) so the resume shows exactly these three, in this
  * order, independent of the portfolio's project ordering. Each line is a faithful
- * summary of the project's real `impact`/`testPlan` evidence — nothing invented.
+ * summary of the project's real `impact`/`testPlan` evidence - nothing invented.
  */
 const RESUME_PROJECTS: { repoUrl: string; line: Record<string, string> }[] = [
   {
@@ -176,7 +176,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
   );
 
   // Caps that keep this a concise ~1-page "general" resume. The portfolio (and
-  // the project case studies) carry the exhaustive detail — tailor a copy per
+  // the project case studies) carry the exhaustive detail - tailor a copy per
   // role from this baseline. Tune these numbers to taste.
   const MAX_SUMMARY_BULLETS = 3;
   const MAX_EXPERIENCE_BULLETS = 3;
