@@ -121,25 +121,25 @@ const RESUME_PROJECTS: { repoUrl: string; line: Record<string, string> }[] = [
   {
     repoUrl: "https://github.com/retrieva-app/retrieva",
     line: {
-      en: "Built a multi-tenant DORA (EU 2022/2554) compliance SaaS: LLM-scored per-article vendor-document gap analysis and one-click EBA Register of Information export (RT.01.01→RT.04.01), delivered across 4 production phases.",
-      fr: "Conçu un SaaS multi-locataire de conformité DORA (UE 2022/2554) : analyse d'écart par article des documents fournisseurs notée par LLM et export en un clic du Registre d'information EBA (RT.01.01→RT.04.01), livré en 4 phases de production.",
-      de: "Ein mandantenfähiges DORA-Compliance-SaaS (EU 2022/2554) gebaut: LLM-bewertete artikelweise Lückenanalyse von Lieferantendokumenten und Ein-Klick-Export des EBA-Informationsregisters (RT.01.01→RT.04.01), ausgeliefert in 4 Produktionsphasen.",
+      en: "Designed and shipped a multi-tenant DORA (EU 2022/2554) compliance SaaS end to end, automating LLM-scored per-article vendor-document gap analysis and one-click EBA Register of Information export (RT.01.01→RT.04.01); delivered across 4 production phases on a self-operated Kubernetes platform.",
+      fr: "Conçu et livré de bout en bout un SaaS multi-locataire de conformité DORA (UE 2022/2554), automatisant l'analyse d'écart par article des documents fournisseurs (notée par LLM) et l'export en un clic du Registre d'information EBA (RT.01.01→RT.04.01) ; livré en 4 phases de production sur une plateforme Kubernetes auto-exploitée.",
+      de: "Ein mandantenfähiges DORA-Compliance-SaaS (EU 2022/2554) end-to-end entworfen und ausgeliefert, das LLM-bewertete artikelweise Lückenanalyse von Lieferantendokumenten und den Ein-Klick-Export des EBA-Informationsregisters (RT.01.01→RT.04.01) automatisiert; in 4 Produktionsphasen auf einer selbst betriebenen Kubernetes-Plattform ausgeliefert.",
     },
   },
   {
     repoUrl: "https://github.com/KanmegneTabouguie/minicloud-ansible",
     line: {
-      en: "Built and self-manage a bare-metal private cloud on a self-managed Kubernetes cluster (MAAS + OpenTofu + Ansible, IaC from hardware up), running 60+ workloads: fully automated zero-downtime upgrades across 3 Kubernetes minor versions, CIS-hardened (kube-bench 16/16 per node), recovered from real multi-node storage failures with no data loss.",
-      fr: "Conçu et auto-administré un cloud privé bare-metal sur un cluster Kubernetes auto-géré (MAAS + OpenTofu + Ansible, IaC depuis le matériel), exécutant plus de 60 workloads : mises à niveau sans interruption entièrement automatisées sur 3 versions mineures de Kubernetes, durci CIS (kube-bench 16/16 par nœud), récupéré de pannes de stockage multi-nœuds réelles sans perte de données.",
-      de: "Eine Bare-Metal-Private-Cloud auf einem selbstverwalteten Kubernetes-Cluster gebaut und selbst betrieben (MAAS + OpenTofu + Ansible, IaC ab der Hardware), 60+ Workloads: vollautomatische unterbrechungsfreie Upgrades über 3 Kubernetes-Minor-Versionen, CIS-gehärtet (kube-bench 16/16 pro Knoten), reale Multi-Node-Speicherausfälle ohne Datenverlust überstanden.",
+      en: "Built and operate a 6-node bare-metal private cloud as infrastructure-as-code (MAAS + OpenTofu + Ansible) running 60+ workloads; delivered fully automated zero-downtime upgrades across 3 Kubernetes versions, hardened every node to 16/16 CIS kube-bench, and recovered real multi-node storage failures with zero data loss.",
+      fr: "Conçu et auto-exploité un cloud privé bare-metal à 6 nœuds en infrastructure-as-code (MAAS + OpenTofu + Ansible) exécutant plus de 60 workloads ; mises à niveau sans interruption entièrement automatisées sur 3 versions de Kubernetes, chaque nœud durci à 16/16 au kube-bench CIS, et pannes de stockage multi-nœuds réelles récupérées sans aucune perte de données.",
+      de: "Eine 6-Knoten-Bare-Metal-Private-Cloud als Infrastructure-as-Code (MAAS + OpenTofu + Ansible) mit 60+ Workloads gebaut und selbst betrieben; vollautomatische unterbrechungsfreie Upgrades über 3 Kubernetes-Versionen, jeden Knoten auf 16/16 im CIS-kube-bench gehärtet und reale Multi-Node-Speicherausfälle ohne Datenverlust behoben.",
     },
   },
   {
-    repoUrl: "https://github.com/KanmegneTabouguie/minicloud-rag-ingest",
+    repoUrl: "https://github.com/KanmegneTabouguie/ikip",
     line: {
-      en: "Engineered a fully in-cluster (zero external-API) RAG pipeline for French insurance documents (Docling OCR, heading-aware chunking, pgvector HNSW + BM25 hybrid retrieval, cross-encoder reranking); diagnosed and fixed an AVX-512 SIGILL by rebuilding pgvector (zero crashes since, verified across all 4 nodes).",
-      fr: "Conçu un pipeline RAG entièrement in-cluster (zéro appel d'API externe) pour des documents d'assurance en français (OCR Docling, découpage par titres, recherche hybride pgvector HNSW + BM25, reclassement cross-encoder) ; diagnostiqué et corrigé un SIGILL AVX-512 en recompilant pgvector (zéro crash depuis, vérifié sur les 4 nœuds).",
-      de: "Eine vollständig clusterinterne RAG-Pipeline (keine externen API-Aufrufe) für französische Versicherungsdokumente entwickelt (Docling-OCR, überschriftenbewusstes Chunking, pgvector HNSW + BM25 Hybridsuche, Cross-Encoder-Reranking); einen AVX-512-SIGILL durch Neukompilierung von pgvector diagnostiziert und behoben (seither keine Abstürze, auf allen 4 Knoten verifiziert).",
+      en: "Architected and built IKIP, a multi-tenant document-intelligence / RAG platform turning industrial manuals and specs into citable answers: versioned ingestion (OCR, structure-aware chunking), hybrid pgvector + BM25 retrieval with cross-encoder reranking, and grounded generation with citations, abstention and prompt-injection defenses, validated by automated retrieval / faithfulness / safety evaluation suites (Dagster-orchestrated, Python + TypeScript monorepo).",
+      fr: "Architecturé et construit IKIP, une plateforme multi-locataire d'intelligence documentaire / RAG qui transforme manuels et spécifications industriels en réponses citables : ingestion versionnée (OCR, découpage par structure), recherche hybride pgvector + BM25 avec reclassement cross-encoder, et génération ancrée avec citations, abstention et défenses anti-prompt-injection, validée par des suites d'évaluation automatisées (retrieval / fidélité / sûreté) ; orchestrée par Dagster, monorepo Python + TypeScript.",
+      de: "IKIP architektiert und gebaut, eine mandantenfähige Dokumenten-Intelligenz- / RAG-Plattform, die industrielle Handbücher und Spezifikationen in zitierbare Antworten verwandelt: versionierte Ingestion (OCR, strukturbewusstes Chunking), hybride pgvector + BM25 Suche mit Cross-Encoder-Reranking und fundierte Generierung mit Zitaten, Enthaltung und Prompt-Injection-Abwehr, validiert durch automatisierte Evaluationssuiten (Retrieval / Faithfulness / Sicherheit); Dagster-orchestriert, Python + TypeScript Monorepo.",
     },
   },
 ];
