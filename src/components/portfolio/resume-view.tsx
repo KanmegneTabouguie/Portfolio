@@ -371,7 +371,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                     <p className="text-[11px] leading-snug text-gray-800 mb-0.5">{line}</p>
                     <p className="text-[11px] text-gray-800 mt-0.5">
                       <span className="font-bold text-black">Technologies: </span>
-                      {project.stack.slice(0, 8).join(", ")}
+                      {project.stack.join(", ")}
                     </p>
                   </div>
                 ))}
