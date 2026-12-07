@@ -798,6 +798,58 @@
         ]
       },
       {
+        "title": "IKIP — Industrial Knowledge Intelligence Platform",
+        "oneLinePitch": "A multi-tenant document-intelligence + RAG platform that turns industrial manuals, specs and maintenance procedures into secure, citable, searchable knowledge — versioned ingestion, hybrid retrieval with reranking, grounded answers with citations and abstention, tenant isolation and a full evaluation suite.",
+        "purpose": "A production-grade multi-tenant RAG platform for industrial knowledge: it ingests equipment manuals, specifications, maintenance procedures, troubleshooting guides and parts catalogs, and serves grounded, citable answers. Dagster orchestrates a versioned ingestion/curation pipeline; a FastAPI service + a LangGraph workflow handle request-time retrieval and generation; PostgreSQL + pgvector store application and vector data; object storage keeps the source artifacts.",
+        "role": "AI / Full-Stack Engineer & Architect. Designed the monorepo (Python services + a TypeScript web app), the Dagster ingestion pipeline, the LangGraph RAG workflow, the multi-tenant isolation, the evaluation suites, and the observability + cost controls.",
+        "impact": "Versioned ingestion → hybrid lexical+vector retrieval with reranking → grounded answers with citations, abstention and prompt-injection defenses · multi-tenant isolation · evaluation suites (retrieval, faithfulness, safety, numeric accuracy, multi-turn) · telemetry + rate limiting + cost controls.",
+        "features": [
+          "Versioned document ingestion: multi-format extraction, OCR routing, cleaning, metadata enrichment and chunking, with validation and quality reporting.",
+          "Hybrid retrieval — lexical + vector (pgvector) with reranking — behind grounded RAG generation with source citations and abstention.",
+          "Trust controls: prompt-injection defenses, equipment-aware document discovery, and conversation memory.",
+          "Multi-tenant API + web application with authentication and isolation controls.",
+          "Evaluation suites (retrieval, faithfulness, safety, numeric accuracy, multi-turn) + telemetry, rate limiting and cost controls."
+        ],
+        "stack": [
+          "Python",
+          "FastAPI",
+          "LangGraph",
+          "Dagster",
+          "PostgreSQL + pgvector",
+          "Object storage (S3)",
+          "TypeScript (web app)",
+          "pnpm monorepo",
+          "Grafana",
+          "uv",
+          "Docker"
+        ],
+        "whyItMatters": "Industrial knowledge is locked in PDFs — manuals, specs, maintenance procedures — and an ungrounded, wrong answer about a machine is dangerous. IKIP is a full RAG platform, not a chatbot: versioned ingestion, hybrid retrieval, answers that cite their sources and abstain when unsure, tenant isolation, and an evaluation suite that measures faithfulness and safety — exactly the parts that make RAG trustworthy in a real industrial setting.",
+        "differentiators": [
+          "A complete multi-tenant RAG product (ingestion → retrieval → grounded generation → evaluation), not a single pipeline or a demo.",
+          "Trustworthiness built in: citations, abstention, prompt-injection defenses, and an evaluation suite (faithfulness / safety / numeric accuracy).",
+          "Dagster-orchestrated async ingestion separated from request-time retrieval; polyglot monorepo (Python services + a TypeScript web app)."
+        ],
+        "link": "",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ikip",
+        "atsKeywords": [
+          "RAG",
+          "Retrieval-Augmented Generation",
+          "LangGraph",
+          "Dagster",
+          "FastAPI",
+          "pgvector",
+          "Vector Search",
+          "Hybrid Search",
+          "Reranking",
+          "Multi-Tenant",
+          "LLMOps",
+          "Evaluation",
+          "Prompt Injection",
+          "Python",
+          "TypeScript"
+        ]
+      },
+      {
         "title": "ChopNow — Food-Delivery SaaS (PWA + NestJS)",
         "oneLinePitch": "A full multi-sided food-delivery marketplace — consumer, courier, vendor and admin — in one Next.js 16 PWA, backed by a NestJS/Prisma/PostGIS API with geospatial dispatch, Stripe payments, and Terraform-provisioned infra across two clouds.",
         "purpose": "An end-to-end, production-shaped food-delivery marketplace: four role-based experiences (consumer, livreur, vendeur, admin) on a single Next.js 16 PWA, a NestJS + Prisma + PostGIS backend for orders, geospatial dispatch and catalogue, Stripe for payments and payouts — all provisioned as code (DigitalOcean staging, Hetzner production).",

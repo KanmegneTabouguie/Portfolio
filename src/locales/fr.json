@@ -762,6 +762,58 @@
         ]
       },
       {
+        "title": "IKIP — Plateforme d'intelligence des connaissances industrielles",
+        "oneLinePitch": "Une plateforme multi-tenant d'intelligence documentaire + RAG qui transforme manuels, spécifications et procédures de maintenance industriels en connaissances sûres, citables et cherchables — ingestion versionnée, retrieval hybride avec reranking, réponses ancrées avec citations et abstention, isolation par tenant et une suite d'évaluation complète.",
+        "purpose": "Une plateforme RAG multi-tenant de niveau production pour la connaissance industrielle : elle ingère manuels d'équipement, spécifications, procédures de maintenance, guides de dépannage et catalogues de pièces, et sert des réponses ancrées et citables. Dagster orchestre un pipeline d'ingestion/curation versionné ; un service FastAPI + un workflow LangGraph gèrent le retrieval et la génération à la requête ; PostgreSQL + pgvector stockent données applicatives et vectorielles ; le stockage objet conserve les artefacts sources.",
+        "role": "Ingénieur IA / Full-Stack & Architecte. Conception du monorepo (services Python + webapp TypeScript), du pipeline d'ingestion Dagster, du workflow RAG LangGraph, de l'isolation multi-tenant, des suites d'évaluation et de l'observabilité + contrôles de coûts.",
+        "impact": "Ingestion versionnée → retrieval hybride lexical+vectoriel avec reranking → réponses ancrées avec citations, abstention et défenses anti-prompt-injection · isolation multi-tenant · suites d'évaluation (retrieval, faithfulness, sûreté, exactitude numérique, multi-tours) · télémétrie + rate limiting + contrôles de coûts.",
+        "features": [
+          "Ingestion documentaire versionnée : extraction multi-format, routage OCR, nettoyage, enrichissement de métadonnées et chunking, avec validation et rapport qualité.",
+          "Retrieval hybride — lexical + vectoriel (pgvector) avec reranking — derrière une génération RAG ancrée avec citations des sources et abstention.",
+          "Contrôles de confiance : défenses anti-prompt-injection, découverte de documents consciente de l'équipement, et mémoire de conversation.",
+          "API + application web multi-tenant avec authentification et contrôles d'isolation.",
+          "Suites d'évaluation (retrieval, faithfulness, sûreté, exactitude numérique, multi-tours) + télémétrie, rate limiting et contrôles de coûts."
+        ],
+        "stack": [
+          "Python",
+          "FastAPI",
+          "LangGraph",
+          "Dagster",
+          "PostgreSQL + pgvector",
+          "Object storage (S3)",
+          "TypeScript (web app)",
+          "pnpm monorepo",
+          "Grafana",
+          "uv",
+          "Docker"
+        ],
+        "whyItMatters": "La connaissance industrielle est enfermée dans des PDF — manuels, spécifications, procédures de maintenance — et une réponse fausse et non ancrée sur une machine est dangereuse. IKIP est une vraie plateforme RAG, pas un chatbot : ingestion versionnée, retrieval hybride, réponses qui citent leurs sources et s'abstiennent en cas de doute, isolation par tenant, et une suite d'évaluation qui mesure la fidélité et la sûreté — exactement ce qui rend le RAG fiable en contexte industriel réel.",
+        "differentiators": [
+          "Un produit RAG multi-tenant complet (ingestion → retrieval → génération ancrée → évaluation), pas un simple pipeline ni une démo.",
+          "Fiabilité intégrée : citations, abstention, défenses anti-prompt-injection, et une suite d'évaluation (fidélité / sûreté / exactitude numérique).",
+          "Ingestion asynchrone orchestrée par Dagster, séparée du retrieval à la requête ; monorepo polyglotte (services Python + webapp TypeScript)."
+        ],
+        "link": "",
+        "repoUrl": "https://github.com/KanmegneTabouguie/ikip",
+        "atsKeywords": [
+          "RAG",
+          "Retrieval-Augmented Generation",
+          "LangGraph",
+          "Dagster",
+          "FastAPI",
+          "pgvector",
+          "Vector Search",
+          "Hybrid Search",
+          "Reranking",
+          "Multi-Tenant",
+          "LLMOps",
+          "Evaluation",
+          "Prompt Injection",
+          "Python",
+          "TypeScript"
+        ]
+      },
+      {
         "title": "ChopNow — SaaS de livraison de repas (PWA + NestJS)",
         "oneLinePitch": "Une marketplace de livraison de repas multi-faces complète — client, livreur, vendeur et admin — dans une seule PWA Next.js 16, adossée à une API NestJS/Prisma/PostGIS avec dispatch géospatial, paiements Stripe et infra provisionnée par Terraform sur deux clouds.",
         "purpose": "Une marketplace de livraison de repas de bout en bout, de forme production : quatre expériences par rôle (client, livreur, vendeur, admin) dans une seule PWA Next.js 16, un backend NestJS + Prisma + PostGIS pour commandes, dispatch géospatial et catalogue, Stripe pour paiements et reversements — le tout provisionné as-code (DigitalOcean staging, Hetzner production).",
