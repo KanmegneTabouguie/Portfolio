@@ -20,7 +20,7 @@ export default async function BlogPage({
 
   const dict = await getDictionary(lang);
   const t = dict.BlogPage;
-  const posts = await getBlogPosts(dict.blogPosts ?? []);
+  const posts = await getBlogPosts(lang, dict.blogPosts ?? []);
 
   const sorted = [...posts].sort(
     (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
