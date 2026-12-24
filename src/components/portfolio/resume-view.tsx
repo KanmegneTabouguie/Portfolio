@@ -166,6 +166,7 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
     title,
     location,
     contact,
+    availability,
     summary,
     resumeSkills,
     skills: rawSkills,
@@ -251,6 +252,9 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                 .filter(Boolean)
                 .join("  |  ")}
             </p>
+            {availability && (
+              <p className="text-[11px] font-bold text-black mt-1">{clean(availability)}</p>
+            )}
           </header>
 
           {/* ── Professional Summary ── */}
