@@ -186,6 +186,7 @@
       "github": "https://github.com/KanmegneTabouguie",
       "linkedin": "https://www.linkedin.com/in/andre-kanmegne-dev"
     },
+    "availability": "Available for a permanent role (CDI) from October 2027",
     "summary": "Software & AI Engineer who starts from the business problem: I map how an organization operates, then design, build and operate the software, automation and AI that improve it, in production, secure and observable. Through a work-study apprenticeship at a regulated European insurer, I work at the core of regulated finance and insurance: DORA compliance, claims and finance-process automation (French accounting, Factur-X), AML/sanctions screening, IAM and ITSM. In parallel, I designed and operated an enterprise Kubernetes platform end to end (GitOps, zero-trust, AI-governance and RAG), and I built Retrieva, a DORA-compliance product still in production that I carried beyond its original infrastructure.",
     "resumeSkills": [
       {

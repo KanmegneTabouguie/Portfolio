@@ -186,6 +186,7 @@
       "github": "https://github.com/KanmegneTabouguie",
       "linkedin": "https://www.linkedin.com/in/andre-kanmegne-dev"
     },
+    "availability": "Disponible en CDI à partir d'octobre 2027",
     "summary": "Ingénieur Logiciel & IA, j'aborde chaque sujet par le problème métier : je cartographie le fonctionnement d'une organisation, puis je conçois, construis et exploite les logiciels, automatisations et IA qui l'améliorent, en production, sécurisés et observables. En alternance chez un assureur européen régulé, j'interviens au cœur de la finance et de l'assurance régulées : conformité DORA, automatisation des processus sinistres et finance (comptabilité française, Factur-X), screening AML/sanctions, IAM et ITSM. En parallèle, j'ai conçu et exploité une plateforme Kubernetes d'entreprise de bout en bout (GitOps, zero-trust, gouvernance IA et RAG), et j'ai construit Retrieva, un produit de conformité DORA toujours en production que j'ai su porter au-delà de son infrastructure d'origine.",
     "resumeSkills": [
       {
