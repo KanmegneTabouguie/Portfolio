@@ -64,15 +64,28 @@ function firstSentences(text: string, n: number): string {
   return parts.slice(0, n).join(" ").trim();
 }
 
+/** A resume bullet: an optional bold lead-in plus the rest of the text. */
+type ResumeBullet = { lead?: string; text: string };
+
 /** Strip HTML tags for ATS-friendly plain text, preserving list items as bullet lines. */
-function htmlToPlainLines(html: string): { bullets: string[]; paragraphs: string[] } {
-  const bullets: string[] = [];
+function htmlToPlainLines(html: string): { bullets: ResumeBullet[]; paragraphs: string[] } {
+  const bullets: ResumeBullet[] = [];
   const paragraphs: string[] = [];
   const liRegex = /<li[^>]*>([\s\S]*?)<\/li>/gi;
   let match;
   while ((match = liRegex.exec(html)) !== null) {
-    const text = clean(match[1].replace(/<[^>]+>/g, "").trim());
-    if (text) bullets.push(text);
+    const raw = match[1].trim();
+    // Honor a leading <strong>…</strong> as the bold lead-in, so every bullet is
+    // styled consistently from the data (no fragile before-the-colon length guess).
+    const leadMatch = raw.match(/^<strong>([\s\S]*?)<\/strong>/i);
+    let lead: string | undefined;
+    let body = raw;
+    if (leadMatch) {
+      lead = clean(leadMatch[1].replace(/<[^>]+>/g, "").replace(/\s*:\s*$/, "").trim());
+      body = raw.slice(leadMatch[0].length);
+    }
+    const text = clean(body.replace(/<[^>]+>/g, "").replace(/^\s*:\s*/, "").trim());
+    if (lead || text) bullets.push({ lead: lead || undefined, text });
   }
   // Extract paragraph text (non-list content)
   const pRegex = /<p[^>]*>([\s\S]*?)<\/p>/gi;
@@ -282,18 +295,12 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                       ))}
                       {bullets.length > 0 && (
                         <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 space-y-0.5 mt-0.5">
-                          {bullets.slice(0, MAX_EXPERIENCE_BULLETS).map((point, idx) => {
-                            const colonSplit = point.split(":");
-                            if (colonSplit.length > 1 && colonSplit[0].length < 40) {
-                              return (
-                                <li key={idx}>
-                                  <span className="font-bold">{colonSplit[0]}:</span>
-                                  {colonSplit.slice(1).join(":")}
-                                </li>
-                              );
-                            }
-                            return <li key={idx}>{point}</li>;
-                          })}
+                          {bullets.slice(0, MAX_EXPERIENCE_BULLETS).map((point, idx) => (
+                            <li key={idx}>
+                              {point.lead && <span className="font-bold">{point.lead}: </span>}
+                              {point.text}
+                            </li>
+                          ))}
                         </ul>
                       )}
                     </div>
@@ -325,7 +332,10 @@ export function ResumeView({ data, lang, labels }: ResumeViewProps) {
                       {bullets.length > 0 && (
                         <ul className="list-disc pl-5 text-[11px] leading-snug text-gray-800 mt-0.5 space-y-0.5">
                           {bullets.map((point, idx) => (
-                            <li key={idx}>{point}</li>
+                            <li key={idx}>
+                              {point.lead && <span className="font-bold">{point.lead}: </span>}
+                              {point.text}
+                            </li>
                           ))}
                         </ul>
                       )}
