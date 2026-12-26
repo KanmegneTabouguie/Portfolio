@@ -1,0 +1,20 @@
+name: DAST (ZAP baseline)
+
+# OWASP ZAP baseline (passive) scan of the live public site, via the golden-path reusable workflow.
+# Report-only (ratchet); writes a findings issue. Scans the LIVE site, so it's dispatch/schedule-driven
+# (not tied to a code change).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 5 * * 1"   # weekly (Mon 05:41 UTC)
+
+# A caller can't exceed its own perms → grant what the reusable needs (issues: write for the ZAP report).
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  dast:
+    uses: KanmegneTabouguie/.github/.github/workflows/dast-zap.yml@main
+    with:
+      target-url: https://kanmegne.com
