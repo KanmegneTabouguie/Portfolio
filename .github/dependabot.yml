@@ -1,0 +1,27 @@
+# Golden-path Dependabot template — COPY to .github/dependabot.yml in each repo and KEEP ONLY the
+# package-ecosystems the repo actually uses. Weekly, grouped, with github-actions always included.
+version: 2
+updates:
+  # GitHub Actions — EVERY repo (keeps CI actions patched; supply-chain hygiene)
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: weekly }
+    groups:
+      actions: { patterns: ["*"] }
+
+  # --- keep the one(s) matching the repo's stack; delete the rest ---
+  - package-ecosystem: npm
+    directory: "/"            # or /backend, /frontend for monorepos (add one block each)
+    schedule: { interval: weekly }
+    groups:
+      npm-minor-patch: { update-types: ["minor", "patch"] }
+
+  # - package-ecosystem: pip
+  #   directory: "/"
+  #   schedule: { interval: weekly }
+  # - package-ecosystem: gomod
+  #   directory: "/"
+  #   schedule: { interval: weekly }
+  # - package-ecosystem: docker
+  #   directory: "/"
+  #   schedule: { interval: weekly }
