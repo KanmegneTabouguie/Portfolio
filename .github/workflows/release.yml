@@ -1,0 +1,15 @@
+name: Release
+
+# Automated releases + SemVer tags (release-please): conventional commits on main → release PR →
+# merge → git tag + GitHub Release. Config in release-please-config.json + .release-please-manifest.json.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  release:
+    uses: KanmegneTabouguie/.github/.github/workflows/release-please.yml@main
